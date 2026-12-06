@@ -1,25 +1,190 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "18/20"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
 ---
 
-## Kompetensi target
+## Kompetensi Target
 
-Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.
+Memfasilitasi komunikasi komunitas (*community communication*) melintasi perbedaan kepentingan, latar belakang, dan ketimpangan kekuasaan (*power*) menuju *sufficient agreement* serta tindakan kolektif (*collective action*) yang adil, berbatas risiko, dan menjaga modal sosial.
 
-## Evidence wajib
+---
 
-- Community person map dan fact/story/value/position.
-- Sedikitnya tiga frames dan lima options.
-- Deliberation evidence, safeguard, action, dan review plan.
+## Community Person Map, Lapisan Perbedaan, dan TAIDA Awal
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+**Konteks Kasus Komunitas:** Penggunaan ruang terbuka serbaguna (lapangan komunal perbatasan area kampus dan permukiman warga/kos) pada pukul 19.00–22.30 WIB. Ruang ini memiliki sejarah gesekan berulang antara mahasiswa yang berlatih kegiatan seni/kepanitiaan malam hari, warga penghuni sekitar yang beristirahat, pedagang gerobak kecil, dan pengurus keamanan lingkungan.
 
-{{< include ../includes/evidence-template.md >}}
+| Person / Peran | Posisi Kaku | Fakta Objektif | Interpretasi (*Story*) | Nilai Hidup (*Value*) | Authority & Constraint | State TAIDA Awal |
+|---|---|---|---|---|---|---|
+| **Bu Ratna** *(Perwakilan Warga & Ibu Kos Sekitar)* | *"Lapangan harus dikunci total mulai pukul 20.30 WIB tanpa pengecualian."* | Aktivitas latihan musik dan teriakan koordinasi mahasiswa terdengar hingga pukul 22.15 WIB sebanyak 4 kali dalam seminggu. | *"Mahasiswa tidak peduli kesehatan warga yang bekerja pagi dan sengaja memonopoli fasilitas."* | Ketenangan istirahat malam, kesehatan keluarga, dan rasa dihormati sebagai warga tetap. | Berpengaruh kuat di forum warga RW; tidak memiliki kunci fisik lapangan. | **Target (T)** *(Defensif akibat pengalaman keluhan sebelumnya yang diabaikan)* |
+| **Rafi** *(Koordinator Latihan Unit/Panitia Mahasiswa)* | *"Jangan batasi jam lapangan malam hari karena siang kami penuh jadwal kuliah."* | Ruang aula dalam kampus berbayar tinggi dan penuh hingga pukul 18.00; lapangan komunal adalah satu-satunya ruang terbuka gratis. | *"Warga terlalu sensitif dan selalu mencurigai kegiatan positif mahasiswa."* | Ruang aktualisasi diri, kekompakan tim, dan kelancaran persiapan acara kampus. | Mengatur jadwal anggota tim; terbatas anggaran sewa gedung komersial. | **Attention (A)** *(Sadar ada keluhan warga, tetapi menganggapnya sebagai hambatan eksternal)* |
+| **Mang Dedi** *(Pedagang Angkringan & Minuman Sekitar)* | *"Biarkan aktivitas malam tetap ramai seperti biasa sampai jam 11 malam."* | Sekitar 65% omzet harian Mang Dedi berasal dari pembeli yang berkumpul di sekitar lapangan pada pukul 19.30–22.00 WIB. | *"Jika lapangan ditutup jam 8 malam, penghasilan harian keluarga saya langsung terpotong separuh."* | Keberlangsungan nafkah harian dan kemandirian ekonomi keluarga. | Tidak memiliki hak suara formal di rapat pengurus lingkungan (*low power*). | **Target (T)** *(Pasif/diam karena khawatir posisinya sebagai pedagang tidak punya wewenang)* |
+| **Pak Joko** *(Ketua RT / Pengelola Keamanan Lingkungan)* | *"Saya tidak mau mengurus konflik jadwal; kalau ribut terus, portal akan ditutup permanen."* | Pengurus RT hanya memiliki 1 petugas ronda malam dengan anggaran operasional terbatas. | *"Kedua pihak sama-sama keras kepala dan melempar tanggung jawab pengawasan ke pengurus lingkungan."* | Efisiensi tugas pengurus, ketertiban umum, dan pencegahan konflik berkepanjangan. | Pemegang kunci gerbang lapangan dan otoritas sanksi administratif lingkungan. | **Attention (A)** *(Ingin situasi kondusif, tetapi lelah menjadi penengah tanpa dukungan aturan)* |
+
+---
+
+## Tiga Bingkai Masalah (*Multiple Frames*)
+
+Untuk keluar dari bingkai serangan (*attack frame*) yang saling menyalahkan, fasilitator memetakan tiga sudut pandang masalah yang membuka ruang solusi berbeda:
+
+1. **Bingkai Distribusi Waktu & Akustik (*Schedule & Noise Frame*):**  
+   *"Bagaimana mengatur pembagian intensitas suara dan jenis aktivitas berdasarkan jam malam sehingga kebutuhan latihan mahasiswa tetap berjalan tanpa mengganggu waktu tidur warga?"*
+2. **Bingkai Penghidupan & Ekosistem Ruang Bersama (*Livelihood & Coexistence Frame*):**  
+   *"Bagaimana menjaga agar ruang publik tetap menghidupkan ekonomi pedagang kecil di sore hingga awal malam tanpa menimbulkan penumpukan keramaian dan sampah di larut malam?"*
+3. **Bingkai Tata Kelola Mandiri (*Shared Stewardship Frame*):**  
+   *"Bagaimana membagi tanggung jawab pengawasan kebersihan dan ketertiban secara mandiri kepada pengguna ruang agar tidak membebani pengurus RT dan petugas ronda?"*
+
+---
+
+## Lima Opsi Solusi dan Analisis *Trade-Off*
+
+Dalam sesi *option generation*, kelompok merumuskan lima alternatif sebelum melakukan pemilihan:
+
+1. **Opsi 1 — Penutupan Total Lapangan Pukul 20.00 WIB:**  
+   *Trade-off:* Menjamin ketenangan maksimal bagi warga dan meringankan tugas Pak Joko; namun mematikan ruang latihan mahasiswa malam hari dan memangkas pendapatan Mang Dedi secara drastis.
+2. **Opsi 2 — Bebas Aktivitas Hingga Pukul 22.00 WIB dengan Peredam/Tanpa Pengeras Suara:**  
+   *Trade-off:* Mahasiswa tetap mendapat durasi latihan panjang dan pedagang tetap ramai; namun suara teriakan vokal/gerakan massa tetap menembus jendela rumah warga setelah pukul 21.00.
+3. **Opsi 3 — Zonasi Waktu Bertingkat (*Tiered Quiet Hours*):**  
+   *Trade-off:* Pukul 18.30–20.30 diperbolehkan latihan aktif dengan batas desibel wajar dan pedagang beroperasi penuh; pukul 20.30–21.30 hanya untuk diskusi tenang/evaluasi tanpa alat musik maupun teriakan; pukul 21.30 lapangan dikosongkan. Mengorbankan 1 jam latihan fisik mahasiswa, tetapi melindungi tidur warga dan mempertahankan jam ramai pedagang.
+4. **Opsi 4 — Sistem Piket Mandiri & Deposit Kebersihan Pengguna:**  
+   *Trade-off:* Mahasiswa yang memesan jadwal lapangan wajib menugaskan 2 anggota sebagai koordinator ketertiban dan pembersihan area sebelum pulang. Menambah beban koordinasi mahasiswa, tetapi menghilangkan beban pengawasan Pak Joko.
+5. **Opsi 5 — Relokasi Aktivitas Malam Mahasiswa ke Selasar Fakultas:**  
+   *Trade-off:* Menghilangkan seluruh gesekan di lingkungan warga; namun terkendala izin satpam kampus yang membatasi akses gedung setelah pukul 20.00 WIB dan berdampak pada sepinya dagangan Mang Dedi.
+
+**Pilihan Konsensus (*Sufficient Agreement*):**  
+Para pihak menyepakati kombinasi **Opsi 3 (Zonasi Waktu Bertingkat)** dan **Opsi 4 (Piket Mandiri Pengguna)** sebagai program uji coba (*pilot*) selama 2 minggu.
+
+---
+
+## Deliberation Evidence dan Sufficient Agreement
+
+### Bukti Proses Deliberasi (*Fair Paraphrase* & Intervensi Suara Sunyi)
+- **Memunculkan Suara Sunyi (*Low-Power Voice*):** Selama 10 menit pertama, Bu Ratna dan Rafi mendominasi perdebatan, sementara Mang Dedi duduk menunduk di sudut ruangan tanpa berbicara. Fasilitator mengintervensi: *"Mang Dedi, selama ini kita membahas jam tutup lapangan, padahal Mang Dedi berjualan di sini setiap malam. Jika jam operasional digeser ke pola bertingkat sampai 21.30, bagaimana dampaknya terhadap dagangan Mang Dedi?"* Intervensi ini membuka fakta bahwa puncak pembeli Mang Dedi justru terjadi pada pukul 19.00–21.00, sehingga skema zonasi bertingkat tetap aman bagi penghasilannya.
+- **Parafrasa Netral Meredakan Ketegangan:** Saat Bu Ratna menuduh mahasiswa tidak tahu aturan, fasilitator memparafrasa: *"Yang Bu Ratna tekankan adalah perlunya kepastian batas waktu hening setelah pukul 20.30 agar warga bisa beristirahat tanpa harus menegur berulang kali, benar begitu, Bu?"*
+
+### Rumusan *Sufficient Agreement* (Kesepakatan yang Cukup untuk Bertindak)
+- **Bagian yang Disepakati:** Uji coba *Tiered Quiet Hours* selama 14 hari (pukul 18.30–20.30 aktivitas fisik/vokal wajar; pukul 20.30–21.30 zona hening/diskusi duduk; pukul 21.30 gerbang ditutup dan area bersih).
+- **Dissent (Perbedaan yang Masih Ada):** Rafi masih berharap durasi latihan vokal bisa sampai pukul 21.00 pada hari Jumat malam, sementara Bu Ratna tetap skeptis mahasiswa akan disiplin berhenti tepat pukul 20.30 tanpa pengawas.
+- **Perlindungan Minoritas & Penanggung Risiko:** Mang Dedi tidak dikenakan pungutan tambahan apa pun selama masa uji coba dan diperbolehkan berjualan di sisi luar gerbang hingga pukul 21.45 WIB. Risiko pelanggaran jam ditanggung oleh kelompok mahasiswa melalui mekanisme sanksi penangguhan izin pakai.
+- **Safeguard (*Stop Rule*):** Jika terjadi lebih dari 2 kali pelanggaran batas suara setelah pukul 20.30 atau ditemukan sampah tertinggal di pagi hari, Pak Joko berhak mengunci gerbang pada pukul 20.00 WIB untuk sisa masa uji coba.
+- **Rencana Review:** Rapat evaluasi singkat 20 menit bersama seluruh perwakilan pada hari Minggu ke-2 pukul 16.00 WIB dengan meninjau log catatan keluhan warga dan catatan piket mahasiswa.
+
+---
+
+## Relationship Review dan AI Statement
+
+- **Relationship Review:** Modal sosial komunitas membaik karena interaksi bergeser dari saling melapor secara anonim menjadi komunikasi tatap muka yang mengakui kebutuhan ekonomi pedagang dan hak istirahat warga. Kehadiran Mang Dedi dalam meja perundingan mematahkan asumsi lama bahwa isu lapangan hanya milik mahasiswa dan pengurus RT.
+- **AI Transparency Statement:** AI (Gemini) digunakan sebelum sesi simulasi untuk memetakan kemungkinan argumen dari sudut pandang warga lanjut usia dan pedagang kecil agar fasilitator siap menghadapi beragam *frame*. Keputusan final mengenai pembagian jam (20.30 dan 21.30) serta aturan sanksi dirumuskan sepenuhnya melalui musyawarah kelompok tanpa intervensi AI.
+
+---
+
+## Self-Assessment
+
+| Dimensi | Skor | Evidence Singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Memetakan kepentingan batin dan ketimpangan kekuasaan empat pihak, termasuk melindungi suara pedagang kecil yang pasif. |
+| **Objective & State** | 3 | Memisahkan fakta, interpretasi subjektif, dan nilai hidup tiap pihak sebelum mendorong transisi menuju aksi kolektif. |
+| **Repertoire, Language & AI** | 4 | Menerapkan *fair paraphrasing*, *reframing* kolaboratif (3 bingkai), dan menghasilkan 5 opsi beserta *trade-off* proporsional. |
+| **Response & Adaptation** | 4 | Mengakomodasi *dissent* mahasiswa dan skeptisisme warga ke dalam desain *Tiered Quiet Hours* dan piket mandiri. |
+| **Agreement, Action & Relationship** | 3 | Menghasilkan *sufficient agreement* yang eksplisit dengan *safeguard*, perlindungan kelompok rentan, dan jadwal *review* 2 minggu. |
+
+**Total Skor: 18/20 — Unggul.**
+
+---
+
+# Lampiran: Lembar Kerja Bab 12
+
+# LEMBAR KERJA PRAKTIS: DELIBERASI KOMUNITAS
+## Bab 12: Tetangga dan Komunitas: Bertindak Bersama di Tengah Perbedaan
+
+Mata Kuliah: Komunikasi Interpersonal dan Publik: Membangun Relasi di Era AI
+
+---
+
+## IDENTITAS KELOMPOK
+- **Kasus/Isu Komunitas:** Pengaturan Penggunaan Lapangan Komunal Perbatasan Kampus–Permukiman pada Malam Hari
+- **Nama Anggota Kelompok (Peran):**
+  1. **Eka Suci Ramadhani / 18225063** (Fasilitator)
+  2. **Fayza** (Peran Pemangku Kepentingan A: Bu Ratna — Perwakilan Warga & Ibu Kos Sekitar)
+  3. **Rafi** (Peran Pemangku Kepentingan B: Koordinator Latihan Unit/Kepanitiaan Mahasiswa)
+  4. **Nabila** (Peran Pemangku Kepentingan C: Mang Dedi — Pedagang Angkringan & Minuman Sekitar)
+  5. **Dimas** (Peran Pemangku Kepentingan D: Pak Joko — Ketua RT / Pengelola Keamanan Lingkungan)
+
+---
+
+## FASE 1: MEMBEDAKAN LAPISAN PERBEDAAN (FAKTA, INTERPRETASI, NILAI)
+
+| Pemangku Kepentingan | Posisi Kaku (Tuntutan Eksplisit) | Fakta Objektif (Apa yang benar-benar terjadi/terlihat) | Interpretasi Subjektif (Apa narasi/asumsi batin mereka) | Nilai Hidup / Kebutuhan Dasar (Mengapa hal ini penting bagi mereka) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Pihak A:**<br>*(Bu Ratna — Warga & Ibu Kos)* | *"Lapangan harus dikunci total mulai pukul 20.30 malam tanpa pengecualian!"* | Suara latihan vokal dan langkah kaki ramai di lapangan terdengar hingga pukul 22.15 WIB sebanyak 4 malam per minggu. | *"Mahasiswa zaman sekarang egois, tidak peduli warga yang butuh istirahat kerja."* | Ketenangan istirahat malam, kesehatan penghuni rumah, dan rasa dihargai sebagai tetangga. |
+| **Pihak B:**<br>*(Rafi — Koordinator Mahasiswa)* | *"Jangan batasi jam lapangan malam hari karena kami tidak punya tempat latihan lain!"* | Ruang dalam kampus berbayar mahal dan tutup pukul 18.00; mahasiswa baru selesai kuliah sore pukul 17.30. | *"Warga selalu mencurigai dan memusuhi setiap kegiatan positif mahasiswa."* | Ruang aktualisasi diri, solidaritas tim, dan kelancaran persiapan pentas/acara. |
+| **Pihak C:**<br>*(Mang Dedi — Pedagang Kecil)* | *"Biarkan lapangan tetap ramai seperti biasa sampai jam 11 malam."* | Sekitar 65% pendapatan harian berasal dari pembeli yang berkumpul di sekitar lapangan pukul 19.30–22.00 WIB. | *"Kalau lapangan ditutup cepat, mereka memutus rezeki harian keluarga saya."* | Kelangsungan nafkah keluarga dan kemandirian ekonomi harian. |
+| **Pihak D:**<br>*(Pak Joko — Ketua RT / Pengelola)* | *"Kalau terus ribut soal jadwal, portal lapangan akan kami gembok permanen malam hari."* | Pengurus RT hanya memiliki 1 petugas ronda dan tidak ada anggaran khusus untuk menjaga lapangan. | *"Warga dan mahasiswa sama-sama ingin dilayani tanpa mau ikut menjaga ketertiban."* | Efisiensi tugas pengurus, ketertiban lingkungan, dan pencegahan konflik sosial. |
+
+---
+
+## FASE 2: DETOKS BINGKAI MASALAH (REFRAMING)
+
+### **Draf Bingkai Masalah Bersama Kelompok Anda:**
+> *"Bagaimana kita bisa menata jadwal dan batas suara aktivitas malam di lapangan komunal agar mahasiswa tetap memiliki ruang berkegiatan dan pedagang tetap memperoleh penghasilan layak, tanpa mengorbankan hak istirahat warga sekitar maupun membebani pengurus lingkungan?"*
+
+---
+
+## FASE 3: PANDUAN DELIBERASI FASILITATOR (MENGELOLA PROSES SECARA ETIS)
+
+### **Catatan Observasi Jalannya Deliberasi (Diisi oleh Fasilitator):**
+- **Siapa pemangku kepentingan yang paling dominan di awal?**  
+  Bu Ratna (Warga) dan Rafi (Mahasiswa) mendominasi 8 menit pertama dengan saling melempar argumen tentang hak istirahat vs kebutuhan ruang latihan.
+- **Siapa pemangku kepentingan yang paling pasif/diam?**  
+  Mang Dedi (Pedagang Kecil) terlihat diam, duduk sedikit menjauh dari meja utama, dan hanya mengangguk canggung saat ditatap.
+- **Bagaimana cara Anda memunculkan suara yang sunyi tersebut?**  
+  Fasilitator menghentikan sejenak perdebatan antara warga dan mahasiswa, lalu menyapa Mang Dedi secara langsung dengan pertanyaan yang berpusat pada dampak ekonomi perannya: *"Mang Dedi, selama ini kita hanya mendengar sudut pandang warga dan mahasiswa. Padahal Mang Dedi berjualan di sisi lapangan setiap malam. Jika jam ramai dibatasi sampai pukul 20.30 dan dilanjutkan zona tenang sampai 21.30, bagaimana dampaknya terhadap dagangan Mang Dedi?"* Pertanyaan tersebut membuat Mang Dedi merasa diakui setara dan berani menyampaikan data jam puncak pembelinya.
+
+---
+
+## FASE 4: MERANCANG KESEPAKATAN PILOT (PILOT AGREEMENT) UNTUK BELAJAR
+
+1. **Nama Program Uji Coba (Pilot):**  
+   *Pilot Zonasi Waktu Bertingkat (Tiered Quiet Hours) & Piket Mandiri Lapangan Komunal*
+2. **Durasi Eksperimen (Maksimal 2-4 minggu):**  
+   - **Tanggal Mulai:** Senin, 16 November 2026 s/d **Tanggal Selesai:** Minggu, 29 November 2026 (14 hari)
+3. **Tindakan Nyata dan Pembagian Tanggung Jawab (Formula Presisi):**
+
+| Peran/Pihak | Tindakan Nyata yang Disepakati | Tenggat Waktu | Definisi Selesai & Indikator Keberhasilan |
+| :--- | :--- | :--- | :--- |
+| **Pihak A:**<br>*(Bu Ratna — Warga)* | Mencatat secara objektif jam dan jenis kebisingan jika terjadi gangguan setelah pukul 20.30 WIB pada grup koordinasi pilot (tanpa teguran emosional sepihak). | Setiap malam selama 14 hari masa pilot (16–29 Nov 2026). | Tersedia log catatan harian yang faktual untuk bahan evaluasi akhir. |
+| **Pihak B:**<br>*(Rafi — Mahasiswa)* | Menghentikan seluruh aktivitas vokal/musik tepat pukul 20.30 WIB, melanjutkan sesi evaluasi duduk tenang hingga 21.30 WIB, serta menugaskan 2 anggota piket kebersihan sebelum pulang. | Setiap malam latihan pukul 20.30 & 21.30 WIB. | Nol aktivitas bersuara keras lewat pukul 20.30 dan area lapangan bebas sampah saat ditinggalkan. |
+| **Pihak C:**<br>*(Mang Dedi — Pedagang)* | Menyediakan 1 kantong sampah besar di dekat gerobak bagi pembeli serta merapikan area dagang maksimal pukul 21.45 WIB. | Setiap malam pukul 21.45 WIB. | Tidak ada gelas plastik atau bungkus makanan pembeli yang tertinggal di selokan sekitar lapangan. |
+| **Pihak D:**<br>*(Pak Joko — Ketua RT)* | Membuka akses lapangan mulai pukul 18.30 WIB, memasang papan pengumuman jadwal *Tiered Quiet Hours*, dan mengunci gerbang pukul 21.30 WIB. | Pemasangan papan Minggu, 15 Nov 2026 pukul 17.00 WIB; penguncian rutin pukul 21.30 WIB. | Papan informasi terbaca jelas di gerbang dan sirkulasi buka-tutup berjalan konsisten tanpa gesekan. |
+
+4. **Perlindungan Risiko (Batas Toleransi Dampak Buruk):**
+   - **Risiko terbesar yang dikhawatirkan warga:** Mahasiswa terbawa suasana latihan sehingga melewati batas suara pukul 20.30 WIB atau meninggalkan sampah botol minuman di pinggir lapangan.
+   - **Tindakan darurat (*tombol darurat*):** Jika terjadi lebih dari 2 kali pelanggaran batas waktu tenang pukul 20.30 WIB dalam satu minggu atau ditemukan sampah menumpuk di pagi hari, Pak Joko berhak memberlakukan penutupan gerbang pada pukul 20.00 WIB untuk sisa pekan berjalan tanpa perlu rapat ulang.
+5. **Jadwal Evaluasi Bersama:**  
+   - **Hari/Tanggal:** Minggu, 29 November 2026  
+   - **Waktu & Tempat:** Pukul 16.00 WIB di Balai Pertemuan RT / Pos Komunal Lapangan
+
+---
+
+## FASE 5: EVALUASI JALUR GANDA (DUAL-TRACK EVALUATION)
+
+### **1. JALUR TUGAS (Task Outcome): Skor Mandiri (1 - 5)**
+- **[X] Skor: 4.5 / 5**
+- *Justifikasi Bukti:* Rancangan kesepakatan pilot memiliki pembagian peran operasional yang presisi untuk keempat pihak, dilengkapi batas jam bertingkat (20.30 dan 21.30), indikator keberhasilan yang terukur, serta tombol darurat (*stop rule*) yang melindungi ketenangan warga tanpa mematikan ekonomi pedagang kecil.
+
+### **2. JALUR RELASI (Relationship Outcome): Skor Mandiri (1 - 5)**
+- **[X] Skor: 4.5 / 5**
+- *Justifikasi Bukti:* Proses deliberasi berhasil mengubah suasana konfrontatif menjadi dialog saling memahami. Suara pedagang kecil yang awalnya terpinggirkan berhasil dilibatkan secara bermartabat, dan perbedaan pendapat yang masih tersisa (*dissent* jam latihan Jumat) ditampung sebagai bahan evaluasi data pasca-pilot alih-alih dipaksakan lewat pemungutan suara mayoritas.
+
+---
+
+### **Pernyataan Penggunaan AI secara Bertanggung Jawab (AI Transparency Statement)**
+- **Apakah kelompok Anda menggunakan AI dalam persiapan lembar kerja ini?** **[Ya]**
+- **Jika Ya, apa peran AI dalam membantu kelompok Anda?**  
+  AI (Google Gemini) digunakan pada tahap persiapan untuk mensimulasikan sudut pandang tersembunyi (*hidden viewpoints*) dari peran warga lanjut usia dan pedagang informal, serta menguji apakah kalimat *reframing* sudah netral dan bebas dari bias menyalahkan salah satu pihak.
+- **Bagian mana dari saran AI yang akhirnya Anda tolak atau sunting karena tidak sesuai dengan konteks kemanusiaan riil kelompok Anda?**  
+  AI sempat menyarankan penggunaan aplikasi pemesanan jadwal lapangan berbasis QR dan alat pengukur desibel digital (*sound level meter*). Kelompok menolak saran tersebut karena tidak realistis bagi kapasitas pengurus RT dan berpotensi membuat interaksi antar-tetangga terasa kaku serta terlalu teknokratis; kelompok menggantinya dengan kesepakatan piket tatap muka dan papan jadwal fisik sederhana.
