@@ -1,25 +1,204 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "18/20"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
 ---
 
-## Kompetensi target
+## Kompetensi Target
 
-Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
+Mengomunikasikan *core meaning* kepada publik luas secara sederhana, akurat, bebas distorsi, dan bertanggung jawab melalui pemilihan *public character*, penyusunan artefak berlapis, serta pengujian *context collapse* dan risiko reputasi.
 
-## Evidence wajib
+---
 
-- Public character, target, objective, dan TAIDA map.
-- Public artifact serta sumber evidence.
-- Context-collapse/reputation check, response, dan correction bila diperlukan.
+## Public Character, Target, Objective, dan TAIDA Map
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+### Identitas Komunikasi Publik
+- **Public Character yang Dipilih:** **Citizen & Practical Builder** (Mahasiswa yang berbagi temuan uji coba lapangan secara terbuka dan mengajak kolaborasi perbaikan ekosistem kampus, bukan tampil sebagai pakar yang menggurui).
+- **Target Public (Tiga Tingkat Pengenalan):**
+  1. *General Public:* Sivitas akademika kampus (mahasiswa lintas jurusan dan pengelola unit usaha kampus).
+  2. *Specific Characters:* Pengelola stan kantin mandiri/UMKM sekitar kampus dan koordinator acara kemahasiswaan yang sering menghadapi kemacetan antrean layanan.
+  3. *Individual Persons:* Pengunjung kantin dan pemilik stan yang memberikan komentar langsung pada unggahan publik.
+- **Objective Komunikasi:** Mendorong **understanding** dan **informed participation**—membagikan temuan empiris bahwa kemacetan antrean mikro sering kali dapat diurai lewat rekayasa alur visual berbiaya rendah (*reusable menu card*) tanpa harus selalu membangun aplikasi digital rumit, serta mengundang stan lain mengunduh templat cetaknya secara gratis.
+- **Core Meaning (Inti Makna yang Dijaga):**  
+  *Memangkas waktu tunggu antrean tidak selalu membutuhkan teknologi mahal; memindahkan proses pengambilan keputusan pembeli ke titik tunggu sebelum kasir terbukti memangkas durasi transaksi meja saji dari ~52 detik menjadi ~19 detik dalam uji coba skala kecil, dengan syarat ketersediaan stok diperbarui secara disiplin.*
 
-{{< include ../includes/evidence-template.md >}}
+### Peta TAIDA pada Skala Publik
+
+| Tahap TAIDA | Strategi pada Artefak Publik | Indikator Keberhasilan |
+|---|---|---|
+| **Target Public** | Mahasiswa pengguna kantin dan pengelola stan makanan mikro di area kampus. | Artefak dibaca dan dibagikan di kanal informasi mahasiswa/komunitas kampus. |
+| **Attention** | Menggunakan visual perbandingan dua alur antrean (*sebelum vs. sesudah*) dan data observasi waktu tunggu 16 menit di jam makan siang. | Audiens berhenti menggulir (*stop-scroll*) dan mengenali situasi harian mereka. |
+| **Interest** | Menjelaskan mekanisme *Reusable Menu Card* + klip penanda stok habis dengan analogi "memilih menu di kereta sebelum petugas datang". | Muncul pertanyaan teknis di kolom komentar tentang cara mengatur stok lauk yang cepat habis. |
+| **Desire** | Menampilkan bukti nyata penurunan waktu transaksi meja saji dan pengakuan jujur atas batas risikonya (bukan janji solusi ajaib). | Pengelola stan atau panitia bazar kampus tertarik mencoba templat alur serupa. |
+| **Primary Action** | Satu ajakan bertindak yang rendah friksi: mengunduh templat kartu menu siap cetak (*open template*) atau membagikan pengalaman antrean di stan favorit mereka. | Minimal 5 unduhan templat atau 3 masukan konstruktif dari pengelola kegiatan/stan. |
+
+---
+
+## Public Artifact dan Sumber Evidence
+
+### Artefak Publik yang Diterbitkan
+Dipublikasikan dalam format **Infografis Karusel 4 Slide & Ringkasan Artikel Populer** di kanal media komunitas kampus bertajuk:  
+**"Mengurai Antrean 16 Menit di Kantin Kampus Tanpa Aplikasi Rumit: Catatan Eksperimen Mikro"**
+
+### Sumber Evidence dan Batasan Ketidakpastian (*Uncertainty*)
+- **Sumber Data:** Log pencatatan waktu (*stopwatch*) dari 15 transaksi uji coba fase *pre-rush* (Minggu 10) dan evaluasi kartu laminasi guna ulang di 2 stan makanan berat (Minggu 11).
+- **Penyajian Ketidakpastian secara Eksplisit:** Pada infografis tercantum catatan kaki terbuka: *"Data berasal dari uji coba terbatas pada 2 stan makanan berat di luar puncak kerumunan ekstrem; efektivitas dapat berbeda pada stan dengan racikan menu kustom atau saat petugas lupa memperbarui penanda stok."*
+
+---
+
+## Context-Collapse Check, Response, dan Correction
+
+### 1. Uji *Context Collapse* (*Screenshot Test*)
+Sebelum dipublikasikan, setiap kalimat utama diuji secara terpisah seolah-olah ditangkap layar (*screenshot*) dan disebarkan tanpa konteks utuh:
+- **Kalimat Awal (Ditolak):** *"Aplikasi antrean digital tidak berguna di kantin kampus; kartu laminasi jauh lebih cepat 60%."* -> *Risiko:* Jika dipotong, kalimat ini terkesan anti-teknologi, merendahkan pengembang aplikasi, dan mengklaim angka efisiensi secara mutlak.
+- **Kalimat Revisi (Lolos Screenshot Test):** *"Pada area kantin dengan sinyal terbatas dan transaksi cepat, kartu menu laminasi guna ulang terbukti memangkas waktu interaksi di meja kasir dari ~52 detik menjadi ~19 detik dalam uji coba 2 stan."* -> *Aman:* Konteks, metode, dan batasan sampel tetap melekat utuh meskipun kalimat berdiri sendiri.
+
+### 2. Respons Publik dan Koreksi Terbuka (*Post-Publication Accountability*)
+- **Respons Kritis dari Audiens:** Seorang mahasiswa berkomentar, *"Kalau kartunya dipakai bergantian dan dipegang banyak tangan pas jam makan siang, bukannya kurang higienis kalau tidak langsung dilap?"*
+- **Tindakan Koreksi (*Correction*):** Penulis tidak menghapus komentar atau membela diri. Penulis membalas secara terbuka dengan berterima kasih atas masukan sanitasi tersebut, lalu memperbarui lembar panduan templat publik dengan menambahkan instruksi wajib: *penyediaan tisu alkohol/cairan sanitasi di samping drop-box pengembalian kartu* serta menyematkan catatan koreksi di deskripsi unggahan.
+
+---
+
+## Refleksi dan AI Transparency Statement
+
+- **Tanggung Jawab Reputasi:** Reputasi di ruang publik dibangun bukan dari klaim kesempurnaan, melainkan dari keberanian menyebut batas sampel dan kesigapan memperbaiki celah (seperti isu higienitas kartu) setelah publikasi.
+- **AI Transparency Statement:** AI (Google Gemini) digunakan untuk menyaring jargon akademis menjadi bahasa populer, mensimulasikan skenario *screenshot test* untuk mendeteksi potensi salah tafsir publik, dan menyusun teks alternatif (*alt-text*) aksesibilitas. Seluruh angka durasi lapangan, rancangan kartu fisik, dan keputusan revisi panduan higienitas dilakukan secara mandiri oleh penulis.
+
+---
+
+## Self-Assessment
+
+| Dimensi | Skor | Evidence Singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Memilih karakter *Citizen & Practical Builder* yang selaras dengan kapasitas mahasiswa; memetakan publik dalam 3 tingkat pengenalan. |
+| **Objective & State** | 3 | Menetapkan tujuan *understanding* dan *informed participation* dengan peta TAIDA yang proporsional tanpa memaksakan seluruh publik ke tahap *Action*. |
+| **Repertoire, Language & AI** | 4 | Menyederhanakan konsep rekayasa alur operasional ke dalam 4 bahasa publik berlapis tanpa distorsi; lolos *screenshot test*. |
+| **Response & Adaptation** | 4 | Merespons kritik publik terkait higienitas kartu secara konstruktif dan menerbitkan pembaruan panduan secara transparan. |
+| **Agreement, Action & Relationship** | 3 | Menyediakan satu *primary action* yang jelas (akses templat terbuka) serta menjaga akuntabilitas pasca-publikasi. |
+
+**Total Skor: 18/20 — Unggul.**
+
+---
+
+# Lampiran: Lembar Kerja Bab 13
+
+# Lembar Kerja Praktis: Satu Gagasan, Empat Bahasa Publik
+## Bab 13: Berkomunikasi dengan Dunia (Komunikasi Publik yang Bertanggung Jawab)
+
+### **Nama Kelompok:** Kelompok 04 (KIPP-02)  
+### **Anggota Kelompok:** Eka Suci Ramadhani (18225063), Fayza, Nabila, Rafi, Dimas, Arif  
+### **Tanggal & Sesi Kelas:** Selasa, 1 Desember 2026 / Sesi Pagi  
+
+---
+
+## **FASE 1: PEMETAAN GAGASAN INTI (CORE MEANING MAPPING)**
+
+### **1. Gagasan Teknis / Konsep Ilmiah Pilihan Anda:**
+> *Desentralisasi Titik Keputusan (Decision-Point Decoupling) dan Manajemen Stok Visual Dinamis untuk Optimasi Laju Layanan Sistem Antrean Mikro Berkapasitas Terbatas.*
+
+### **2. Penjelasan Asli (Bahasa Menara Gading / Jargon Akademis):**
+> *Implementasi mekanisme asynchronous pre-order berbasis media taktil guna ulang (reusable tactile medium) yang dikombinasikan dengan indikator status inventaris real-time bertujuan mereduksi service time variance pada titik bottleneck kasir, sekaligus mengeliminasi ketergantungan terhadap latensi jaringan nirkabel dan friksi kognitif pengguna pada sistem transaksi berdurasi singkat.*
+
+### **3. Makna Inti (Core Meaning) yang Tidak Boleh Berubah:**
+> *Antrean di kantin sering macet karena pembeli baru memilih lauk dan membuka aplikasi bayar tepat di depan kasir. Dengan memindahkan proses pilih menu dan persiapan bayar ke luar barisan menggunakan kartu menu laminasi yang bisa dipakai ulang, waktu layanan di meja kasir berkurang dari sekitar 52 detik menjadi 19 detik tanpa butuh sinyal internet atau menghasilkan sampah kertas.*
+
+---
+
+## **FASE 2: DETOKS JARGON (3 LANGKAH JELAS)**
+
+| No | Jargon Teknis / Akademis yang Ditandai | Terjemahan Bahasa Publik (Analogi / Istilah Umum) |
+|----|----------------------------------------|----------------------------------------------------|
+| 1 | *Decision-Point Decoupling* | Memisahkan tempat memilih menu dengan meja pembayaran agar pembeli sudah siap sebelum sampai di depan kasir |
+| 2 | *Service Time Variance pada Titik Bottleneck* | Waktu layanan di meja kasir yang molor dan tidak menentu karena penjual harus meladeni tanya-jawab menu satu per satu |
+| 3 | *Reusable Tactile Medium* | Kartu menu berlapis plastik laminasi yang bisa dicentang dengan spidol hapus-tulis dan dipakai berulang kali |
+| 4 | *Indikator Status Inventaris Real-Time* | Klip jepit berwarna merah di papan menu yang langsung dipasang juru masak begitu sisa lauk tinggal 3 porsi |
+
+---
+
+## **FASE 3: MERAKIT EMPAT BAHASA PUBLIK**
+
+### **FORMAT A: BAHASA LISAN KILAT (PITCH 30 DETIK)**
+- **Target Situasi:** Pembuka video pendek (Reels/TikTok) atau obrolan singkat dengan pengelola bazar kampus.
+- **Formula:** **Observasi Realitas -> Kemungkinan Hasil -> Periksa Ketertarikan**.
+
+> **Naskah Pitch 30 Detik Anda (Maksimal 45 kata):**
+> *"Antrean kantin jam makan siang sering mencapai 16 menit karena pembeli baru memilih lauk di depan kasir. Dengan kartu menu laminasi yang diisi di barisan tunggu, waktu transaksi meja saji bisa turun menjadi sekitar 19 detik. Tertarik mencoba templat alurnya di stan Anda?"*
+>   
+> *Jumlah Kata:* **44 kata**.
+
+---
+
+### **FORMAT B: BAHASA LISAN MEKANIS (PENJELASAN 3 MENIT)**
+- **Target Situasi:** Sesi berbagi pengalaman di forum pengelola kantin dan panitia kegiatan mahasiswa.
+- **Formula:** **Analogi Sederhana -> Mekanisme Kerja -> Batasan Jujur (Risiko/Keterbatasan)**.
+
+> **Naskah Penjelasan 3 Menit Anda:**
+> *"Bayangkan saat Anda naik kereta api jarak jauh: petugas pramugari biasanya membagikan daftar menu terlebih dahulu ke kursi penumpang, lalu beberapa menit kemudian baru datang mencatat dan menerima pembayaran. Cara ini membuat lorong kereta tidak macet karena penumpang sudah tahu apa yang ingin dipesan sebelum petugas tiba.*
+>
+> *Prinsip yang sama kami terapkan pada stan kantin kampus. Selama ini, antrean menumpuk hingga 18 orang bukan karena juru masak lambat menggoreng, melainkan karena setiap pembeli baru menanyakan sisa lauk dan baru membuka aplikasi QRIS tepat di depan meja kasir. Dalam uji coba kami, alurnya dibagi menjadi tiga langkah sederhana: pertama, pembeli mengambil kartu menu laminasi dan spidol terikat di tiang antrean luar; kedua, pembeli mencentang pilihan lauk sambil menyiapkan layar QRIS atau uang pas; ketiga, saat tiba di depan kasir, pembeli cukup menyerahkan kartu, menunjukkan bukti bayar, dan memasukkan kartu ke kotak pengembalian untuk dibersihkan.*
+>
+> *Namun, sistem ini punya dua batasan yang wajib dijaga secara jujur. Pertama, alur ini hanya berjalan efektif jika staf dapur disiplin menjepit klip merah penanda habis ketika stok lauk tinggal sedikit—kalau terlambat ditandai, pembeli tetap akan kecewa di kasir. Kedua, karena kartu dipakai bergantian, stan wajib menyediakan tisu sanitasi di dekat kotak pengembalian agar kebersihan tangan pembeli tetap terjaga."*
+
+---
+
+### **FORMAT C: BAHASA TULISAN PROFESIONAL (RINGKASAN 200 KATA)**
+- **Target Situasi:** Artikel populer buletin kampus atau surat rekomendasi tata kelola layanan kepada pengelola fasilitas.
+
+> **Draf Ringkasan 200 Kata Anda:**
+> **Memangkas Waktu Transaksi Kantin Tanpa Bergantung pada Sinyal Internet**
+>
+> Kemacetan antrean makan siang di kantin kampus kerap memaksa mahasiswa terburu-buru masuk ke sesi kuliah berikutnya. Pengamatan lapangan pada pukul 12.00–12.40 WIB menunjukkan antrean di satu stan makanan berat mencapai rata-rata 18 orang dengan waktu tunggu sekitar 16 menit. Akar masalahnya bukan pada kecepatan dapur, melainkan terpusatnya proses pemilihan menu dan verifikasi pembayaran di meja kasir.
+>
+> Sebagai alternatif berbiaya rendah, kami menguji mekanisme *Kartu Menu Laminasi Guna Ulang* di dua stan makanan berat selama lima hari kerja. Pembeli mencentang pilihan menu menggunakan spidol hapus-tulis dan menyiapkan pembayaran QRIS statis saat masih berada di barisan tunggu, sebelum menyerahkan kartu ke meja saji.
+>
+> Hasil pencatatan pada sampel uji coba menunjukkan median waktu interaksi di meja kasir turun dari sekitar 52 detik menjadi 19 detik per transaksi, tanpa menghasilkan sampah kertas harian maupun bergantung pada kestabilan sinyal internet basemen. Meskipun demikian, keberhasilan alur ini tetap mensyaratkan kedisiplinan juru masak memperbarui klip stok habis serta penyediaan cairan sanitasi untuk membersihkan kartu secara berkala. Templat desain kartu siap cetak kini tersedia bebas bagi pengelola stan maupun panitia acara kampus yang ingin mengadaptasinya.
+>
+> *(Total: 196 kata — Memenuhi batas 200 kata).*
+
+---
+
+### **FORMAT D: BAHASA VISUAL / STRUKTUR DIAGRAM**
+- **Target Situasi:** Poster infografis media sosial komunitas kampus dan panduan tempel di area kantin.
+
+```
++-----------------------------------------------------------------------------------+
+| JUDUL: URAI ANTREAN KANTIN TANPA APLIKASI RUMIT (HASIL UJI COBA 2 STAN)           |
++-----------------------------------------------------------------------------------+
+|                                                                                   |
+|  [MASALAH LAMA: ~52 Detik/Orang]          [ALUR BARU: ~19 Detik/Orang]            |
+|  +-----------------------------+          +------------------------------------+  |
+|  | Antre -> Tanya Lauk ->      |          | 1. Ambil Kartu Laminasi di Tiang   |  |
+|  | Buka QRIS di Meja Kasir     |   ===>   | 2. Centang Menu & Siapkan QRIS     |  |
+|  | (Barisan Menumpuk 18 Orang) |          | 3. Serahkan Kartu & Masuk Drop-Box |  |
+|  +-----------------------------+          +------------------------------------+  |
+|                                                                                   |
+|  [3 SYARAT WAJIB AGAR BERHASIL]                                                   |
+|  * Klip Merah Stok Habis (Update Dapur)   * Tisu Sanitasi di Kotak Kembali        |
+|  * Tanpa Sampah Kertas & Tanpa Sinyal     * Catatan: Sampel uji terbatas 2 stan   |
++-----------------------------------------------------------------------------------+
+```
+
+- **Judul Visual (Tanpa Clickbait):**  
+  *Urai Antrean Kantin Tanpa Aplikasi Rumit: Catatan Uji Coba Kartu Menu Guna Ulang*
+- **Deskripsi Teks Alternatif (Alt Text) untuk Aksesibilitas:**  
+  > *Diagram perbandingan dua kolom yang menunjukkan perubahan alur pemesanan kantin kampus. Kolom kiri menggambarkan alur lama di mana pembeli baru bertanya menu dan membuka QRIS di depan kasir dengan rata-rata waktu 52 detik, sedangkan kolom kanan menampilkan alur tiga langkah menggunakan kartu menu laminasi guna ulang di barisan tunggu yang memangkas waktu layanan kasir menjadi sekitar 19 detik beserta catatan batas uji coba pada dua stan.*
+
+---
+
+## **FASE 4: EVALUASI JALUR GANDA (EVALUATION ROADMAP)**
+
+*Pengamat Uji Publik:* Rekan mahasiswa lintas jurusan (di luar kelompok KIPP-02) yang berperan sebagai pembaca umum.
+
+| Dimensi Penilaian Publik | Skor (1-3) | Bukti Perilaku & Catatan Masukan dari Pengamat |
+|--------------------------|------------|------------------------------------------------|
+| **1. Kejernihan Esensi** *(Makna inti tersampaikan tanpa distorsi)* | **3** | Pengamat langsung mampu menjelaskan kembali dalam satu kalimat bahwa inti solusinya adalah "memilih menu dan menyiapkan bayar sebelum sampai kasir", tanpa kebingungan istilah teknis. |
+| **2. Kemerdekaan Audien** *(Bebas dari kesan memaksa atau clickbait)* | **3** | Judul infografis dan kalimat penutup tidak menakut-nakuti maupun menjanjikan penghapusan antrean 100%; pembaca diberi kebebasan mengunduh templat jika merasa relevan. |
+| **3. Kelenturan Analogi** *(Analogi relevan dengan dunia publik)* | **3** | Analogi pramugari kereta api yang membagikan daftar menu lebih awal membuat pengamat langsung mengangguk dan membayangkan mekanisme kerjanya dalam waktu kurang dari 15 detik. |
+| **4. Kejujuran Batas** *(Risiko & keterbatasan disampaikan terbuka)* | **3** | Pengamat mengapresiasi pencantuman catatan ukuran sampel (2 stan) dan pengakuan risiko apabila juru masak lupa memasang klip stok habis. |
+
+### **Rekomendasi Perbaikan untuk Putaran Kedua:**
+> *Menambahkan ikon visual kecil berupa simbol semprotan disinfektan pada kotak pengembalian kartu di dalam poster infografis agar pembaca langsung melihat bahwa aspek kebersihan alat guna ulang sudah diperhitungkan sejak awal desain.*
