@@ -1124,7 +1124,7 @@
     "href": "portfolio/week-14.html",
     "title": "AI-Mediated Communication Design",
     "section": "",
-    "text": "Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.",
+    "text": "Memilih dan membatasi peran AI secara proporsional sambil menjaga kompetensi manusia (human competence), kejelasan otoritas (authority), dan keutuhan relasi (relationship) dalam situasi komunikasi berisiko sedang.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1135,73 +1135,62 @@
     "href": "portfolio/week-14.html#kompetensi-target",
     "title": "AI-Mediated Communication Design",
     "section": "",
-    "text": "Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.",
+    "text": "Memilih dan membatasi peran AI secara proporsional sambil menjaga kompetensi manusia (human competence), kejelasan otoritas (authority), dan keutuhan relasi (relationship) dalam situasi komunikasi berisiko sedang.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#evidence-wajib",
-    "href": "portfolio/week-14.html#evidence-wajib",
+    "objectID": "portfolio/week-14.html#persons-characters-objective-dan-state",
+    "href": "portfolio/week-14.html#persons-characters-objective-dan-state",
     "title": "AI-Mediated Communication Design",
-    "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nPersons, characters, objective, dan state.\nAI role, prompt/output, serta human revision.\nPrivacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 14 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "section": "Persons, Characters, Objective, dan State",
+    "text": "Persons, Characters, Objective, dan State\nKonteks Situasi: Setelah 5 hari uji coba Reusable Menu Card di dua stan kantin (Minggu 11–13), tim teknis (Rafi) menempelkan stiker QRIS dan panduan alur berukuran A4 di tiang koridor tanpa konfirmasi ulang kepada Pengelola Sarana Kantin (Pak Hendra). Pak Hendra mengirimkan pesan bernada teguran singkat karena khawatir pelanggaran SOP kebersihan dinding koridor dan keluhan petugas kebersihan.\n\n\n\n\n\n\n\nElemen\nPemetaan Konkret\n\n\n\n\nTarget Person\nPak Hendra (Pengelola Sarana & Fasilitas Kantin Kampus) — Pribadi yang menjunjung tinggi ketertiban aturan ruang, estetika fasilitas umum, dan akuntabilitas prosedur, namun terbuka pada inovasi jika tidak menambah beban kerja stafnya.\n\n\nCommunicator Character\nEka Suci Ramadhani sebagai Koordinator Lapangan Mahasiswa yang Bertanggung Jawab — Mengakui kelalaian teknis tim tanpa menyalahkan anggota, menghormati otoritas pengelola, dan menawarkan perbaikan segera.\n\n\nObjective Komunikasi\nMeredakan ketegangan akibat pemasangan stiker di tiang koridor, mengonfirmasi pencabutan atribut yang melanggar aturan hari itu juga, serta menjaga keberlanjutan izin uji coba 2 stan yang sudah berjalan tertib.\n\n\nState TAIDA Saat Ini\nTarget / Defensive Attention — Pak Hendra menyadari adanya pelanggaran atribut ruang dan berada dalam posisi waspada terhadap ketertiban area kantin.\n\n\nTingkat Risiko (Traffic Light)\nKuning (Risiko Sedang) — Melibatkan perbaikan kekeliruan prosedural dan negosiasi batas izin ruang dalam ranah profesional-komunitas.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#konteks-performance",
-    "href": "portfolio/week-14.html#konteks-performance",
+    "objectID": "portfolio/week-14.html#pemilihan-peran-ai-dan-batas-kewenangan",
+    "href": "portfolio/week-14.html#pemilihan-peran-ai-dan-batas-kewenangan",
     "title": "AI-Mediated Communication Design",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Pemilihan Peran AI dan Batas Kewenangan",
+    "text": "Pemilihan Peran AI dan Batas Kewenangan\n\nPeran AI yang Dipilih: Translator & Coach (Sebelum Komunikasi)\nAI digunakan pada fase persiapan (Before) untuk dua fungsi terbatas: 1. Translator: Membantu menyusun kerangka pesan teks formal-sopan yang ringkas dan objektif agar tidak terkesan defensif maupun berbelit-belit. 2. Coach: Menguji apakah draf kalimat masih mengandung nada pembenaran diri (excuse-making) sebelum pesan dikirim secara manual oleh manusia.\n\n\nAlasan Tidak Menggunakan Lebih Banyak AI (Why Not Copilot Autopilot / Delegate)\n\nMenghindari Hilangnya Autentisitas (Loss of Authenticity): Permohonan maaf atas kelalaian tim dan pengakuan tanggung jawab membutuhkan ketulusan manusia. Jika pesan terasa seperti hasil generatif kaku (template bot), Pak Hendra berisiko merasa tidak dihargai sebagai pribadi.\nKeterbatasan Memori Relasi AI: AI tidak mengalami langsung suasana musyawarah meja bundar di Minggu 11 saat Pak Hendra memberikan kepercayaan awal kepada tim. Konteks sejarah kepercayaan (shared history) ini hanya dapat dijaga oleh manusia.\nBatas Otoritas (Authority Error): AI tidak memiliki wewenang menjanjikan sanksi internal atau jadwal pembersihan fisik fasilitas kampus; seluruh komitmen tindakan harus diputuskan dan dipertanggungjawabkan langsung oleh koordinator mahasiswa.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#evidence",
-    "href": "portfolio/week-14.html#evidence",
+    "objectID": "portfolio/week-14.html#person-centered-prompt-output-ai-dan-human-revision",
+    "href": "portfolio/week-14.html#person-centered-prompt-output-ai-dan-human-revision",
     "title": "AI-Mediated Communication Design",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Person-Centered Prompt, Output AI, dan Human Revision",
+    "text": "Person-Centered Prompt, Output AI, dan Human Revision\n\n1. Person-Centered Prompt (Input ke AI)\n\n“Bertindaklah sebagai Coach dan Translator komunikasi profesional. Saya (koordinator mahasiswa) perlu membalas pesan teguran dari Pak Hendra (Pengelola Sarana Kantin) terkait anggota tim saya yang keliru menempelkan stiker panduan di tiang koridor kantin tanpa izin. Konteks sejarah: minggu lalu beliau sudah mengizinkan uji coba kartu menu portabel di bibir etalase stan dengan syarat tidak merusak tiang. Tujuan saya: mengakui kelalaian secara jantan tanpa melempar kesalahan ke anggota tim, menginformasikan bahwa stiker sudah dilepas bersih hari ini, dan memohon izin melanjutkan uji coba hanya pada area etalase sesuai kesepakatan awal. Tolong beri struktur pesan singkat, sopan, tidak defensif, dan tandai jika ada kata yang terkesan mencari alasan. Jangan membuat janji berlebihan.”\n\n\n\n2. Output Awal AI (Ringkasan)\n\n“Yth. Bapak Hendra, mohon maaf atas ketidaknyamanan yang terjadi terkait pemasangan stiker di tiang koridor. Hal tersebut merupakan miskomunikasi internal tim kami. Kami telah mencabut stiker tersebut dan memastikan tidak ada bekas yang tertinggal. Kami sangat menghargai dukungan Bapak selama ini dan berharap uji coba kartu menu di etalase stan tetap dapat dilanjutkan sesuai prosedur yang berlaku. Terima kasih atas pengertian Bapak.”\n\n\n\n3. Human Revision (Penyuntingan Kritis oleh Eka)\nHasil AI dinilai terlalu normatif dan mengandung frasa “miskomunikasi internal tim kami” yang berisiko terbaca sebagai upaya menghindar dari tanggung jawab. Pesan direvisi secara manual agar lebih personal, konkret, dan akuntabel:\n\n“Selamat sore, Pak Hendra. Terima kasih sudah langsung mengingatkan kami. Saya bertanggung jawab penuh atas kelalaian pemasangan stiker panduan di tiang koridor tadi siang, karena sebelumnya Bapak sudah menegaskan aturan untuk tidak menempelkan atribut di tiang umum.\nSore ini pukul 16.30 WIB stiker tersebut sudah kami lepas seluruhnya dan permukaannya sudah kami bersihkan bersama Pak Ujang agar tidak menyisakan bekas lem. Untuk sisa masa uji coba sampai Jumat, seluruh atribut hanya kami pasang pada bibir etalase stan Ibu Maryam sesuai kesepakatan awal. Jika Bapak berkenan, besok siang pukul 13.30 WIB saya siap melapor langsung ke ruang pengelola untuk memastikan area tetap tertib. Terima kasih banyak atas kebijaksanaan Bapak.”",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#analisis-komunikasi",
-    "href": "portfolio/week-14.html#analisis-komunikasi",
+    "objectID": "portfolio/week-14.html#privacy-authority-dan-risk-review",
+    "href": "portfolio/week-14.html#privacy-authority-dan-risk-review",
     "title": "AI-Mediated Communication Design",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "Privacy, Authority, dan Risk Review",
+    "text": "Privacy, Authority, dan Risk Review\n\n\n\n\n\n\n\nDimensi Tinjauan\nAudit & Mitigasi yang Diterapkan\n\n\n\n\nPrivacy Leakage\nTidak memasukkan nomor telepon pribadi Pak Hendra, nama lengkap pejabat kampus, maupun tangkapan layar percakapan WhatsApp asli ke dalam prompt AI.\n\n\nAuthority Boundary\nKeputusan melepas stiker pukul 16.30 WIB dan jadwal melapor tatap muka pukul 13.30 WIB ditetapkan berdasarkan jadwal nyata penulis, bukan saran otomatis AI.\n\n\nHallucination & Overpromise\nMenghapus klaim normatif AI dan menggantinya dengan verifikasi fisik nyata (pembersihan bekas lem yang disaksikan petugas kebersihan, Pak Ujang).\n\n\nHuman-in-the-Loop\nPenulis membaca ulang draf dengan empati (perspective-taking), mengonfirmasi kebersihan tiang secara fisik terlebih dahulu, baru menekan tombol kirim secara manual.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#penggunaan-ai",
-    "href": "portfolio/week-14.html#penggunaan-ai",
+    "objectID": "portfolio/week-14.html#relationship-outcome-dan-human-learning",
+    "href": "portfolio/week-14.html#relationship-outcome-dan-human-learning",
     "title": "AI-Mediated Communication Design",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
-    "crumbs": [
-      "Beranda",
-      "AI-Mediated Communication Design"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
-    "title": "AI-Mediated Communication Design",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "Relationship Outcome dan Human Learning",
+    "text": "Relationship Outcome dan Human Learning\n\nRelationship Outcome: Pak Hendra membalas pesan dengan nada terbuka (“Terima kasih sudah cepat ditindaklanjuti dan koordinasi dengan Pak Ujang. Silakan lanjutkan uji coba di etalase stan sesuai kesepakatan.”). Relasi kepercayaan tetap terjaga karena kekeliruan ditangani dengan tindakan nyata sebelum meminta kelanjutan izin.\nHuman Learning: Penggunaan AI sebagai Coach membantu mendeteksi kalimat yang berpotensi terdengar defensif, tetapi kualitas pemulihan relasi tetap bergantung pada keberanian manusia mengambil tanggung jawab tunggal (single-point accountability) dan hadir secara fisik di lapangan.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1211,8 +1200,63 @@
     "objectID": "portfolio/week-14.html#self-assessment",
     "href": "portfolio/week-14.html#self-assessment",
     "title": "AI-Mediated Communication Design",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "section": "Self-Assessment",
+    "text": "Self-Assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence Singkat\n\n\n\n\nPerson & Character\n4\nMemetakan Pak Hendra sebagai pribadi penjaga ketertiban dengan riwayat kepercayaan sebelumnya, bukan sekadar penghambat birokrasi.\n\n\nObjective & State\n3\nMengidentifikasi pergeseran state ke arah waspada (defensive attention) akibat pelanggaran aturan atribut ruang dan menetapkan tujuan pemulihan kepercayaan.\n\n\nRepertoire, Language & AI\n4\nMembatasi peran AI sebagai Translator & Coach; menyusun person-centered prompt dan melakukan revisi kritis atas frasa normatif AI.\n\n\nResponse & Adaptation\n4\nMengganti bahasa defensif (“miskomunikasi internal”) menjadi tanggung jawab penuh koordinator yang disertai bukti tindakan lapangan.\n\n\nAgreement, Action & Relationship\n3\nMenjaga batas privasi data (zero leakage), menghormati otoritas pengelola, dan memulihkan kelanjutan uji coba tanpa merusak relasi.\n\n\n\nTotal Skor: 18/20 — Unggul.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#identitas-pengguna-dan-konteks-komunikasi",
+    "href": "portfolio/week-14.html#identitas-pengguna-dan-konteks-komunikasi",
+    "title": "AI-Mediated Communication Design",
+    "section": "1. Identitas Pengguna dan Konteks Komunikasi",
+    "text": "1. Identitas Pengguna dan Konteks Komunikasi\n\nNama Pengguna: Eka Suci Ramadhani (NIM: 18225063)\nNama Pribadi (Target): Pak Hendra (Pengelola Sarana & Fasilitas Kantin Kampus)\nDomain Komunikasi (Source 1.9):\n\nDiri Sendiri (Intrapribadi): Percakapan batin dan refleksi.\nKeluarga dan Sahabat (Relasi Dekat): Kehadiran dan dukungan emosional.\nRekan Kerja dan Pelanggan (Profesional): Penciptaan nilai dan koordinasi.\nTetangga dan Komunitas (Sosial/Kolektif): Deliberasi dan tindakan bersama.\nDunia (Publik): Kontribusi gagasan dan dampak luas.\n\nAnalisis Tiga Lapis Komunikasi:\n\nPribadi (Dignity & History): Pak Hendra adalah pengelola fasilitas yang bertanggung jawab menjaga kebersihan dan keselamatan koridor kantin. Pada musyawarah Minggu 11, beliau telah beritikad baik memberi izin uji coba kartu menu portabel dengan satu syarat utama: tidak menempelkan atribut pada tiang koridor umum. Janji dan kepercayaan tersebut wajib dihormati.\nKepribadian (Trends): Cenderung praktis, menghargai ketegasan tindakan dibandingkan penjelasan panjang lebar, dan sensitif terhadap potensi kerusakan fasilitas umum.\nPeran Naratif Anda: Koordinator lapangan tim mahasiswa yang bertanggung jawab penuh atas tata tertib anggota tim, hadir secara asertif untuk mengakui kekeliruan teknis, dan membuktikan perbaikan nyata di lapangan.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#instrumen-i-matriks-lampu-lalu-lintas-risiko-ai",
+    "href": "portfolio/week-14.html#instrumen-i-matriks-lampu-lalu-lintas-risiko-ai",
+    "title": "AI-Mediated Communication Design",
+    "section": "2. Instrumen I: Matriks ‘Lampu Lalu Lintas Risiko’ AI",
+    "text": "2. Instrumen I: Matriks ‘Lampu Lalu Lintas Risiko’ AI\n\nPenilaian Tingkat Risiko Kasus Ini: Kuning (Risiko Sedang)\n\nJustifikasi & Mitigasi: Pesan ini menyangkut klarifikasi pelanggaran prosedur ruang dan pemeliharaan izin kerja sama lapangan. AI hanya diizinkan menyusun struktur kerangka dan menguji kejernihan nada bahasa (Translator & Coach), sementara isi komitmen, pengakuan kesalahan, dan pengiriman akhir wajib ditinjau serta dieksekusi sepenuhnya oleh manusia.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#instrumen-ii-format-spesifikasi-kopilot-komunikasi",
+    "href": "portfolio/week-14.html#instrumen-ii-format-spesifikasi-kopilot-komunikasi",
+    "title": "AI-Mediated Communication Design",
+    "section": "3. Instrumen II: Format Spesifikasi Kopilot Komunikasi",
+    "text": "3. Instrumen II: Format Spesifikasi Kopilot Komunikasi\n\nMemori Relasi & Shared History:\n\nPada Minggu 11, Pak Hendra menyetujui uji coba Reusable Menu Card di 2 stan makanan berat dengan syarat dudukan kartu dipasang pada bibir etalase stan, bukan di tiang lorong.\n\nPak Ujang (petugas kebersihan) juga terlibat memantau kebersihan area sekitar stan uji coba.\n\nTujuan Transisi (TAIDA):\n\nTarget: Pak Hendra (Pengelola Sarana Kantin).\nAttention: Menunjukkan respons cepat dan penghormatan terhadap teguran beliau terkait stiker di tiang koridor.\nInterest: Membuktikan bahwa tim segera membersihkan atribut yang keliru pasang tanpa menyisakan bekas fisik.\nDesire: Meyakinkan beliau bahwa kelanjutan uji coba di bibir etalase stan aman dari risiko pelanggaran kebersihan.\nAction: Mendapatkan konfirmasi kelanjutan izin uji coba hingga hari Jumat dan jadwal pelaporan singkat tatap muka.\n\nPeran AI (Source 14.7):\n\nCermin (Refleksi diri) | [X] Pelatih (Latihan respons) | [X] Penerjemah (Alih ragam bahasa)\nKopilot (Penyusun draf) | [ ] Mediator (Pencari titik temu) | [ ] Agen Terdelegasi (Tugas terbatas)\n\nData Minimum:\nRingkasan konteks situasi (kelalaian pemasangan stiker panduan di tiang koridor kantin dan rencana pencabutannya) tanpa menyertakan nama lengkap asli pejabat kampus, nomor kontak pribadi, maupun tangkapan layar obrolan.\nKewenangan Keterlibatan AI:\n\nHanya membantu struktur/kerangka berpikir.\nMemperluas kosakata/repertoar bahasa.\nMenyusun draf sintesis pesan secara utuh.\n\nLarangan (Prohibitions):\nAI dilarang menggunakan nada defensif atau menyalahkan anggota tim lain, dilarang membuat janji perbaikan yang belum dikerjakan di lapangan, dan dilarang menilai karakter pengelola kantin.\nMitigasi Risiko:\nMemeriksa setiap kalimat hasil saran AI untuk menghapus frasa normatif/berbelit (“miskomunikasi internal”) dan memastikan seluruh klaim pembersihan stiker benar-benar sudah dilakukan secara fisik sebelum pesan dikirim.\nTinjauan Manusia:\nMembaca ulang pesan dengan membayangkan posisi Pak Hendra saat menerima pesan di tengah jam kerja yang padat, memastikan panjang pesan tetap ringkas (di bawah 120 kata), dan mengirimkan pesan secara manual.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#daftar-periksa-etika-the-final-gate",
+    "href": "portfolio/week-14.html#daftar-periksa-etika-the-final-gate",
+    "title": "AI-Mediated Communication Design",
+    "section": "4. Daftar Periksa Etika (The Final Gate)",
+    "text": "4. Daftar Periksa Etika (The Final Gate)\n\nApakah saya tetap memegang tanggung jawab penuh atas dampak relasional dari pesan ini? (Source E.1)\nApakah keluaran AI sudah saya periksa secara manual terhadap fakta, asumsi bias, dan ketepatan nada?\nApakah pesan ini menghormati martabat penerima sebagai pribadi (person) dan bukan sekadar kategori?\nApakah saya telah memastikan AI tidak digunakan untuk menangani konflik merah (konflik personal/etik)?\nApakah saya telah menyamarkan data sensitif sebelum diproses oleh AI?",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#pernyataan-transparansi-sesuai-lampiran-e.7",
+    "href": "portfolio/week-14.html#pernyataan-transparansi-sesuai-lampiran-e.7",
+    "title": "AI-Mediated Communication Design",
+    "section": "5. Pernyataan Transparansi (Sesuai Lampiran E.7)",
+    "text": "5. Pernyataan Transparansi (Sesuai Lampiran E.7)\n\n“Draf pesan klarifikasi ini disusun dengan bantuan AI sebagai Pelatih (Coach) dan Penerjemah (Translator) untuk menguji ketepatan nada profesional serta struktur kerangka pesan, namun penyuntingan substansi, tindakan perbaikan lapangan, keputusan akhir, dan tanggung jawab relasional sepenuhnya berada pada Eka Suci Ramadhani.”",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
