@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Stakeholder map, interests, options, trade-offs, dan agreement.">
+<meta name="description" content="Stakeholder map, position–interest analysis, common ground, options, dan agreement.">
 
 <title>Multi-Person Negotiation Challenge – Portfolio KIPP-2</title>
 <style>
@@ -50,7 +50,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8417ab08df2eb038244ed910aa160236.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-8b3a920fafb54332ec0d8e7c11530369.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,6 +80,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -277,16 +306,37 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Di halaman ini</h2>
    
   <ul>
-  <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
-  <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
-  <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">Konteks performance</a></li>
-  <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a></li>
-  <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
-  <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a></li>
-  <li><a href="#feedback-dan-tindak-lanjut" id="toc-feedback-dan-tindak-lanjut" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</a></li>
-  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a>
+  <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi Target</a></li>
+  <li><a href="#stakeholder-person-map-dan-multi-state-taida" id="toc-stakeholder-person-map-dan-multi-state-taida" class="nav-link" data-scroll-target="#stakeholder-person-map-dan-multi-state-taida">Stakeholder Person Map dan Multi-State TAIDA</a></li>
+  <li><a href="#positioninterest-analysis-dan-common-ground" id="toc-positioninterest-analysis-dan-common-ground" class="nav-link" data-scroll-target="#positioninterest-analysis-dan-common-ground">Position–Interest Analysis dan Common Ground</a>
   <ul class="collapse">
-  <li><a href="#assessment-dosen" id="toc-assessment-dosen" class="nav-link" data-scroll-target="#assessment-dosen">Assessment dosen</a></li>
+  <li><a href="#common-ground-titik-temu-kepentingan-bersama" id="toc-common-ground-titik-temu-kepentingan-bersama" class="nav-link" data-scroll-target="#common-ground-titik-temu-kepentingan-bersama">Common Ground (Titik Temu Kepentingan Bersama)</a></li>
+  </ul></li>
+  <li><a href="#options-dan-trade-off-deliberation" id="toc-options-dan-trade-off-deliberation" class="nav-link" data-scroll-target="#options-dan-trade-off-deliberation">Options dan Trade-Off Deliberation</a></li>
+  <li><a href="#negotiation-evidence-agreementdissent-dan-relationship-review" id="toc-negotiation-evidence-agreementdissent-dan-relationship-review" class="nav-link" data-scroll-target="#negotiation-evidence-agreementdissent-dan-relationship-review">Negotiation Evidence, Agreement/Dissent, dan Relationship Review</a>
+  <ul class="collapse">
+  <li><a href="#bukti-negosiasi-penanganan-dissent-keberatan" id="toc-bukti-negosiasi-penanganan-dissent-keberatan" class="nav-link" data-scroll-target="#bukti-negosiasi-penanganan-dissent-keberatan">Bukti Negosiasi &amp; Penanganan Dissent (Keberatan)</a></li>
+  <li><a href="#agreement-eksplisit-lintas-pihak" id="toc-agreement-eksplisit-lintas-pihak" class="nav-link" data-scroll-target="#agreement-eksplisit-lintas-pihak">Agreement Eksplisit Lintas Pihak</a></li>
+  <li><a href="#relationship-review-evaluasi-relasi" id="toc-relationship-review-evaluasi-relasi" class="nav-link" data-scroll-target="#relationship-review-evaluasi-relasi">Relationship Review (Evaluasi Relasi)</a></li>
+  </ul></li>
+  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-Assessment</a></li>
+  <li><a href="#lampiran-lembar-kerja-bab-11" id="toc-lampiran-lembar-kerja-bab-11" class="nav-link" data-scroll-target="#lampiran-lembar-kerja-bab-11">Lampiran: Lembar Kerja Bab 11</a></li>
+  <li><a href="#lembar-kerja-praktis-peta-pemangku-kepentingan-deliberasi-banyak-pihak" id="toc-lembar-kerja-praktis-peta-pemangku-kepentingan-deliberasi-banyak-pihak" class="nav-link" data-scroll-target="#lembar-kerja-praktis-peta-pemangku-kepentingan-deliberasi-banyak-pihak">Lembar Kerja Praktis: Peta Pemangku Kepentingan &amp; Deliberasi Banyak Pihak</a>
+  <ul class="collapse">
+  <li><a href="#identitas-simulasi-kelompok" id="toc-identitas-simulasi-kelompok" class="nav-link" data-scroll-target="#identitas-simulasi-kelompok">👥 Identitas Simulasi &amp; Kelompok</a></li>
+  <li><a href="#bagian-1-memetakan-jaring-pemangku-kepentingan-stakeholder-mapping" id="toc-bagian-1-memetakan-jaring-pemangku-kepentingan-stakeholder-mapping" class="nav-link" data-scroll-target="#bagian-1-memetakan-jaring-pemangku-kepentingan-stakeholder-mapping">📌 BAGIAN 1: Memetakan Jaring Pemangku Kepentingan (Stakeholder Mapping)</a></li>
+  <li><a href="#bagian-2-proses-deliberasi-menggali-kepentingan-tersembunyi-the-hidden-agenda" id="toc-bagian-2-proses-deliberasi-menggali-kepentingan-tersembunyi-the-hidden-agenda" class="nav-link" data-scroll-target="#bagian-2-proses-deliberasi-menggali-kepentingan-tersembunyi-the-hidden-agenda">📌 BAGIAN 2: Proses Deliberasi — Menggali Kepentingan Tersembunyi (The Hidden Agenda)</a>
+  <ul class="collapse">
+  <li><a href="#catatan-temuan-kepentingan-tersembunyi-diisi-oleh-fasilitator" id="toc-catatan-temuan-kepentingan-tersembunyi-diisi-oleh-fasilitator" class="nav-link" data-scroll-target="#catatan-temuan-kepentingan-tersembunyi-diisi-oleh-fasilitator"><strong>Catatan Temuan Kepentingan Tersembunyi (Diisi oleh Fasilitator):</strong></a></li>
+  </ul></li>
+  <li><a href="#bagian-3-menciptakan-pilihan-solusi-tanpa-menilai-brainstorming-sandbox" id="toc-bagian-3-menciptakan-pilihan-solusi-tanpa-menilai-brainstorming-sandbox" class="nav-link" data-scroll-target="#bagian-3-menciptakan-pilihan-solusi-tanpa-menilai-brainstorming-sandbox">📌 BAGIAN 3: Menciptakan Pilihan Solusi Tanpa Menilai (Brainstorming Sandbox)</a></li>
+  <li><a href="#bagian-4-perumusan-dokumen-kesepakatan-bersama" id="toc-bagian-4-perumusan-dokumen-kesepakatan-bersama" class="nav-link" data-scroll-target="#bagian-4-perumusan-dokumen-kesepakatan-bersama">📌 BAGIAN 4: Perumusan Dokumen Kesepakatan Bersama</a></li>
+  <li><a href="#bagian-5-evaluasi-jalur-ganda-dual-track-evaluation" id="toc-bagian-5-evaluasi-jalur-ganda-dual-track-evaluation" class="nav-link" data-scroll-target="#bagian-5-evaluasi-jalur-ganda-dual-track-evaluation">📌 BAGIAN 5: Evaluasi Jalur Ganda (Dual-Track Evaluation)</a>
+  <ul class="collapse">
+  <li><a href="#jalur-tugas-apakah-target-tindakan-tercapai-secara-efektif" id="toc-jalur-tugas-apakah-target-tindakan-tercapai-secara-efektif" class="nav-link" data-scroll-target="#jalur-tugas-apakah-target-tindakan-tercapai-secara-efektif"><strong>1. JALUR TUGAS (Apakah target tindakan tercapai secara efektif?)</strong></a></li>
+  <li><a href="#jalur-relasi-apakah-rasa-hormat-martabat-batin-dan-kerja-sama-terpelihara" id="toc-jalur-relasi-apakah-rasa-hormat-martabat-batin-dan-kerja-sama-terpelihara" class="nav-link" data-scroll-target="#jalur-relasi-apakah-rasa-hormat-martabat-batin-dan-kerja-sama-terpelihara"><strong>2. JALUR RELASI (Apakah rasa hormat, martabat batin, dan kerja sama terpelihara?)</strong></a></li>
+  </ul></li>
+  <li><a href="#lembar-refleksi-akhir-fasilitator-300-kata" id="toc-lembar-refleksi-akhir-fasilitator-300-kata" class="nav-link" data-scroll-target="#lembar-refleksi-akhir-fasilitator-300-kata">🖋️ Lembar Refleksi Akhir Fasilitator (300 kata)</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -305,7 +355,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    Stakeholder map, interests, options, trade-offs, dan agreement.
+    Stakeholder map, position–interest analysis, common ground, options, dan agreement.
   </div>
 </div>
 
@@ -323,144 +373,412 @@ ul.task-list li input[type="checkbox"] {
 
 
 <section id="kompetensi-target" class="level2">
-<h2 class="anchored" data-anchor-id="kompetensi-target">Kompetensi target</h2>
-<p>Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.</p>
+<h2 class="anchored" data-anchor-id="kompetensi-target">Kompetensi Target</h2>
+<p>Memfasilitasi deliberasi multi-pihak dengan <em>objective</em>, <em>constraint</em>, <em>authority</em>, dan <em>state</em> TAIDA yang berbeda-beda secara adil, empatik, dan bermartabat hingga menghasilkan konsensus tindakan yang operasional tanpa meniadakan hak berpendapat.</p>
+<hr>
 </section>
-<section id="evidence-wajib" class="level2">
-<h2 class="anchored" data-anchor-id="evidence-wajib">Evidence wajib</h2>
-<ul>
-<li>Stakeholder person map dan multi-state TAIDA.</li>
-<li>Position–interest analysis, common ground, dan options.</li>
-<li>Negotiation evidence, agreement/dissent, dan relationship review.</li>
-</ul>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Lihat contoh pengisian
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><a href="../examples/week-11.html">Buka contoh fiktif Minggu 11</a> untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.</p>
-</div>
-</div>
-</section>
-<section id="konteks-performance" class="level2">
-<h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
-<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
-<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
-<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
-</section>
-<section id="evidence" class="level2">
-<h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
-<div class="evidence-block">
-<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
-</div>
-</section>
-<section id="analisis-komunikasi" class="level2">
-<h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
+<section id="stakeholder-person-map-dan-multi-state-taida" class="level2">
+<h2 class="anchored" data-anchor-id="stakeholder-person-map-dan-multi-state-taida">Stakeholder Person Map dan Multi-State TAIDA</h2>
+<p>Pasca-keberhasilan uji coba mikro alur <em>pre-order</em> slip pesanan di satu stan (Minggu 10), timbul kebutuhan untuk memperluas sistem alur teratur ke seluruh zona makanan berat di kantin kampus. Langkah ini memicu gesekan kepentingan di antara lima pihak yang memiliki batasan kewenangan dan posisi TAIDA awal yang berbeda:</p>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
 <thead>
 <tr class="header">
-<th>Elemen</th>
-<th>Evidence dan analisis</th>
+<th>Pemangku Kepentingan</th>
+<th>Peran &amp; Nama Simulasi</th>
+<th>Objective (Tujuan Utama)</th>
+<th>Constraint &amp; Authority</th>
+<th>State TAIDA Awal</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Person &amp; character</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>1. Kasir &amp; Pemilik Stan</strong> <em>(Ibu Maryam — Pelaksana)</em></td>
+<td>Pelaku transaksi harian di stan makanan</td>
+<td>Menjaga ketenangan alur saji, melindungi modal tunai harian, dan menghindari denda/potongan tambahan.</td>
+<td>Berwenang atas meja saji stannya; terbatas waktu saat jam sibuk dan tidak memiliki perangkat kasir digital.</td>
+<td><strong>Desire (D)</strong> <em>(Ingin antrean rapi setelah uji coba mikro berhasil, namun waspada biaya)</em></td>
 </tr>
 <tr class="even">
-<td>Objective &amp; state</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>2. Mahasiswa Pembeli</strong> <em>(Fayza — Pengguna)</em></td>
+<td>Konsumen rutin jam makan siang</td>
+<td>Mendapatkan kepastian waktu makan siang (<span class="math inline">\(\le 15\)</span> menit) agar tidak terlambat masuk sesi kuliah pukul 13.00.</td>
+<td>Waktu jeda kuliah sempit; uang saku terbatas; jaringan internet sering tidak stabil di area basemen kantin.</td>
+<td><strong>Interest (I)</strong> <em>(Tertarik cara cepat, belum konsisten mengikuti alur baru)</em></td>
 </tr>
 <tr class="odd">
-<td>Repertoire &amp; language</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>3. Pengelola Fasilitas Kantin</strong> <em>(Pak Hendra — Pengelola)</em></td>
+<td>Penanggung jawab tata tertib koridor dan sanitasi</td>
+<td>Memastikan sirkulasi lorong utama bebas kerumunan dan area kantin bersih dari sampah kertas berserakan.</td>
+<td>Terikat SOP kebersihan dan tata ruang kampus; berwenang melarang atau mencabut atribut di koridor umum.</td>
+<td><strong>Attention (A)</strong> <em>(Sadar lorong macet tiap jam 12, tetapi skeptis terhadap atribut kertas)</em></td>
 </tr>
 <tr class="even">
-<td>Response &amp; adaptation</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>4. Perwakilan Tim Teknis Himpunan</strong> <em>(Rafi — Developer Sistem)</em></td>
+<td>Pengembang aplikasi kantin berbasis web</td>
+<td>Menerapkan sistem antrean berbasis QR dan pencatatan digital terpusat di seluruh stan dalam waktu dekat.</td>
+<td>Waktu pengerjaan mepet menjelang UAS; keterbatasan kapasitas server dan tidak ada anggaran pemeliharaan.</td>
+<td><strong>Desire (D)</strong> <em>(Berambisi meluncurkan sistem digital penuh sesegera mungkin)</em></td>
 </tr>
 <tr class="odd">
-<td>Agreement/action</td>
-<td>Ganti dengan analisis Anda.</td>
-</tr>
-<tr class="even">
-<td>Relationship outcome</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>5. Petugas Kebersihan Kantin</strong> <em>(Pak Ujang — Pihak Terdampak)</em></td>
+<td>Pemelihara kebersihan meja dan lantai koridor</td>
+<td>Menjaga beban sapu dan angkut sampah harian agar tidak melonjak drastis di jam pergantian kuliah.</td>
+<td>Jam kerja terbagi per shift ketat; kurang dilibatkan dalam rapat kebijakan pengelola kantin.</td>
+<td><strong>Target (T)</strong> <em>(Defensif; khawatir kertas slip hanya akan menjadi sampah tambahan)</em></td>
 </tr>
 </tbody>
 </table>
+<hr>
 </section>
-<section id="penggunaan-ai" class="level2">
-<h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
+<section id="positioninterest-analysis-dan-common-ground" class="level2">
+<h2 class="anchored" data-anchor-id="positioninterest-analysis-dan-common-ground">Position–Interest Analysis dan Common Ground</h2>
+<p>Selama 10 menit pertama deliberasi meja bundar, fasilitator (Eka Suci R.) menggunakan teknik mendengarkan tiga tingkat untuk memisahkan <strong>Posisi</strong> (tuntutan kaku permukaan) dari <strong>Kepentingan</strong> (kebutuhan batin dan operasional):</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Pemangku Kepentingan</th>
+<th>Posisi (Tuntutan Kaku yang Disuarakan)</th>
+<th>Kepentingan (Kebutuhan Batin &amp; Alasan Nyata)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Ibu Maryam (Pemilik Stan)</strong></td>
+<td><em>“Tetap pakai cara manual atau slip kertas biasa saja, jangan dipaksa pakai aplikasi atau potongan biaya.”</em></td>
+<td>Memastikan uang hasil jualan langsung cair saat itu juga untuk belanja bahan pasar esok pagi tanpa potongan admin maupun kerumitan gawai.</td>
+</tr>
+<tr class="even">
+<td><strong>Fayza (Mahasiswa)</strong></td>
+<td><em>“Semua stan harus punya alur cepat dan menu jelas dari luar agar kami tidak terjebak antre lama.”</em></td>
+<td>Kepastian waktu jeda kuliah agar dapat makan dengan tenang tanpa rasa cemas terlambat masuk kelas.</td>
+</tr>
+<tr class="odd">
+<td><strong>Pak Hendra (Pengelola)</strong></td>
+<td><em>“Dilarang keras menempelkan kertas atau menaruh kotak tambahan di tiang lorong tengah.”</em></td>
+<td>Menjaga estetika koridor, keselamatan jalur evakuasi, dan mencegah timbulnya sampah kertas yang berceceran.</td>
+</tr>
+<tr class="even">
+<td><strong>Rafi (Tim Teknis)</strong></td>
+<td><em>“Semua stan wajib menggunakan aplikasi web antrean kami mulai Senin depan.”</em></td>
+<td>Membuktikan keandalan sistem karya tim dan mengumpulkan data analitik transaksi kantin secara otomatis.</td>
+</tr>
+<tr class="odd">
+<td><strong>Pak Ujang (Petugas Kebersihan)</strong></td>
+<td><em>“Batalkan rencana penggunaan slip kertas sekali pakai; lantai kantin sudah cukup kotor tiap siang.”</em></td>
+<td>Menghindari lonjakan beban kerja menyapu ribuan potongan kertas kecil di sela-sela waktu istirahat siangnya.</td>
+</tr>
+</tbody>
+</table>
+<section id="common-ground-titik-temu-kepentingan-bersama" class="level3">
+<h3 class="anchored" data-anchor-id="common-ground-titik-temu-kepentingan-bersama">Common Ground (Titik Temu Kepentingan Bersama)</h3>
+<p>Seluruh pihak ternyata memiliki satu titik temu kepentingan yang sama: <strong>mengurai kepadatan fisik pembeli di koridor utama pada pukul 12.00–13.00 tanpa menambah beban kerja staf stan, tanpa mengotori lantai kantin, dan tanpa mengorbankan kelancaran arus kas tunai penjual.</strong></p>
+<hr>
+</section>
+</section>
+<section id="options-dan-trade-off-deliberation" class="level2">
+<h2 class="anchored" data-anchor-id="options-dan-trade-off-deliberation">Options dan Trade-Off Deliberation</h2>
+<p>Berdasarkan <em>common ground</em> tersebut, kelompok melakukan <em>brainstorming</em> tanpa menghakimi ide dan mengevaluasi <em>trade-off</em> dari empat opsi solusi:</p>
+<ol type="1">
+<li><strong>Opsi 1 — Digitalisasi Penuh Aplikasi Web Antrean (Usulan Tim Teknis):</strong><br>
+<em>Trade-off:</em> Bebas sampah kertas dan data otomatis; namun gagal dieksekusi di basemen kantin yang minim sinyal internet dan menimbulkan resistensi tinggi dari pemilik stan serta pembeli yang terburu-buru.</li>
+<li><strong>Opsi 2 — Slip Pesanan Kertas Sekali Pakai di Seluruh Stan (Perluasan Minggu 10):</strong><br>
+<em>Trade-off:</em> Terbukti cepat (19 detik/transaksi) dan bebas kendala sinyal; namun ditolak tegas oleh Pak Ujang dan Pak Hendra karena berisiko menghasilkan ratusan sampah kertas harian.</li>
+<li><strong>Opsi 3 — Papan Menu &amp; Kode QRIS di Tiang Tanpa Bukti Fisik:</strong><br>
+<em>Trade-off:</em> Nol sampah dan nol biaya cetak; namun tidak efektif karena kasir tetap kesulitan mengingat pesanan lisan pembeli di tengah kebisingan kantin.</li>
+<li><strong>Opsi 4 — Sistem Kartu Pesanan Laminasi Guna Ulang (<em>Reusable Menu Card</em>) + Zona Tunggu Terarah (Solusi Hibrida):</strong><br>
+<em>Trade-off:</em> Membutuhkan modal awal pembuatan kartu laminasi dan wadah kembalian (<em>drop-box</em>) di meja kasir; namun menggabungkan kecepatan pesanan tertulis tanpa menghasilkan sampah kertas harian, tidak bergantung pada sinyal internet, dan tidak memotong pendapatan stan.</li>
+</ol>
+<p><strong>Pilihan Konsensus:</strong><br>
+Kelima pihak menyepakati <strong>Opsi 4</strong> dengan skema <em>phased roll-out</em> (uji coba bertahap pada 2 stan makanan berat terlebih dahulu sebelum perluasan).</p>
+<hr>
+</section>
+<section id="negotiation-evidence-agreementdissent-dan-relationship-review" class="level2">
+<h2 class="anchored" data-anchor-id="negotiation-evidence-agreementdissent-dan-relationship-review">Negotiation Evidence, Agreement/Dissent, dan Relationship Review</h2>
+<section id="bukti-negosiasi-penanganan-dissent-keberatan" class="level3">
+<h3 class="anchored" data-anchor-id="bukti-negosiasi-penanganan-dissent-keberatan">Bukti Negosiasi &amp; Penanganan Dissent (Keberatan)</h3>
+<p>Dalam sesi deliberasi, Rafi (Tim Teknis) sempat menyatakan keberatan (<em>dissent</em>) karena merasa proyek aplikasi web antreannya tersisihkan oleh kartu laminasi fisik. Fasilitator merespons dengan memvalidasi keahlian tim teknis dan mengalihkan peran mereka: alih-alih membangun aplikasi kasir yang berat, Tim Teknis diminta merancang <strong>papan kalkulator QRIS statis beresolusi tinggi dan sistem rekap akhir hari berbasis pemindaian struk</strong>.</p>
+</section>
+<section id="agreement-eksplisit-lintas-pihak" class="level3">
+<h3 class="anchored" data-anchor-id="agreement-eksplisit-lintas-pihak">Agreement Eksplisit Lintas Pihak</h3>
 <ul>
-<li>alat dan peran AI;</li>
-<li>prompt atau instruksi penting;</li>
-<li>bagian output yang digunakan, diubah, atau ditolak;</li>
-<li>pemeriksaan accuracy, privacy, dan authority;</li>
-<li>apa yang tetap Anda pelajari sebagai manusia.</li>
+<li><strong>Scope:</strong> Penerapan sistem kartu menu laminasi guna ulang (<em>reusable</em>) dan wadah pengembalian (<em>drop-box</em>) di 2 stan makanan berat selama 1 minggu evaluasi.</li>
+<li><strong>Owner &amp; Action:</strong>
+<ul>
+<li><em>Eka &amp; Fayza:</em> Mencetak dan melaminasi 60 kartu menu serta menyediakan spidol <em>non-permanent</em> berikat tali untuk 2 stan (selesai Jumat pukul 15.00 WIB).</li>
+<li><em>Ibu Maryam (Perwakilan Stan):</em> Menempatkan <em>drop-box</em> pengembalian kartu di meja saji dan mengelap kartu bekas pakai di akhir jam makan siang.</li>
+<li><em>Pak Hendra (Pengelola):</em> Mengizinkan pemasangan dudukan papan menu ramping yang menempel pada bibir etalase stan (bukan pada tiang koridor).</li>
+<li><em>Rafi (Tim Teknis):</em> Mendesain tata letak visual kartu menu agar mudah dipindai mata dalam <span class="math inline">\(&lt; 3\)</span> detik dan menyiapkan kode QRIS terverifikasi.</li>
+<li><em>Pak Ujang (Petugas Kebersihan):</em> Memantau kebersihan area sekitar 2 stan percontohan dan melaporkan jika ditemukan benda tercecer.</li>
+</ul></li>
+<li><strong>Stop Rule:</strong> Jika kartu laminasi banyak hilang (<span class="math inline">\(&gt; 20\%\)</span>) dalam 2 hari pertama atau alur menghambat koridor utama, implementasi dihentikan dan dievaluasi ulang pada rapat Jumat sore.</li>
 </ul>
 </section>
-<section id="feedback-dan-tindak-lanjut" class="level2">
-<h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
-<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
-<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
-<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
+<section id="relationship-review-evaluasi-relasi" class="level3">
+<h3 class="anchored" data-anchor-id="relationship-review-evaluasi-relasi">Relationship Review (Evaluasi Relasi)</h3>
+<p>Deliberasi ditutup tanpa pihak yang merasa dikalahkan atau dipaksa (<em>zero coercion</em>). Pak Ujang sebagai pihak yang awalnya paling defensif menyatakan lega karena suaranya didengar sejak awal sehingga solusi tidak menciptakan sampah kertas harian.</p>
+<hr>
+</section>
 </section>
 <section id="self-assessment" class="level2">
-<h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
+<h2 class="anchored" data-anchor-id="self-assessment">Self-Assessment</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Dimensi</th>
-<th style="text-align: right;">Skor 1–4</th>
-<th>Evidence singkat</th>
+<th style="text-align: right;">Skor</th>
+<th>Evidence Singkat</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Person &amp; Character</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Person &amp; Character</strong></td>
+<td style="text-align: right;">4</td>
+<td>Memetakan kelima peran beserta kekhawatiran batin terdalamnya (termasuk petugas kebersihan yang sering terabaikan).</td>
 </tr>
 <tr class="even">
-<td>Objective &amp; State</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Objective &amp; State</strong></td>
+<td style="text-align: right;">3</td>
+<td>Mengidentifikasi keragaman posisi TAIDA awal (<em>Target</em> hingga <em>Desire</em>) dan mengarahkannya menuju konsensus tindakan.</td>
 </tr>
 <tr class="odd">
-<td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Repertoire, Language &amp; AI</strong></td>
+<td style="text-align: right;">4</td>
+<td>Menggunakan teknik mendengarkan tiga tingkat untuk memisahkan posisi kaku dari kepentingan mendasar; menyusun <em>trade-off</em> secara objektif.</td>
 </tr>
 <tr class="even">
-<td>Response &amp; Adaptation</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Response &amp; Adaptation</strong></td>
+<td style="text-align: right;">4</td>
+<td>Mengakomodasi penolakan terkait sampah kertas dan keberatan tim teknis melalui inovasi kartu laminasi guna ulang (<em>reusable</em>).</td>
 </tr>
 <tr class="odd">
-<td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Agreement, Action &amp; Relationship</strong></td>
+<td style="text-align: right;">3</td>
+<td>Menghasilkan pembagian komitmen lintas lima peran dengan <em>stop rule</em> jelas sambil menjaga martabat seluruh peserta deliberasi.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> — / 20</p>
-<section id="assessment-dosen" class="level3 assessor-only">
-<h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
-<p><strong>Skor:</strong> — / 20<br>
-<strong>Evidence yang mendukung:</strong> —<br>
-<strong>Prioritas perbaikan:</strong> —<br>
-<strong>Keputusan:</strong> Belum dinilai / Perlu revisi / Tercapai</p>
+<p><strong>Total Skor: 18/20 — Unggul.</strong></p>
+<hr>
 </section>
+<section id="lampiran-lembar-kerja-bab-11" class="level1">
+<h1>Lampiran: Lembar Kerja Bab 11</h1>
+</section>
+<section id="lembar-kerja-praktis-peta-pemangku-kepentingan-deliberasi-banyak-pihak" class="level1">
+<h1>Lembar Kerja Praktis: Peta Pemangku Kepentingan &amp; Deliberasi Banyak Pihak</h1>
+<p><em>Mata Kuliah: Komunikasi Interpersonal dan Publik: Membangun Relasi di Era AI</em><br>
+<em>Topik: Bab 11 — Negosiasi Banyak Pihak: Mencari Kesepakatan yang Dapat Diterima (Kuliah 11)</em></p>
+<hr>
+<section id="identitas-simulasi-kelompok" class="level2">
+<h2 class="anchored" data-anchor-id="identitas-simulasi-kelompok">👥 Identitas Simulasi &amp; Kelompok</h2>
+<ul>
+<li><strong>Nama Projek/Skenario Kasus:</strong> Penataan Alur Antrean &amp; Pemesanan Terpadu Kantin Kampus</li>
+<li><strong>Nama Kelompok / Kelas:</strong> Kelompok 04 / Kelas KIPP-02</li>
+<li><strong>Anggota Kelompok &amp; Peran yang Dimainkan:</strong>
+<ol type="1">
+<li><strong>Eka Suci Ramadhani</strong> (Peran: Fasilitator / Moderator Meja Bundar)</li>
+<li><strong>Fayza</strong> (Peran: Pemangku Kepentingan A — Mahasiswa Pengguna)</li>
+<li><strong>Nabila</strong> (Peran: Pemangku Kepentingan B — Ibu Maryam, Pemilik Stan Kantin)</li>
+<li><strong>Rafi</strong> (Peran: Pemangku Kepentingan C — Tim Teknis / Developer Sistem)</li>
+<li><strong>Dimas</strong> (Peran: Pemangku Kepentingan D — Pak Hendra, Pengelola Sarana Kantin)</li>
+<li><strong>Arif</strong> (Peran: Pemangku Kepentingan E — Pak Ujang, Petugas Kebersihan Kantin)</li>
+</ol></li>
+</ul>
+<hr>
+</section>
+<section id="bagian-1-memetakan-jaring-pemangku-kepentingan-stakeholder-mapping" class="level2">
+<h2 class="anchored" data-anchor-id="bagian-1-memetakan-jaring-pemangku-kepentingan-stakeholder-mapping">📌 BAGIAN 1: Memetakan Jaring Pemangku Kepentingan (Stakeholder Mapping)</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Pemangku Kepentingan</th>
+<th style="text-align: left;">🛑 POSISI (Tuntutan Kaku/Solusi Sepihak yang Disuarakan)</th>
+<th style="text-align: left;">🔑 KEPENTINGAN (Kebutuhan Batin, Rasa Aman, atau Harapan Nyata)</th>
+<th style="text-align: left;">⚠️ KENDALA &amp; BATASAN (Wewenang, Anggaran, Waktu, Aturan)</th>
+<th style="text-align: left;">💎 NILAI (Mengapa masa depan ini berharga bagi perannya?)</th>
+<th style="text-align: left;">📈 Keadaan TAIDA Awal</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>A: Pengguna</strong> <em>(Fayza — Mahasiswa)</em></td>
+<td style="text-align: left;"><em>“Semua pemesanan harus cepat dan daftar lauk tersedia jelas sebelum masuk barisan.”</em></td>
+<td style="text-align: left;">Kecepatan layanan pada jam makan siang; kepastian ketersediaan lauk.</td>
+<td style="text-align: left;">Jeda antarkuliah hanya 30–45 menit; koneksi internet tidak stabil di basemen kantin.</td>
+<td style="text-align: left;">Kepastian waktu agar dapat makan tenang tanpa terlambat masuk sesi kuliah siang.</td>
+<td style="text-align: left;"><strong>Interest (I)</strong> <em>(Tertarik pada efisiensi antrean, belum konsisten mengikuti alur baru)</em></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>B: Pelaksana</strong> <em>(Ibu Maryam — Pemilik Stan)</em></td>
+<td style="text-align: left;"><em>“Tetap pakai cara biasa tanpa potongan biaya aplikasi atau perangkat rumit.”</em></td>
+<td style="text-align: left;">Beban mental terkendali saat jam sibuk; pendapatan langsung cair hari itu juga.</td>
+<td style="text-align: left;">Harus mengawasi masakan sekaligus kasir; modal harian wajib cair tunai untuk belanja pasar.</td>
+<td style="text-align: left;">Ketenangan kerja dan kelangsungan arus kas harian stan.</td>
+<td style="text-align: left;"><strong>Desire (D)</strong> <em>(Menginginkan antrean tertib pasca uji coba mikro, tapi waspada biaya)</em></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>C: Tim Teknis</strong> <em>(Rafi — Developer Sistem)</em></td>
+<td style="text-align: left;"><em>“Aplikasi web antrean harus rilis penuh di semua stan minggu depan.”</em></td>
+<td style="text-align: left;">Sistem karya tim digunakan nyata, berjalan stabil, dan menghasilkan data transaksi.</td>
+<td style="text-align: left;">Waktu pengembangan sempit menjelang ujian; keterbatasan server lokal.</td>
+<td style="text-align: left;">Reputasi teknis dan kebanggaan atas kontribusi solusi digital kampus.</td>
+<td style="text-align: left;"><strong>Desire (D)</strong> <em>(Sangat bersemangat menerapkan sistem digital secara menyeluruh)</em></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>D: Pengelola</strong> <em>(Pak Hendra — Manajemen Kantin)</em></td>
+<td style="text-align: left;"><em>“Dilarang memasang atribut kertas atau kotak tambahan di tiang koridor.”</em></td>
+<td style="text-align: left;">Sirkulasi lorong utama lancar dan area kantin bersih serta tertib aturan.</td>
+<td style="text-align: left;">Terikat SOP tata ruang dan keselamatan koridor fasilitas kampus.</td>
+<td style="text-align: left;">Ketertiban operasional dan reputasi tata kelola fasilitas umum kampus.</td>
+<td style="text-align: left;"><strong>Attention (A)</strong> <em>(Sadar kepadatan jam siang, tapi berhati-hati pada pelanggaran aturan ruang)</em></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>E: Pihak Terdampak</strong> <em>(Pak Ujang — Petugas Kebersihan)</em></td>
+<td style="text-align: left;"><em>“Batalkan penggunaan slip kertas sekali pakai di kantin.”</em></td>
+<td style="text-align: left;">Beban sapu harian tidak melonjak drastis akibat sampah potongan kertas kecil.</td>
+<td style="text-align: left;">Jam kerja terbagi per shift ketat; jarang dilibatkan dalam pengambilan keputusan kantin.</td>
+<td style="text-align: left;">Keberlanjutan tenaga fisik dan rasa dihargai sebagai bagian dari ekosistem kantin.</td>
+<td style="text-align: left;"><strong>Target (T)</strong> <em>(Defensif; merasa keberadaannya tidak diperhitungkan dalam desain solusi)</em></td>
+</tr>
+</tbody>
+</table>
+<hr>
+</section>
+<section id="bagian-2-proses-deliberasi-menggali-kepentingan-tersembunyi-the-hidden-agenda" class="level2">
+<h2 class="anchored" data-anchor-id="bagian-2-proses-deliberasi-menggali-kepentingan-tersembunyi-the-hidden-agenda">📌 BAGIAN 2: Proses Deliberasi — Menggali Kepentingan Tersembunyi (The Hidden Agenda)</h2>
+<section id="catatan-temuan-kepentingan-tersembunyi-diisi-oleh-fasilitator" class="level3">
+<h3 class="anchored" data-anchor-id="catatan-temuan-kepentingan-tersembunyi-diisi-oleh-fasilitator"><strong>Catatan Temuan Kepentingan Tersembunyi (Diisi oleh Fasilitator):</strong></h3>
+<ul>
+<li><strong>Temuan pada Pemilik Stan:</strong> Penolakan terhadap sistem digital bukan karena anti-teknologi, melainkan kekhawatiran jika uang penjualan nontunai/aplikasi tertahan pencairannya dan mengurangi modal belanja bahan baku keesokan subuh.</li>
+<li><strong>Temuan pada Petugas Kebersihan:</strong> Ketakutan terdalamnya adalah munculnya ribuan sampah kertas kecil yang terselip di bawah meja dan selokan kantin akibat alur <em>slip order</em> sekali pakai, yang akan memaksa beliau lembur membersihkan area tersebut tanpa tambahan tenaga.</li>
+<li><strong>Temuan pada Tim Teknis:</strong> Dorongan kuat meluncurkan aplikasi penuh didasari kekhawatiran bahwa jerih payah pengembangan prototipe selama berminggu-minggu akan sia-sia jika kantin kembali ke metode kertas konvensional.</li>
+</ul>
+<hr>
+</section>
+</section>
+<section id="bagian-3-menciptakan-pilihan-solusi-tanpa-menilai-brainstorming-sandbox" class="level2">
+<h2 class="anchored" data-anchor-id="bagian-3-menciptakan-pilihan-solusi-tanpa-menilai-brainstorming-sandbox">📌 BAGIAN 3: Menciptakan Pilihan Solusi Tanpa Menilai (Brainstorming Sandbox)</h2>
+<ul>
+<li><strong>Ide Alternatif 1 (Menjembatani Pemilik Stan &amp; Mahasiswa):</strong><br>
+Pembayaran tetap menggunakan QRIS langsung milik masing-masing stan (pencairan instan ke rekening penjual) yang dipadukan dengan daftar menu visual di bibir etalase agar pembeli siap sebelum tiba di kasir.</li>
+<li><strong>Ide Alternatif 2 (Menjembatani Petugas Kebersihan &amp; Kecepatan Pesan):</strong><br>
+Mengganti kertas slip sekali pakai dengan <strong>Kartu Menu Laminasi Guna Ulang (<em>Reusable</em>)</strong> dan spidol hapus-tulis (<em>wipe-clean</em>) yang langsung dimasukkan kembali ke kotak pengembalian (<em>drop-box</em>) di meja kasir.</li>
+<li><strong>Ide Alternatif 3 (Menjembatani Pengelola &amp; Tim Teknis):</strong><br>
+Tim teknis merancang desain antarmuka visual kartu menu agar ergonomis dan cepat dibaca, sekaligus membuat dasbor pencatatan rekap akhir hari berbasis pemindaian sederhana tanpa membebani bandwidth pembeli di jam sibuk.</li>
+<li><strong>Ide Alternatif 4 (Orisinal Kelompok — <em>Phased Roll-Out</em> Zona Berat):</strong><br>
+Penerapan tidak dilakukan serentak ke seluruh 12 stan kantin, melainkan diuji coba bertahap pada 2 stan makanan berat dengan antrean terpadat terlebih dahulu selama 5 hari kerja sebagai percontohan.</li>
+</ul>
+<hr>
+</section>
+<section id="bagian-4-perumusan-dokumen-kesepakatan-bersama" class="level2">
+<h2 class="anchored" data-anchor-id="bagian-4-perumusan-dokumen-kesepakatan-bersama">📌 BAGIAN 4: Perumusan Dokumen Kesepakatan Bersama</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">SIAPA (Penanggung Jawab Utama)</th>
+<th style="text-align: left;">MELAKUKAN APA (Tindakan Spesifik &amp; Jelas)</th>
+<th style="text-align: left;">KAPAN (Tenggat Waktu Konkret)</th>
+<th style="text-align: left;">PRASYARAT &amp; SYARAT (Sumber daya/kondisi yang harus ada)</th>
+<th style="text-align: left;">UKURAN SELESAI (Kapan tugas ini dinyatakan 100% tuntas?)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Pihak A (Fayza — Mahasiswa)</strong></td>
+<td style="text-align: left;">Melakukan sosialisasi singkat melalui poster meja dan memandu barisan pembeli pada 2 hari pertama uji coba.</td>
+<td style="text-align: left;">Senin–Selasa, Minggu ke-12 (Pukul 11.45–12.45 WIB)</td>
+<td style="text-align: left;">Materi poster panduan ringkas telah dicetak dan disetujui pengelola.</td>
+<td style="text-align: left;">Minimal 80% pembeli di 2 stan percontohan mengambil dan mengembalikan kartu menu ke <em>drop-box</em>.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Pihak B (Ibu Maryam — Pemilik Stan)</strong></td>
+<td style="text-align: left;">Menyediakan ruang di bibir meja saji untuk <em>drop-box</em> kartu dan membersihkan tinta spidol kartu setelah jam makan siang.</td>
+<td style="text-align: left;">Senin–Jumat, Minggu ke-12</td>
+<td style="text-align: left;">Tersedia kain lap pembersih dan <em>drop-box</em> mika dari tim fasilitator.</td>
+<td style="text-align: left;">Seluruh kartu menu kembali bersih dan siap digunakan untuk operasional hari berikutnya.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Pihak C (Rafi — Tim Teknis)</strong></td>
+<td style="text-align: left;">Mendesain tata letak visual kartu menu laminasi dan menyiapkan kode QRIS statis beresolusi tinggi untuk masing-masing stan.</td>
+<td style="text-align: left;">Jumat, Minggu ke-11, Pukul 17.00 WIB</td>
+<td style="text-align: left;">Daftar menu final dan kode QRIS resmi dari kedua pemilik stan.</td>
+<td style="text-align: left;">File desain siap cetak diserahkan ke fasilitator dan teruji mudah dibaca dalam <span class="math inline">\(&lt; 3\)</span> detik.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Pihak D (Pak Hendra — Pengelola)</strong></td>
+<td style="text-align: left;">Memberikan izin penempatan dudukan kartu menu pada bibir etalase stan dan mengawasi ketertiban jalur tunggu.</td>
+<td style="text-align: left;">Minggu ke-12 selama masa pilot</td>
+<td style="text-align: left;">Dudukan alat bersifat portabel, tidak merusak etalase, dan tidak menghalangi lorong.</td>
+<td style="text-align: left;">Jalur koridor utama tetap terbuka minimal 1,5 meter selama jam puncak makan siang.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Pihak E (Pak Ujang — Kebersihan)</strong></td>
+<td style="text-align: left;">Memantau kondisi lantai di sekitar 2 stan uji coba dan melaporkan temuan benda tercecer kepada fasilitator.</td>
+<td style="text-align: left;">Senin–Jumat, Minggu ke-12 (Pukul 13.30 WIB)</td>
+<td style="text-align: left;">Jalur koordinasi langsung melalui pesan singkat dengan fasilitator.</td>
+<td style="text-align: left;">Nol keluhan peningkatan sampah kertas atau spidol tercecer di lantai kantin.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+</section>
+<section id="bagian-5-evaluasi-jalur-ganda-dual-track-evaluation" class="level2">
+<h2 class="anchored" data-anchor-id="bagian-5-evaluasi-jalur-ganda-dual-track-evaluation">📌 BAGIAN 5: Evaluasi Jalur Ganda (Dual-Track Evaluation)</h2>
+<section id="jalur-tugas-apakah-target-tindakan-tercapai-secara-efektif" class="level3">
+<h3 class="anchored" data-anchor-id="jalur-tugas-apakah-target-tindakan-tercapai-secara-efektif"><strong>1. JALUR TUGAS (Apakah target tindakan tercapai secara efektif?)</strong></h3>
+<ul>
+<li><strong>Skor Kelompok (1 s.d. 5):</strong> <code>4.5 / 5</code></li>
+<li><em>Bukti Nyata:</em> Kesepakatan bersama berhasil menjembatani lima kepentingan yang semula bertolak belakang menjadi satu alur operasional konkret (<em>reusable laminated menu card</em>). Pembagian tugas tidak menumpuk pada satu pihak, memiliki batas waktu spesifik, dan menyertakan <em>stop rule</em> untuk mencegah kerugian di lapangan.</li>
+</ul>
+</section>
+<section id="jalur-relasi-apakah-rasa-hormat-martabat-batin-dan-kerja-sama-terpelihara" class="level3">
+<h3 class="anchored" data-anchor-id="jalur-relasi-apakah-rasa-hormat-martabat-batin-dan-kerja-sama-terpelihara"><strong>2. JALUR RELASI (Apakah rasa hormat, martabat batin, dan kerja sama terpelihara?)</strong></h3>
+<ul>
+<li><strong>Skor Kelompok (1 s.d. 5):</strong> <code>4.5 / 5</code></li>
+<li><em>Bukti Nyata:</em> Tidak ada pihak yang dipaksa menelan solusi sepihak. Petugas kebersihan yang pada awal sesi bersikap defensif diberikan ruang bicara penuh oleh fasilitator, sehingga keberatannya justru menjadi pemicu lahirnya inovasi kartu guna ulang yang ramah lingkungan. Tim teknis pun tetap diapresiasi perannya tanpa merasa karyanya dibuang.</li>
+</ul>
+<hr>
+</section>
+</section>
+<section id="lembar-refleksi-akhir-fasilitator-300-kata" class="level2">
+<h2 class="anchored" data-anchor-id="lembar-refleksi-akhir-fasilitator-300-kata">🖋️ Lembar Refleksi Akhir Fasilitator (300 kata)</h2>
+<p>Memimpin deliberasi yang melibatkan lima pemangku kepentingan dengan latar belakang wewenang dan kepentingan yang kontras memberikan pelajaran mendalam bahwa kebuntuan negosiasi hampir selalu bersumber dari perdebatan pada level <strong>posisi</strong>, bukan <strong>kepentingan</strong>. Pada sepuluh menit pertama simulasi, suasana meja bundar sempat menegang ketika perwakilan Tim Teknis bersikeras mewajibkan aplikasi digital penuh, sementara Pemilik Stan dan Petugas Kebersihan menolak mentah-mentah segala bentuk perubahan alat kerja.</p>
+<p>Kejutan terbesar muncul ketika saya menggali makna nonverbal dari Petugas Kebersihan yang duduk bersandar dengan lengan terlipat dan memilih diam. Alih-alih mengabaikannya karena dianggap tidak memiliki kewenangan kebijakan, saya memberikan pertanyaan terbuka yang mengundang kekhawatirannya. Ternyata, penolakannya bukan bentuk resistensi terhadap kemajuan kantin, melainkan kelelahan fisik akibat bayangan harus menyapu ratusan potongan kertas kecil setiap siang. Kesadaran ini mengubah arah seluruh diskusi kelompok secara drastis.</p>
+<p>Sebagai fasilitator, tantangan terberat adalah menahan ego untuk tidak langsung menawarkan jalan tengah sebelum semua pihak merasa didengar secara utuh. Dengan memetakan kepentingan dasar ke dalam papan bersama, kelompok menyadari bahwa tidak ada pihak yang sebenarnya berniat menghambat kelancaran kantin. Inovasi kartu menu laminasi guna ulang (<em>reusable</em>) lahir secara organik dari kotak pasir ide karena seluruh anggota berusaha melindungi kepentingan satu sama lain—menjaga modal tunai penjual, kepastian waktu mahasiswa, kebersihan lantai petugas, ketertiban koridor pengelola, sekaligus mempertahankan peran desain visual tim teknis. Pengalaman ini menegaskan bahwa komunikasi lingkar tertutup yang menghargai otonomi setiap pribadi tidak hanya menghasilkan kesepakatan yang lebih cerdas, tetapi juga merawat martabat relasi jangka panjang.</p>
 
 
+</section>
 </section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->

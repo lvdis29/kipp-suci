@@ -7162,7 +7162,7 @@
     "href": "portfolio/week-11.html",
     "title": "Multi-Person Negotiation Challenge",
     "section": "",
-    "text": "Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.",
+    "text": "Memfasilitasi deliberasi multi-pihak dengan objective, constraint, authority, dan state TAIDA yang berbeda-beda secara adil, empatik, dan bermartabat hingga menghasilkan konsensus tindakan yang operasional tanpa meniadakan hak berpendapat.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -7173,73 +7173,51 @@
     "href": "portfolio/week-11.html#kompetensi-target",
     "title": "Multi-Person Negotiation Challenge",
     "section": "",
-    "text": "Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.",
+    "text": "Memfasilitasi deliberasi multi-pihak dengan objective, constraint, authority, dan state TAIDA yang berbeda-beda secara adil, empatik, dan bermartabat hingga menghasilkan konsensus tindakan yang operasional tanpa meniadakan hak berpendapat.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#evidence-wajib",
-    "href": "portfolio/week-11.html#evidence-wajib",
+    "objectID": "portfolio/week-11.html#stakeholder-person-map-dan-multi-state-taida",
+    "href": "portfolio/week-11.html#stakeholder-person-map-dan-multi-state-taida",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nStakeholder person map dan multi-state TAIDA.\nPosition–interest analysis, common ground, dan options.\nNegotiation evidence, agreement/dissent, dan relationship review.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 11 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "section": "Stakeholder Person Map dan Multi-State TAIDA",
+    "text": "Stakeholder Person Map dan Multi-State TAIDA\nPasca-keberhasilan uji coba mikro alur pre-order slip pesanan di satu stan (Minggu 10), timbul kebutuhan untuk memperluas sistem alur teratur ke seluruh zona makanan berat di kantin kampus. Langkah ini memicu gesekan kepentingan di antara lima pihak yang memiliki batasan kewenangan dan posisi TAIDA awal yang berbeda:\n\n\n\n\n\n\n\n\n\n\nPemangku Kepentingan\nPeran & Nama Simulasi\nObjective (Tujuan Utama)\nConstraint & Authority\nState TAIDA Awal\n\n\n\n\n1. Kasir & Pemilik Stan (Ibu Maryam — Pelaksana)\nPelaku transaksi harian di stan makanan\nMenjaga ketenangan alur saji, melindungi modal tunai harian, dan menghindari denda/potongan tambahan.\nBerwenang atas meja saji stannya; terbatas waktu saat jam sibuk dan tidak memiliki perangkat kasir digital.\nDesire (D) (Ingin antrean rapi setelah uji coba mikro berhasil, namun waspada biaya)\n\n\n2. Mahasiswa Pembeli (Fayza — Pengguna)\nKonsumen rutin jam makan siang\nMendapatkan kepastian waktu makan siang (\\(\\le 15\\) menit) agar tidak terlambat masuk sesi kuliah pukul 13.00.\nWaktu jeda kuliah sempit; uang saku terbatas; jaringan internet sering tidak stabil di area basemen kantin.\nInterest (I) (Tertarik cara cepat, belum konsisten mengikuti alur baru)\n\n\n3. Pengelola Fasilitas Kantin (Pak Hendra — Pengelola)\nPenanggung jawab tata tertib koridor dan sanitasi\nMemastikan sirkulasi lorong utama bebas kerumunan dan area kantin bersih dari sampah kertas berserakan.\nTerikat SOP kebersihan dan tata ruang kampus; berwenang melarang atau mencabut atribut di koridor umum.\nAttention (A) (Sadar lorong macet tiap jam 12, tetapi skeptis terhadap atribut kertas)\n\n\n4. Perwakilan Tim Teknis Himpunan (Rafi — Developer Sistem)\nPengembang aplikasi kantin berbasis web\nMenerapkan sistem antrean berbasis QR dan pencatatan digital terpusat di seluruh stan dalam waktu dekat.\nWaktu pengerjaan mepet menjelang UAS; keterbatasan kapasitas server dan tidak ada anggaran pemeliharaan.\nDesire (D) (Berambisi meluncurkan sistem digital penuh sesegera mungkin)\n\n\n5. Petugas Kebersihan Kantin (Pak Ujang — Pihak Terdampak)\nPemelihara kebersihan meja dan lantai koridor\nMenjaga beban sapu dan angkut sampah harian agar tidak melonjak drastis di jam pergantian kuliah.\nJam kerja terbagi per shift ketat; kurang dilibatkan dalam rapat kebijakan pengelola kantin.\nTarget (T) (Defensif; khawatir kertas slip hanya akan menjadi sampah tambahan)",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#konteks-performance",
-    "href": "portfolio/week-11.html#konteks-performance",
+    "objectID": "portfolio/week-11.html#positioninterest-analysis-dan-common-ground",
+    "href": "portfolio/week-11.html#positioninterest-analysis-dan-common-ground",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Position–Interest Analysis dan Common Ground",
+    "text": "Position–Interest Analysis dan Common Ground\nSelama 10 menit pertama deliberasi meja bundar, fasilitator (Eka Suci R.) menggunakan teknik mendengarkan tiga tingkat untuk memisahkan Posisi (tuntutan kaku permukaan) dari Kepentingan (kebutuhan batin dan operasional):\n\n\n\n\n\n\n\n\nPemangku Kepentingan\nPosisi (Tuntutan Kaku yang Disuarakan)\nKepentingan (Kebutuhan Batin & Alasan Nyata)\n\n\n\n\nIbu Maryam (Pemilik Stan)\n“Tetap pakai cara manual atau slip kertas biasa saja, jangan dipaksa pakai aplikasi atau potongan biaya.”\nMemastikan uang hasil jualan langsung cair saat itu juga untuk belanja bahan pasar esok pagi tanpa potongan admin maupun kerumitan gawai.\n\n\nFayza (Mahasiswa)\n“Semua stan harus punya alur cepat dan menu jelas dari luar agar kami tidak terjebak antre lama.”\nKepastian waktu jeda kuliah agar dapat makan dengan tenang tanpa rasa cemas terlambat masuk kelas.\n\n\nPak Hendra (Pengelola)\n“Dilarang keras menempelkan kertas atau menaruh kotak tambahan di tiang lorong tengah.”\nMenjaga estetika koridor, keselamatan jalur evakuasi, dan mencegah timbulnya sampah kertas yang berceceran.\n\n\nRafi (Tim Teknis)\n“Semua stan wajib menggunakan aplikasi web antrean kami mulai Senin depan.”\nMembuktikan keandalan sistem karya tim dan mengumpulkan data analitik transaksi kantin secara otomatis.\n\n\nPak Ujang (Petugas Kebersihan)\n“Batalkan rencana penggunaan slip kertas sekali pakai; lantai kantin sudah cukup kotor tiap siang.”\nMenghindari lonjakan beban kerja menyapu ribuan potongan kertas kecil di sela-sela waktu istirahat siangnya.\n\n\n\n\nCommon Ground (Titik Temu Kepentingan Bersama)\nSeluruh pihak ternyata memiliki satu titik temu kepentingan yang sama: mengurai kepadatan fisik pembeli di koridor utama pada pukul 12.00–13.00 tanpa menambah beban kerja staf stan, tanpa mengotori lantai kantin, dan tanpa mengorbankan kelancaran arus kas tunai penjual.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#evidence",
-    "href": "portfolio/week-11.html#evidence",
+    "objectID": "portfolio/week-11.html#options-dan-trade-off-deliberation",
+    "href": "portfolio/week-11.html#options-dan-trade-off-deliberation",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Options dan Trade-Off Deliberation",
+    "text": "Options dan Trade-Off Deliberation\nBerdasarkan common ground tersebut, kelompok melakukan brainstorming tanpa menghakimi ide dan mengevaluasi trade-off dari empat opsi solusi:\n\nOpsi 1 — Digitalisasi Penuh Aplikasi Web Antrean (Usulan Tim Teknis):\nTrade-off: Bebas sampah kertas dan data otomatis; namun gagal dieksekusi di basemen kantin yang minim sinyal internet dan menimbulkan resistensi tinggi dari pemilik stan serta pembeli yang terburu-buru.\nOpsi 2 — Slip Pesanan Kertas Sekali Pakai di Seluruh Stan (Perluasan Minggu 10):\nTrade-off: Terbukti cepat (19 detik/transaksi) dan bebas kendala sinyal; namun ditolak tegas oleh Pak Ujang dan Pak Hendra karena berisiko menghasilkan ratusan sampah kertas harian.\nOpsi 3 — Papan Menu & Kode QRIS di Tiang Tanpa Bukti Fisik:\nTrade-off: Nol sampah dan nol biaya cetak; namun tidak efektif karena kasir tetap kesulitan mengingat pesanan lisan pembeli di tengah kebisingan kantin.\nOpsi 4 — Sistem Kartu Pesanan Laminasi Guna Ulang (Reusable Menu Card) + Zona Tunggu Terarah (Solusi Hibrida):\nTrade-off: Membutuhkan modal awal pembuatan kartu laminasi dan wadah kembalian (drop-box) di meja kasir; namun menggabungkan kecepatan pesanan tertulis tanpa menghasilkan sampah kertas harian, tidak bergantung pada sinyal internet, dan tidak memotong pendapatan stan.\n\nPilihan Konsensus:\nKelima pihak menyepakati Opsi 4 dengan skema phased roll-out (uji coba bertahap pada 2 stan makanan berat terlebih dahulu sebelum perluasan).",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#analisis-komunikasi",
-    "href": "portfolio/week-11.html#analisis-komunikasi",
+    "objectID": "portfolio/week-11.html#negotiation-evidence-agreementdissent-dan-relationship-review",
+    "href": "portfolio/week-11.html#negotiation-evidence-agreementdissent-dan-relationship-review",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
-    "crumbs": [
-      "Beranda",
-      "Multi-Person Negotiation Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-11.html#penggunaan-ai",
-    "href": "portfolio/week-11.html#penggunaan-ai",
-    "title": "Multi-Person Negotiation Challenge",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
-    "crumbs": [
-      "Beranda",
-      "Multi-Person Negotiation Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-11.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-11.html#feedback-dan-tindak-lanjut",
-    "title": "Multi-Person Negotiation Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "Negotiation Evidence, Agreement/Dissent, dan Relationship Review",
+    "text": "Negotiation Evidence, Agreement/Dissent, dan Relationship Review\n\nBukti Negosiasi & Penanganan Dissent (Keberatan)\nDalam sesi deliberasi, Rafi (Tim Teknis) sempat menyatakan keberatan (dissent) karena merasa proyek aplikasi web antreannya tersisihkan oleh kartu laminasi fisik. Fasilitator merespons dengan memvalidasi keahlian tim teknis dan mengalihkan peran mereka: alih-alih membangun aplikasi kasir yang berat, Tim Teknis diminta merancang papan kalkulator QRIS statis beresolusi tinggi dan sistem rekap akhir hari berbasis pemindaian struk.\n\n\nAgreement Eksplisit Lintas Pihak\n\nScope: Penerapan sistem kartu menu laminasi guna ulang (reusable) dan wadah pengembalian (drop-box) di 2 stan makanan berat selama 1 minggu evaluasi.\nOwner & Action:\n\nEka & Fayza: Mencetak dan melaminasi 60 kartu menu serta menyediakan spidol non-permanent berikat tali untuk 2 stan (selesai Jumat pukul 15.00 WIB).\nIbu Maryam (Perwakilan Stan): Menempatkan drop-box pengembalian kartu di meja saji dan mengelap kartu bekas pakai di akhir jam makan siang.\nPak Hendra (Pengelola): Mengizinkan pemasangan dudukan papan menu ramping yang menempel pada bibir etalase stan (bukan pada tiang koridor).\nRafi (Tim Teknis): Mendesain tata letak visual kartu menu agar mudah dipindai mata dalam \\(&lt; 3\\) detik dan menyiapkan kode QRIS terverifikasi.\nPak Ujang (Petugas Kebersihan): Memantau kebersihan area sekitar 2 stan percontohan dan melaporkan jika ditemukan benda tercecer.\n\nStop Rule: Jika kartu laminasi banyak hilang (\\(&gt; 20\\%\\)) dalam 2 hari pertama atau alur menghambat koridor utama, implementasi dihentikan dan dievaluasi ulang pada rapat Jumat sore.\n\n\n\nRelationship Review (Evaluasi Relasi)\nDeliberasi ditutup tanpa pihak yang merasa dikalahkan atau dipaksa (zero coercion). Pak Ujang sebagai pihak yang awalnya paling defensif menyatakan lega karena suaranya didengar sejak awal sehingga solusi tidak menciptakan sampah kertas harian.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -7249,8 +7227,85 @@
     "objectID": "portfolio/week-11.html#self-assessment",
     "href": "portfolio/week-11.html#self-assessment",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "section": "Self-Assessment",
+    "text": "Self-Assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence Singkat\n\n\n\n\nPerson & Character\n4\nMemetakan kelima peran beserta kekhawatiran batin terdalamnya (termasuk petugas kebersihan yang sering terabaikan).\n\n\nObjective & State\n3\nMengidentifikasi keragaman posisi TAIDA awal (Target hingga Desire) dan mengarahkannya menuju konsensus tindakan.\n\n\nRepertoire, Language & AI\n4\nMenggunakan teknik mendengarkan tiga tingkat untuk memisahkan posisi kaku dari kepentingan mendasar; menyusun trade-off secara objektif.\n\n\nResponse & Adaptation\n4\nMengakomodasi penolakan terkait sampah kertas dan keberatan tim teknis melalui inovasi kartu laminasi guna ulang (reusable).\n\n\nAgreement, Action & Relationship\n3\nMenghasilkan pembagian komitmen lintas lima peran dengan stop rule jelas sambil menjaga martabat seluruh peserta deliberasi.\n\n\n\nTotal Skor: 18/20 — Unggul.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#identitas-simulasi-kelompok",
+    "href": "portfolio/week-11.html#identitas-simulasi-kelompok",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "👥 Identitas Simulasi & Kelompok",
+    "text": "👥 Identitas Simulasi & Kelompok\n\nNama Projek/Skenario Kasus: Penataan Alur Antrean & Pemesanan Terpadu Kantin Kampus\nNama Kelompok / Kelas: Kelompok 04 / Kelas KIPP-02\nAnggota Kelompok & Peran yang Dimainkan:\n\nEka Suci Ramadhani (Peran: Fasilitator / Moderator Meja Bundar)\nFayza (Peran: Pemangku Kepentingan A — Mahasiswa Pengguna)\nNabila (Peran: Pemangku Kepentingan B — Ibu Maryam, Pemilik Stan Kantin)\nRafi (Peran: Pemangku Kepentingan C — Tim Teknis / Developer Sistem)\nDimas (Peran: Pemangku Kepentingan D — Pak Hendra, Pengelola Sarana Kantin)\nArif (Peran: Pemangku Kepentingan E — Pak Ujang, Petugas Kebersihan Kantin)",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#bagian-1-memetakan-jaring-pemangku-kepentingan-stakeholder-mapping",
+    "href": "portfolio/week-11.html#bagian-1-memetakan-jaring-pemangku-kepentingan-stakeholder-mapping",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "📌 BAGIAN 1: Memetakan Jaring Pemangku Kepentingan (Stakeholder Mapping)",
+    "text": "📌 BAGIAN 1: Memetakan Jaring Pemangku Kepentingan (Stakeholder Mapping)\n\n\n\n\n\n\n\n\n\n\n\nPemangku Kepentingan\n🛑 POSISI (Tuntutan Kaku/Solusi Sepihak yang Disuarakan)\n🔑 KEPENTINGAN (Kebutuhan Batin, Rasa Aman, atau Harapan Nyata)\n⚠️ KENDALA & BATASAN (Wewenang, Anggaran, Waktu, Aturan)\n💎 NILAI (Mengapa masa depan ini berharga bagi perannya?)\n📈 Keadaan TAIDA Awal\n\n\n\n\nA: Pengguna (Fayza — Mahasiswa)\n“Semua pemesanan harus cepat dan daftar lauk tersedia jelas sebelum masuk barisan.”\nKecepatan layanan pada jam makan siang; kepastian ketersediaan lauk.\nJeda antarkuliah hanya 30–45 menit; koneksi internet tidak stabil di basemen kantin.\nKepastian waktu agar dapat makan tenang tanpa terlambat masuk sesi kuliah siang.\nInterest (I) (Tertarik pada efisiensi antrean, belum konsisten mengikuti alur baru)\n\n\nB: Pelaksana (Ibu Maryam — Pemilik Stan)\n“Tetap pakai cara biasa tanpa potongan biaya aplikasi atau perangkat rumit.”\nBeban mental terkendali saat jam sibuk; pendapatan langsung cair hari itu juga.\nHarus mengawasi masakan sekaligus kasir; modal harian wajib cair tunai untuk belanja pasar.\nKetenangan kerja dan kelangsungan arus kas harian stan.\nDesire (D) (Menginginkan antrean tertib pasca uji coba mikro, tapi waspada biaya)\n\n\nC: Tim Teknis (Rafi — Developer Sistem)\n“Aplikasi web antrean harus rilis penuh di semua stan minggu depan.”\nSistem karya tim digunakan nyata, berjalan stabil, dan menghasilkan data transaksi.\nWaktu pengembangan sempit menjelang ujian; keterbatasan server lokal.\nReputasi teknis dan kebanggaan atas kontribusi solusi digital kampus.\nDesire (D) (Sangat bersemangat menerapkan sistem digital secara menyeluruh)\n\n\nD: Pengelola (Pak Hendra — Manajemen Kantin)\n“Dilarang memasang atribut kertas atau kotak tambahan di tiang koridor.”\nSirkulasi lorong utama lancar dan area kantin bersih serta tertib aturan.\nTerikat SOP tata ruang dan keselamatan koridor fasilitas kampus.\nKetertiban operasional dan reputasi tata kelola fasilitas umum kampus.\nAttention (A) (Sadar kepadatan jam siang, tapi berhati-hati pada pelanggaran aturan ruang)\n\n\nE: Pihak Terdampak (Pak Ujang — Petugas Kebersihan)\n“Batalkan penggunaan slip kertas sekali pakai di kantin.”\nBeban sapu harian tidak melonjak drastis akibat sampah potongan kertas kecil.\nJam kerja terbagi per shift ketat; jarang dilibatkan dalam pengambilan keputusan kantin.\nKeberlanjutan tenaga fisik dan rasa dihargai sebagai bagian dari ekosistem kantin.\nTarget (T) (Defensif; merasa keberadaannya tidak diperhitungkan dalam desain solusi)",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#bagian-2-proses-deliberasi-menggali-kepentingan-tersembunyi-the-hidden-agenda",
+    "href": "portfolio/week-11.html#bagian-2-proses-deliberasi-menggali-kepentingan-tersembunyi-the-hidden-agenda",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "📌 BAGIAN 2: Proses Deliberasi — Menggali Kepentingan Tersembunyi (The Hidden Agenda)",
+    "text": "📌 BAGIAN 2: Proses Deliberasi — Menggali Kepentingan Tersembunyi (The Hidden Agenda)\n\nCatatan Temuan Kepentingan Tersembunyi (Diisi oleh Fasilitator):\n\nTemuan pada Pemilik Stan: Penolakan terhadap sistem digital bukan karena anti-teknologi, melainkan kekhawatiran jika uang penjualan nontunai/aplikasi tertahan pencairannya dan mengurangi modal belanja bahan baku keesokan subuh.\nTemuan pada Petugas Kebersihan: Ketakutan terdalamnya adalah munculnya ribuan sampah kertas kecil yang terselip di bawah meja dan selokan kantin akibat alur slip order sekali pakai, yang akan memaksa beliau lembur membersihkan area tersebut tanpa tambahan tenaga.\nTemuan pada Tim Teknis: Dorongan kuat meluncurkan aplikasi penuh didasari kekhawatiran bahwa jerih payah pengembangan prototipe selama berminggu-minggu akan sia-sia jika kantin kembali ke metode kertas konvensional.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#bagian-3-menciptakan-pilihan-solusi-tanpa-menilai-brainstorming-sandbox",
+    "href": "portfolio/week-11.html#bagian-3-menciptakan-pilihan-solusi-tanpa-menilai-brainstorming-sandbox",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "📌 BAGIAN 3: Menciptakan Pilihan Solusi Tanpa Menilai (Brainstorming Sandbox)",
+    "text": "📌 BAGIAN 3: Menciptakan Pilihan Solusi Tanpa Menilai (Brainstorming Sandbox)\n\nIde Alternatif 1 (Menjembatani Pemilik Stan & Mahasiswa):\nPembayaran tetap menggunakan QRIS langsung milik masing-masing stan (pencairan instan ke rekening penjual) yang dipadukan dengan daftar menu visual di bibir etalase agar pembeli siap sebelum tiba di kasir.\nIde Alternatif 2 (Menjembatani Petugas Kebersihan & Kecepatan Pesan):\nMengganti kertas slip sekali pakai dengan Kartu Menu Laminasi Guna Ulang (Reusable) dan spidol hapus-tulis (wipe-clean) yang langsung dimasukkan kembali ke kotak pengembalian (drop-box) di meja kasir.\nIde Alternatif 3 (Menjembatani Pengelola & Tim Teknis):\nTim teknis merancang desain antarmuka visual kartu menu agar ergonomis dan cepat dibaca, sekaligus membuat dasbor pencatatan rekap akhir hari berbasis pemindaian sederhana tanpa membebani bandwidth pembeli di jam sibuk.\nIde Alternatif 4 (Orisinal Kelompok — Phased Roll-Out Zona Berat):\nPenerapan tidak dilakukan serentak ke seluruh 12 stan kantin, melainkan diuji coba bertahap pada 2 stan makanan berat dengan antrean terpadat terlebih dahulu selama 5 hari kerja sebagai percontohan.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#bagian-4-perumusan-dokumen-kesepakatan-bersama",
+    "href": "portfolio/week-11.html#bagian-4-perumusan-dokumen-kesepakatan-bersama",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "📌 BAGIAN 4: Perumusan Dokumen Kesepakatan Bersama",
+    "text": "📌 BAGIAN 4: Perumusan Dokumen Kesepakatan Bersama\n\n\n\n\n\n\n\n\n\n\nSIAPA (Penanggung Jawab Utama)\nMELAKUKAN APA (Tindakan Spesifik & Jelas)\nKAPAN (Tenggat Waktu Konkret)\nPRASYARAT & SYARAT (Sumber daya/kondisi yang harus ada)\nUKURAN SELESAI (Kapan tugas ini dinyatakan 100% tuntas?)\n\n\n\n\nPihak A (Fayza — Mahasiswa)\nMelakukan sosialisasi singkat melalui poster meja dan memandu barisan pembeli pada 2 hari pertama uji coba.\nSenin–Selasa, Minggu ke-12 (Pukul 11.45–12.45 WIB)\nMateri poster panduan ringkas telah dicetak dan disetujui pengelola.\nMinimal 80% pembeli di 2 stan percontohan mengambil dan mengembalikan kartu menu ke drop-box.\n\n\nPihak B (Ibu Maryam — Pemilik Stan)\nMenyediakan ruang di bibir meja saji untuk drop-box kartu dan membersihkan tinta spidol kartu setelah jam makan siang.\nSenin–Jumat, Minggu ke-12\nTersedia kain lap pembersih dan drop-box mika dari tim fasilitator.\nSeluruh kartu menu kembali bersih dan siap digunakan untuk operasional hari berikutnya.\n\n\nPihak C (Rafi — Tim Teknis)\nMendesain tata letak visual kartu menu laminasi dan menyiapkan kode QRIS statis beresolusi tinggi untuk masing-masing stan.\nJumat, Minggu ke-11, Pukul 17.00 WIB\nDaftar menu final dan kode QRIS resmi dari kedua pemilik stan.\nFile desain siap cetak diserahkan ke fasilitator dan teruji mudah dibaca dalam \\(&lt; 3\\) detik.\n\n\nPihak D (Pak Hendra — Pengelola)\nMemberikan izin penempatan dudukan kartu menu pada bibir etalase stan dan mengawasi ketertiban jalur tunggu.\nMinggu ke-12 selama masa pilot\nDudukan alat bersifat portabel, tidak merusak etalase, dan tidak menghalangi lorong.\nJalur koridor utama tetap terbuka minimal 1,5 meter selama jam puncak makan siang.\n\n\nPihak E (Pak Ujang — Kebersihan)\nMemantau kondisi lantai di sekitar 2 stan uji coba dan melaporkan temuan benda tercecer kepada fasilitator.\nSenin–Jumat, Minggu ke-12 (Pukul 13.30 WIB)\nJalur koordinasi langsung melalui pesan singkat dengan fasilitator.\nNol keluhan peningkatan sampah kertas atau spidol tercecer di lantai kantin.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#bagian-5-evaluasi-jalur-ganda-dual-track-evaluation",
+    "href": "portfolio/week-11.html#bagian-5-evaluasi-jalur-ganda-dual-track-evaluation",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "📌 BAGIAN 5: Evaluasi Jalur Ganda (Dual-Track Evaluation)",
+    "text": "📌 BAGIAN 5: Evaluasi Jalur Ganda (Dual-Track Evaluation)\n\n1. JALUR TUGAS (Apakah target tindakan tercapai secara efektif?)\n\nSkor Kelompok (1 s.d. 5): 4.5 / 5\nBukti Nyata: Kesepakatan bersama berhasil menjembatani lima kepentingan yang semula bertolak belakang menjadi satu alur operasional konkret (reusable laminated menu card). Pembagian tugas tidak menumpuk pada satu pihak, memiliki batas waktu spesifik, dan menyertakan stop rule untuk mencegah kerugian di lapangan.\n\n\n\n2. JALUR RELASI (Apakah rasa hormat, martabat batin, dan kerja sama terpelihara?)\n\nSkor Kelompok (1 s.d. 5): 4.5 / 5\nBukti Nyata: Tidak ada pihak yang dipaksa menelan solusi sepihak. Petugas kebersihan yang pada awal sesi bersikap defensif diberikan ruang bicara penuh oleh fasilitator, sehingga keberatannya justru menjadi pemicu lahirnya inovasi kartu guna ulang yang ramah lingkungan. Tim teknis pun tetap diapresiasi perannya tanpa merasa karyanya dibuang.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#lembar-refleksi-akhir-fasilitator-300-kata",
+    "href": "portfolio/week-11.html#lembar-refleksi-akhir-fasilitator-300-kata",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "🖋️ Lembar Refleksi Akhir Fasilitator (300 kata)",
+    "text": "🖋️ Lembar Refleksi Akhir Fasilitator (300 kata)\nMemimpin deliberasi yang melibatkan lima pemangku kepentingan dengan latar belakang wewenang dan kepentingan yang kontras memberikan pelajaran mendalam bahwa kebuntuan negosiasi hampir selalu bersumber dari perdebatan pada level posisi, bukan kepentingan. Pada sepuluh menit pertama simulasi, suasana meja bundar sempat menegang ketika perwakilan Tim Teknis bersikeras mewajibkan aplikasi digital penuh, sementara Pemilik Stan dan Petugas Kebersihan menolak mentah-mentah segala bentuk perubahan alat kerja.\nKejutan terbesar muncul ketika saya menggali makna nonverbal dari Petugas Kebersihan yang duduk bersandar dengan lengan terlipat dan memilih diam. Alih-alih mengabaikannya karena dianggap tidak memiliki kewenangan kebijakan, saya memberikan pertanyaan terbuka yang mengundang kekhawatirannya. Ternyata, penolakannya bukan bentuk resistensi terhadap kemajuan kantin, melainkan kelelahan fisik akibat bayangan harus menyapu ratusan potongan kertas kecil setiap siang. Kesadaran ini mengubah arah seluruh diskusi kelompok secara drastis.\nSebagai fasilitator, tantangan terberat adalah menahan ego untuk tidak langsung menawarkan jalan tengah sebelum semua pihak merasa didengar secara utuh. Dengan memetakan kepentingan dasar ke dalam papan bersama, kelompok menyadari bahwa tidak ada pihak yang sebenarnya berniat menghambat kelancaran kantin. Inovasi kartu menu laminasi guna ulang (reusable) lahir secara organik dari kotak pasir ide karena seluruh anggota berusaha melindungi kepentingan satu sama lain—menjaga modal tunai penjual, kepastian waktu mahasiswa, kebersihan lantai petugas, ketertiban koridor pengelola, sekaligus mempertahankan peran desain visual tim teknis. Pengalaman ini menegaskan bahwa komunikasi lingkar tertutup yang menghargai otonomi setiap pribadi tidak hanya menghasilkan kesepakatan yang lebih cerdas, tetapi juga merawat martabat relasi jangka panjang.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
