@@ -1,25 +1,165 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "18/20"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
 ---
 
-## Kompetensi target
+## Kompetensi Target
 
-Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
+Memilih dan membatasi peran AI secara proporsional sambil menjaga kompetensi manusia (*human competence*), kejelasan otoritas (*authority*), dan keutuhan relasi (*relationship*) dalam situasi komunikasi berisiko sedang.
 
-## Evidence wajib
+---
 
-- Persons, characters, objective, dan state.
-- AI role, prompt/output, serta human revision.
-- Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
+## Persons, Characters, Objective, dan State
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+**Konteks Situasi:** Setelah 5 hari uji coba *Reusable Menu Card* di dua stan kantin (Minggu 11–13), tim teknis (Rafi) menempelkan stiker QRIS dan panduan alur berukuran A4 di tiang koridor tanpa konfirmasi ulang kepada Pengelola Sarana Kantin (Pak Hendra). Pak Hendra mengirimkan pesan bernada teguran singkat karena khawatir pelanggaran SOP kebersihan dinding koridor dan keluhan petugas kebersihan.
 
-{{< include ../includes/evidence-template.md >}}
+| Elemen | Pemetaan Konkret |
+|---|---|
+| **Target Person** | **Pak Hendra** (Pengelola Sarana & Fasilitas Kantin Kampus) — Pribadi yang menjunjung tinggi ketertiban aturan ruang, estetika fasilitas umum, dan akuntabilitas prosedur, namun terbuka pada inovasi jika tidak menambah beban kerja stafnya. |
+| **Communicator Character** | **Eka Suci Ramadhani** sebagai *Koordinator Lapangan Mahasiswa yang Bertanggung Jawab* — Mengakui kelalaian teknis tim tanpa menyalahkan anggota, menghormati otoritas pengelola, dan menawarkan perbaikan segera. |
+| **Objective Komunikasi** | Meredakan ketegangan akibat pemasangan stiker di tiang koridor, mengonfirmasi pencabutan atribut yang melanggar aturan hari itu juga, serta menjaga keberlanjutan izin uji coba 2 stan yang sudah berjalan tertib. |
+| **State TAIDA Saat Ini** | **Target / Defensive Attention** — Pak Hendra menyadari adanya pelanggaran atribut ruang dan berada dalam posisi waspada terhadap ketertiban area kantin. |
+| **Tingkat Risiko (Traffic Light)** | **Kuning (Risiko Sedang)** — Melibatkan perbaikan kekeliruan prosedural dan negosiasi batas izin ruang dalam ranah profesional-komunitas. |
+
+---
+
+## Pemilihan Peran AI dan Batas Kewenangan
+
+### Peran AI yang Dipilih: **Translator & Coach** (Sebelum Komunikasi)
+AI digunakan pada fase persiapan (*Before*) untuk dua fungsi terbatas:
+1. **Translator:** Membantu menyusun kerangka pesan teks formal-sopan yang ringkas dan objektif agar tidak terkesan defensif maupun berbelit-belit.
+2. **Coach:** Menguji apakah draf kalimat masih mengandung nada pembenaran diri (*excuse-making*) sebelum pesan dikirim secara manual oleh manusia.
+
+### Alasan Tidak Menggunakan Lebih Banyak AI (*Why Not Copilot Autopilot / Delegate*)
+1. **Menghindari Hilangnya Autentisitas (*Loss of Authenticity*):** Permohonan maaf atas kelalaian tim dan pengakuan tanggung jawab membutuhkan ketulusan manusia. Jika pesan terasa seperti hasil generatif kaku (*template* bot), Pak Hendra berisiko merasa tidak dihargai sebagai pribadi.
+2. **Keterbatasan Memori Relasi AI:** AI tidak mengalami langsung suasana musyawarah meja bundar di Minggu 11 saat Pak Hendra memberikan kepercayaan awal kepada tim. Konteks sejarah kepercayaan (*shared history*) ini hanya dapat dijaga oleh manusia.
+3. **Batas Otoritas (*Authority Error*):** AI tidak memiliki wewenang menjanjikan sanksi internal atau jadwal pembersihan fisik fasilitas kampus; seluruh komitmen tindakan harus diputuskan dan dipertanggungjawabkan langsung oleh koordinator mahasiswa.
+
+---
+
+## Person-Centered Prompt, Output AI, dan Human Revision
+
+### 1. Person-Centered Prompt (Input ke AI)
+> *"Bertindaklah sebagai Coach dan Translator komunikasi profesional. Saya (koordinator mahasiswa) perlu membalas pesan teguran dari Pak Hendra (Pengelola Sarana Kantin) terkait anggota tim saya yang keliru menempelkan stiker panduan di tiang koridor kantin tanpa izin. Konteks sejarah: minggu lalu beliau sudah mengizinkan uji coba kartu menu portabel di bibir etalase stan dengan syarat tidak merusak tiang. Tujuan saya: mengakui kelalaian secara jantan tanpa melempar kesalahan ke anggota tim, menginformasikan bahwa stiker sudah dilepas bersih hari ini, dan memohon izin melanjutkan uji coba hanya pada area etalase sesuai kesepakatan awal. Tolong beri struktur pesan singkat, sopan, tidak defensif, dan tandai jika ada kata yang terkesan mencari alasan. Jangan membuat janji berlebihan."*
+
+### 2. Output Awal AI (Ringkasan)
+> *"Yth. Bapak Hendra, mohon maaf atas ketidaknyamanan yang terjadi terkait pemasangan stiker di tiang koridor. Hal tersebut merupakan miskomunikasi internal tim kami. Kami telah mencabut stiker tersebut dan memastikan tidak ada bekas yang tertinggal. Kami sangat menghargai dukungan Bapak selama ini dan berharap uji coba kartu menu di etalase stan tetap dapat dilanjutkan sesuai prosedur yang berlaku. Terima kasih atas pengertian Bapak."*
+
+### 3. Human Revision (Penyuntingan Kritis oleh Eka)
+Hasil AI dinilai terlalu normatif dan mengandung frasa *"miskomunikasi internal tim kami"* yang berisiko terbaca sebagai upaya menghindar dari tanggung jawab. Pesan direvisi secara manual agar lebih personal, konkret, dan akuntabel:
+
+> *"Selamat sore, Pak Hendra. Terima kasih sudah langsung mengingatkan kami. Saya bertanggung jawab penuh atas kelalaian pemasangan stiker panduan di tiang koridor tadi siang, karena sebelumnya Bapak sudah menegaskan aturan untuk tidak menempelkan atribut di tiang umum.*  
+>   
+> *Sore ini pukul 16.30 WIB stiker tersebut sudah kami lepas seluruhnya dan permukaannya sudah kami bersihkan bersama Pak Ujang agar tidak menyisakan bekas lem. Untuk sisa masa uji coba sampai Jumat, seluruh atribut hanya kami pasang pada bibir etalase stan Ibu Maryam sesuai kesepakatan awal. Jika Bapak berkenan, besok siang pukul 13.30 WIB saya siap melapor langsung ke ruang pengelola untuk memastikan area tetap tertib. Terima kasih banyak atas kebijaksanaan Bapak."*
+
+---
+
+## Privacy, Authority, dan Risk Review
+
+| Dimensi Tinjauan | Audit & Mitigasi yang Diterapkan |
+|---|---|
+| **Privacy Leakage** | Tidak memasukkan nomor telepon pribadi Pak Hendra, nama lengkap pejabat kampus, maupun tangkapan layar percakapan WhatsApp asli ke dalam *prompt* AI. |
+| **Authority Boundary** | Keputusan melepas stiker pukul 16.30 WIB dan jadwal melapor tatap muka pukul 13.30 WIB ditetapkan berdasarkan jadwal nyata penulis, bukan saran otomatis AI. |
+| **Hallucination & Overpromise** | Menghapus klaim normatif AI dan menggantinya dengan verifikasi fisik nyata (pembersihan bekas lem yang disaksikan petugas kebersihan, Pak Ujang). |
+| **Human-in-the-Loop** | Penulis membaca ulang draf dengan empati (*perspective-taking*), mengonfirmasi kebersihan tiang secara fisik terlebih dahulu, baru menekan tombol kirim secara manual. |
+
+---
+
+## Relationship Outcome dan Human Learning
+
+- **Relationship Outcome:** Pak Hendra membalas pesan dengan nada terbuka (*"Terima kasih sudah cepat ditindaklanjuti dan koordinasi dengan Pak Ujang. Silakan lanjutkan uji coba di etalase stan sesuai kesepakatan."*). Relasi kepercayaan tetap terjaga karena kekeliruan ditangani dengan tindakan nyata sebelum meminta kelanjutan izin.
+- **Human Learning:** Penggunaan AI sebagai *Coach* membantu mendeteksi kalimat yang berpotensi terdengar defensif, tetapi kualitas pemulihan relasi tetap bergantung pada keberanian manusia mengambil tanggung jawab tunggal (*single-point accountability*) dan hadir secara fisik di lapangan.
+
+---
+
+## Self-Assessment
+
+| Dimensi | Skor | Evidence Singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Memetakan Pak Hendra sebagai pribadi penjaga ketertiban dengan riwayat kepercayaan sebelumnya, bukan sekadar penghambat birokrasi. |
+| **Objective & State** | 3 | Mengidentifikasi pergeseran *state* ke arah waspada (*defensive attention*) akibat pelanggaran aturan atribut ruang dan menetapkan tujuan pemulihan kepercayaan. |
+| **Repertoire, Language & AI** | 4 | Membatasi peran AI sebagai *Translator & Coach*; menyusun *person-centered prompt* dan melakukan revisi kritis atas frasa normatif AI. |
+| **Response & Adaptation** | 4 | Mengganti bahasa defensif (*"miskomunikasi internal"*) menjadi tanggung jawab penuh koordinator yang disertai bukti tindakan lapangan. |
+| **Agreement, Action & Relationship** | 3 | Menjaga batas privasi data (*zero leakage*), menghormati otoritas pengelola, dan memulihkan kelanjutan uji coba tanpa merusak relasi. |
+
+**Total Skor: 18/20 — Unggul.**
+
+---
+
+# Lampiran: Lembar Kerja Bab 14
+
+# Lembar Kerja Praktis: Spesifikasi Kopilot dan Manajemen Risiko AI
+
+---
+
+## 1. Identitas Pengguna dan Konteks Komunikasi
+
+- **Nama Pengguna:** Eka Suci Ramadhani (NIM: 18225063)
+- **Nama Pribadi (Target):** Pak Hendra (Pengelola Sarana & Fasilitas Kantin Kampus)
+- **Domain Komunikasi (Source 1.9):**
+  - [ ] **Diri Sendiri (Intrapribadi):** Percakapan batin dan refleksi.
+  - [ ] **Keluarga dan Sahabat (Relasi Dekat):** Kehadiran dan dukungan emosional.
+  - [X] **Rekan Kerja dan Pelanggan (Profesional):** Penciptaan nilai dan koordinasi.
+  - [ ] **Tetangga dan Komunitas (Sosial/Kolektif):** Deliberasi dan tindakan bersama.
+  - [ ] **Dunia (Publik):** Kontribusi gagasan dan dampak luas.
+- **Analisis Tiga Lapis Komunikasi:**
+  - **Pribadi (Dignity & History):** Pak Hendra adalah pengelola fasilitas yang bertanggung jawab menjaga kebersihan dan keselamatan koridor kantin. Pada musyawarah Minggu 11, beliau telah beritikad baik memberi izin uji coba kartu menu portabel dengan satu syarat utama: tidak menempelkan atribut pada tiang koridor umum. Janji dan kepercayaan tersebut wajib dihormati.
+  - **Kepribadian (Trends):** Cenderung praktis, menghargai ketegasan tindakan dibandingkan penjelasan panjang lebar, dan sensitif terhadap potensi kerusakan fasilitas umum.
+  - **Peran Naratif Anda:** Koordinator lapangan tim mahasiswa yang bertanggung jawab penuh atas tata tertib anggota tim, hadir secara asertif untuk mengakui kekeliruan teknis, dan membuktikan perbaikan nyata di lapangan.
+
+---
+
+## 2. Instrumen I: Matriks 'Lampu Lalu Lintas Risiko' AI
+
+- **Penilaian Tingkat Risiko Kasus Ini:** **Kuning (Risiko Sedang)**  
+- **Justifikasi & Mitigasi:** Pesan ini menyangkut klarifikasi pelanggaran prosedur ruang dan pemeliharaan izin kerja sama lapangan. AI hanya diizinkan menyusun struktur kerangka dan menguji kejernihan nada bahasa (*Translator & Coach*), sementara isi komitmen, pengakuan kesalahan, dan pengiriman akhir wajib ditinjau serta dieksekusi sepenuhnya oleh manusia.
+
+---
+
+## 3. Instrumen II: Format Spesifikasi Kopilot Komunikasi
+
+- **Memori Relasi & Shared History:**  
+  1. Pada Minggu 11, Pak Hendra menyetujui uji coba *Reusable Menu Card* di 2 stan makanan berat dengan syarat dudukan kartu dipasang pada bibir etalase stan, bukan di tiang lorong.  
+  2. Pak Ujang (petugas kebersihan) juga terlibat memantau kebersihan area sekitar stan uji coba.
+- **Tujuan Transisi (TAIDA):**
+  - **Target:** Pak Hendra (Pengelola Sarana Kantin).
+  - **Attention:** Menunjukkan respons cepat dan penghormatan terhadap teguran beliau terkait stiker di tiang koridor.
+  - **Interest:** Membuktikan bahwa tim segera membersihkan atribut yang keliru pasang tanpa menyisakan bekas fisik.
+  - **Desire:** Meyakinkan beliau bahwa kelanjutan uji coba di bibir etalase stan aman dari risiko pelanggaran kebersihan.
+  - **Action:** Mendapatkan konfirmasi kelanjutan izin uji coba hingga hari Jumat dan jadwal pelaporan singkat tatap muka.
+- **Peran AI (Source 14.7):**
+  - [ ] Cermin (Refleksi diri) | [X] Pelatih (Latihan respons) | [X] Penerjemah (Alih ragam bahasa)
+  - [ ] Kopilot (Penyusun draf) | [ ] Mediator (Pencari titik temu) | [ ] Agen Terdelegasi (Tugas terbatas)
+- **Data Minimum:**  
+  Ringkasan konteks situasi (kelalaian pemasangan stiker panduan di tiang koridor kantin dan rencana pencabutannya) tanpa menyertakan nama lengkap asli pejabat kampus, nomor kontak pribadi, maupun tangkapan layar obrolan.
+- **Kewenangan Keterlibatan AI:**
+  - [X] Hanya membantu struktur/kerangka berpikir.
+  - [X] Memperluas kosakata/repertoar bahasa.
+  - [ ] Menyusun draf sintesis pesan secara utuh.
+- **Larangan (Prohibitions):**  
+  AI dilarang menggunakan nada defensif atau menyalahkan anggota tim lain, dilarang membuat janji perbaikan yang belum dikerjakan di lapangan, dan dilarang menilai karakter pengelola kantin.
+- **Mitigasi Risiko:**  
+  Memeriksa setiap kalimat hasil saran AI untuk menghapus frasa normatif/berbelit (*"miskomunikasi internal"*) dan memastikan seluruh klaim pembersihan stiker benar-benar sudah dilakukan secara fisik sebelum pesan dikirim.
+- **Tinjauan Manusia:**  
+  Membaca ulang pesan dengan membayangkan posisi Pak Hendra saat menerima pesan di tengah jam kerja yang padat, memastikan panjang pesan tetap ringkas (di bawah 120 kata), dan mengirimkan pesan secara manual.
+
+---
+
+## 4. Daftar Periksa Etika (The Final Gate)
+
+- [X] Apakah saya tetap memegang tanggung jawab penuh atas dampak relasional dari pesan ini? (Source E.1)
+- [X] Apakah keluaran AI sudah saya periksa secara manual terhadap fakta, asumsi bias, dan ketepatan nada?
+- [X] Apakah pesan ini menghormati martabat penerima sebagai pribadi (person) dan bukan sekadar kategori?
+- [X] Apakah saya telah memastikan AI tidak digunakan untuk menangani konflik merah (konflik personal/etik)?
+- [X] Apakah saya telah menyamarkan data sensitif sebelum diproses oleh AI?
+
+---
+
+## 5. Pernyataan Transparansi (Sesuai Lampiran E.7)
+
+> *"Draf pesan klarifikasi ini disusun dengan bantuan AI sebagai Pelatih (Coach) dan Penerjemah (Translator) untuk menguji ketepatan nada profesional serta struktur kerangka pesan, namun penyuntingan substansi, tindakan perbaikan lapangan, keputusan akhir, dan tanggung jawab relasional sepenuhnya berada pada Eka Suci Ramadhani."*
