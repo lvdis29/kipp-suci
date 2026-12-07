@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-8b3a920fafb54332ec0d8e7c11530369.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-8417ab08df2eb038244ed910aa160236.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -318,8 +318,8 @@ ul.task-list li input[type="checkbox"] {
 <td>Indeks topik 04 dan Learning Path 04</td>
 <td>Wawancara terhadap 3 calon pengguna mahasiswa S1 lintas prodi (responden R01, R02, R03 — disamarkan; mahasiswa yang mengolah data survei organisasi, praktikum, dan tugas akhir) menunjukkan tiga masalah utama: (1) kesulitan mengaudit dan membersihkan dataset kotor (koma desimal, duplikat NIM, anomali batas nilai) saat memakai skrip AI naif, (2) kebingungan menguji apakah hasil statistik stabil terhadap metode imputasi nilai kosong dan dapat direproduksi rekan lain, serta (3) kecenderungan menyimpulkan korelasi langsung sebagai sebab-akibat.</td>
 <td>Eka Suci Ramadhani (NIM 18225063), koordinator tim (L/C)</td>
-<td>Issue: #22 (<code>https://github.com/azral1962/kipp-triune-academic-commons/issues/22</code>). PR: branch <code>tim-08/agent-package-coding-data</code> (<code>topics/04-coding-data/index.qmd</code> &amp; <code>learning-paths/04-coding-data.qmd</code>)</td>
-<td>Di-approve reviewer Tim 09 (Azka Atha’us Salam) pada 6 Des 2026; revisi pencatatan review dan status <code>reviewed</code> telah diperbarui pada branch PR; belum di-merge ke <code>main</code> (menunggu PR #29 <code>S-C02</code> di-merge lebih dulu agar tautan notebook dan visual tidak rusak).</td>
+<td>Issue: #22 (<code>https://github.com/azral1962/kipp-triune-academic-commons/issues/22</code>). PR: #22 (<code>https://github.com/azral1962/kipp-triune-academic-commons/pull/22</code>, branch <code>tim-08/agent-package-coding-data</code>)</td>
+<td>Di-approve reviewer Tim 09 (Azka Atha’us Salam) pada 6 Des 2026; revisi pencatatan review dan status <code>reviewed</code> telah diperbarui pada PR #22; belum di-merge ke <code>main</code> (menunggu PR #29 <code>S-C02</code> di-merge lebih dulu agar tautan notebook dan visual tidak rusak).</td>
 </tr>
 <tr class="even">
 <td>K-C02 Analisis data, validasi, dan reproduksibilitas (Knowledge)</td>
@@ -333,7 +333,7 @@ ul.task-list li input[type="checkbox"] {
 <td>sama</td>
 <td>Muhammad Rafi Fadillah (18225115), penulis</td>
 <td>Issue: #22. PR: #29 (<code>https://github.com/azral1962/kipp-triune-academic-commons/pull/29</code>, branch <code>tim-08/s-c02</code>)</td>
-<td>Notebook 8 sel lulus seluruh <code>assert</code> (<em>Restart &amp; Run All</em>) dan 2 grafik tersimpan di <code>visuals/</code>; PR #29 diajukan untuk di-merge pertama kali sebelum PR indeks agar aset tautan tersedia di <code>main</code>.</td>
+<td>Notebook 8 sel lulus seluruh <code>assert</code> (<em>Restart &amp; Run All</em>) dan 2 grafik tersimpan di <code>visuals/</code>; PR #29 diajukan untuk di-merge pertama kali sebelum PR #22 agar aset tautan tersedia di <code>main</code>.</td>
 </tr>
 <tr class="even">
 <td>P-C02 Data Analysis and Result Verification (AI Prompt)</td>
@@ -351,7 +351,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p>Kendala yang dialami: (1) pemisahan aset notebook (<code>notebooks/04_02_02_pandas_matplotlib_reproduksibilitas.ipynb</code>) dan dua visualisasi (<code>visuals/04_02_02_*.png</code>) ke dalam PR #29 (<code>S-C02</code>) milik Rafi membuat tautan pada PR indeks &amp; <em>learning path</em> belum terbaca di <code>main</code> sebelum PR #29 di-merge terlebih dahulu, sehingga tim mengoordinasikan urutan merge kepada pengelola repositori; (2) lima anggota bekerja menggunakan satu fork bersama (<code>lvdis29/kipp-triune-academic-commons</code>) dengan pemisahan branch per artefak (PR #29, PR #32, PR #33, dan PR indeks) serta pemisahan bagian khusus pada <code>C-C01</code> (PR #21) untuk mencegah <em>merge conflict</em> dengan Tim 07; serta (3) penyelarasan angka statistik (imputasi median <code>n = 142</code> vs eksklusi <code>n = 126</code>) dilakukan melalui implementasi ulang independen agar identik dengan dataset bersama Tim 07.</p>
+<p>Kendala yang dialami: (1) pemisahan aset notebook (<code>notebooks/04_02_02_pandas_matplotlib_reproduksibilitas.ipynb</code>) dan dua visualisasi (<code>visuals/04_02_02_*.png</code>) ke dalam PR #29 (<code>S-C02</code>) milik Rafi membuat tautan pada PR #22 (indeks &amp; <em>learning path</em>) belum terbaca di <code>main</code> sebelum PR #29 di-merge terlebih dahulu, sehingga tim mengoordinasikan urutan merge kepada pengelola repositori; (2) lima anggota bekerja menggunakan satu fork bersama (<code>lvdis29/kipp-triune-academic-commons</code>) dengan pemisahan branch per artefak (PR #22, PR #29, PR #32, PR #33) serta pemisahan bagian khusus pada <code>C-C01</code> (PR #21) untuk mencegah <em>merge conflict</em> dengan Tim 07; serta (3) penyelarasan angka statistik (imputasi median <code>n = 142</code> vs eksklusi <code>n = 126</code>) dilakukan melalui implementasi ulang independen agar identik dengan dataset bersama Tim 07.</p>
 <p>Status PR dan status review ditulis sesuai kenyataan pada tanggal 7 Desember 2026.</p>
 
 

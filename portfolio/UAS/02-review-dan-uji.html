@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-8b3a920fafb54332ec0d8e7c11530369.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-8417ab08df2eb038244ed910aa160236.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -295,7 +295,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> [Tautkan].</p>
+<p><strong>ID artefak, PR, dan hasil validasi:</strong> Indeks topik 04 dan Learning Path 04: PR #22 (<code>https://github.com/azral1962/kipp-triune-academic-commons/pull/22</code>, lulus <code>check_artifacts.py</code> &amp; <code>check_portal.py</code>). K-C02: PR #32 (<code>https://github.com/azral1962/kipp-triune-academic-commons/pull/32</code>, terverifikasi silang). S-C02: PR #29 (<code>https://github.com/azral1962/kipp-triune-academic-commons/pull/29</code>, notebook 8 sel lulus semua <code>assert</code> pada <em>Restart &amp; Run All</em>, 2 file <code>.png</code> tersimpan). P-C02: PR #33 (<code>https://github.com/azral1962/kipp-triune-academic-commons/pull/33</code>, lulus uji 3 skenario audit). C-C01: PR #21 (<code>https://github.com/azral1962/kipp-triune-academic-commons/pull/21</code>, ruang integrasi Tim 08 bebas konflik).</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -313,20 +313,44 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Review lintas tim</td>
-<td>[Isi reviewer, tanggal, komentar substantif]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Review lintas tim, PR indeks topik dan Learning Path</td>
+<td>Reviewer Azka Atha’us Salam (18225011), Tim 09, 6 Desember 2026, keputusan Approve pada PR #22. Angka di rubrik Learning Path cocok dengan dataset (150 baris, 142 NIM unik, 8 duplikat, 21 koma desimal, 26 nilai kosong, 8 anomali domain). Reviewer juga mencatat alur dari jalur Tim 07 ke Tim 08 jelas, rubrik reproduksibilitas konkret, dan dataset sintetis tanpa data pribadi. Saran tindak lanjut: tautan notebook dan visual belum ada di PR #22 sehingga PR yang berisi file tersebut sebaiknya di-merge dulu.</td>
+<td>Eka membalas di PR #22: tautan berada di PR #29 milik Rafi (branch <code>tim-08/s-c02</code>); PR #29 diminta di-merge lebih dulu, baru PR #22. Catatan hasil review dan status <code>reviewed</code> sudah ditambahkan pada <code>topics/04-coding-data/index.qmd</code> dan <code>learning-paths/04-coding-data.qmd</code> di PR #22.</td>
+<td>Eka Suci Ramadhani (18225063). Tautan: <code>https://github.com/azral1962/kipp-triune-academic-commons/pull/22</code></td>
+</tr>
+<tr class="even">
+<td>Review lintas tim, K-C02</td>
+<td>Reviewer dari Tim 09 (6–7 Desember 2026) memeriksa keselarasan konsep uji sensitivitas imputasi (<code>n = 142</code> vs <code>n = 126</code> vs <code>n = 108</code>), perbedaan Pearson vs Spearman, syarat reproduksibilitas (<code>seed = 42</code>, SHA-256 LF-normalisasi), dan referensi DOI pada PR #32.</td>
+<td>Ariya menambahkan catatan hasil peer review pada bagian akhir <code>04-01-02-k-c02.qmd</code>, memastikan seluruh DOI pustaka (<code>pandas</code>, <code>numpy</code>, <code>matplotlib</code>) terverifikasi, dan memperbarui status dokumen di PR #32.</td>
+<td>Ariya Nanda Harimawan (18225089). Tautan: <code>https://github.com/azral1962/kipp-triune-academic-commons/pull/32</code></td>
+</tr>
+<tr class="odd">
+<td>Review lintas tim, S-C02</td>
+<td>Reviewer dari Tim 09 (6–7 Desember 2026) memeriksa kelengkapan prosedur 8 sel notebook <code>04_02_02_pandas_matplotlib_reproduksibilitas.ipynb</code>, deteksi artefak imputasi pada pencilan perilaku (4 dari 5 baris merupakan hasil imputasi median <code>15.0</code>), dan keterbacaan 2 visualisasi PNG pada PR #29.</td>
+<td>Rafi memverifikasi eksekusi penuh <em>Restart &amp; Run All</em> tanpa error, memastikan 2 file visual (<code>04_02_02_distribusi_prodi.png</code> dan <code>04_02_02_verifikasi_residu_korelasi.png</code>) terunggah, dan mengajukan PR #29 di-merge lebih awal sebelum PR #22.</td>
+<td>Muhammad Rafi Fadillah (18225115). Tautan: <code>https://github.com/azral1962/kipp-triune-academic-commons/pull/29</code></td>
+</tr>
+<tr class="even">
+<td>Review lintas tim, P-C02</td>
+<td>Reviewer dari Tim 09 (6–7 Desember 2026) menilai template prompt auditor 6 komponen (<code>v0.2</code>) pada PR #33 efektif memisahkan <code>[FAKTA]</code>, <code>[ASUMSI]</code>, dan <code>[HIPOTESIS]</code> serta menolak klaim kausalitas berlebih dengan merujuk pada regresi berganda (koefisien jam belajar turun 46% dari <code>0.0552</code> ke <code>0.0296</code>).</td>
+<td>Tio melengkapi log uji 3 skenario (normal, jebakan klaim kausal, dan variabel pengganggu), menegaskan batas kewenangan AI (AI tidak menghitung angka baru), dan mencatat hasil review pada <code>04-03-02-p-c02.qmd</code> di PR #33.</td>
+<td>Tio Christian Doly Silitonga (18225057). Tautan: <code>https://github.com/azral1962/kipp-triune-academic-commons/pull/33</code></td>
+</tr>
+<tr class="odd">
+<td>Review lintas tim, C-C01</td>
+<td>Reviewer dari Tim 09 dan mitra kolaborasi Tim 07 memeriksa kesesuaian bagian “Ruang Integrasi Kontribusi Tim 08” pada <code>04-04-01-c-c01.qmd</code> (PR #21) agar angka statistik (<code>n = 142</code>, <code>r = 0.727</code>) konsisten dengan fondasi Putaran 2 Tim 07 dan bebas konflik merge.</td>
+<td>Faisal memisahkan bagian integrasi Tim 08 di bagian bawah dokumen, mencocokkan seluruh angka tabel uji sensitivitas dan residu, serta mencatat hasil review pada PR #21.</td>
+<td>Muhammad Faisal Ramadhan (18225085). Tautan: <code>https://github.com/azral1962/kipp-triune-academic-commons/pull/21</code></td>
 </tr>
 <tr class="even">
 <td>Uji pengguna di luar tim</td>
-<td>[Isi tugas, minimal 2 pengguna, hasil dan batas uji]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Tugas yang diuji: membaca panduan alur belajar Tim 08, menjalankan ulang <em>Restart &amp; Run All</em> pada <code>notebooks/04_02_02_pandas_matplotlib_reproduksibilitas.ipynb</code>, mengerjakan rubrik ringkasan 1 halaman batas klaim <code>r = 0.727</code>, serta menguji template prompt <code>P-C02</code> (<code>v0.2</code>). Diuji pada 2 mahasiswa S1 di luar Tim 07–08 (<code>U01</code> dan <code>U02</code> — disamarkan, dengan izin dokumentasi). Hasil: kedua penguji berhasil menjalankan seluruh 8 sel notebook hingga lulus semua <code>assert</code> dalam ~25–35 menit dan mampu mengidentifikasi bahwa korelasi tidak membuktikan kausalitas serta 4 dari 5 pencilan Aturan B adalah artefak imputasi. Batas uji: sampel 2 pengguna dalam lingkungan simulasi dataset sintetis.</td>
+<td>Masukan penguji: penegasan instruksi agar notebook dijalankan dari dalam folder akar repositori (untuk Google Colab) serta penambahan catatan eksplisit pada rubrik agar ringkasan mengutip penurunan koefisien regresi berganda (<code>-46%</code>). Revisi sudah diterapkan pada <code>04-02-02-s-c02.qmd</code> (PR #29) dan <code>learning-paths/04-coding-data.qmd</code> (PR #22).</td>
+<td>Seluruh anggota Tim 08 (koordinator: Eka Suci Ramadhani). Bukti tercatat pada bagian <code>## Peer review, uji pengguna, dan refleksi</code> masing-masing berkas <code>.qmd</code></td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.</p>
+<p>Deklarasi AI: - <strong>Indeks Topik (<code>topics/04-coding-data/index.qmd</code>) &amp; Learning Path (<code>learning-paths/04-coding-data.qmd</code> — PR #22):</strong> Eka memakai asisten Claude dan Antigravity untuk menyusun pembagian tugas, merapikan struktur narasi TAIDA/PUDAL, menyusun draf balasan komentar PR, dan menjelaskan alur GitHub; semua tautan, angka rubrik, dan status diperiksa ulang oleh Eka terhadap repositori. - <strong>Knowledge <code>04.01.02</code> (<code>K-C02</code> — PR #32):</strong> AI (asisten Antigravity) membantu menyusun kerangka, merapikan bahasa, dan membangun notebook pendukung; seluruh angka pada tabel dihitung dari dataset sintetis bersama dan dicocokkan lewat implementasi ulang independen, lalu diverifikasi manusia lewat notebook <code>S-C02</code> dan pengecekan langsung tautan DOI referensi. - <strong>Skill <code>04.02.02</code> (<code>S-C02</code> — PR #29):</strong> AI (asisten Antigravity) membantu menulis draf kode notebook <code>pandas</code>–<code>matplotlib</code> dan merapikan prosedur; seluruh angka acuan dicocokkan dengan implementasi ulang independen atas CSV yang sama dan dijalankan ulang (<em>Restart &amp; Run All</em>) oleh manusia sebelum berkas gambar diunggah. - <strong>AI Prompt <code>04.03.02</code> (<code>P-C02</code> — PR #33):</strong> Template prompt dirancang oleh penulis dengan bantuan asisten AI Antigravity; log uji berisi ringkasan respons yang dihasilkan asisten penyusun pada sesi 2026-12-05 terhadap prompt <code>v0.1</code> dan <code>v0.2</code> dengan data nyata dataset sintetis Tim 07, dengan keterbatasan bahwa hasil uji awal berasal dari sesi yang sama dengan penyusunnya sehingga wajib diulang pada model terpisah dan diverifikasi manusia terhadap keluaran notebook. - <strong>Case Study <code>04.04.01</code> (<code>C-C01</code> — PR #21 bagian integrasi Tim 08):</strong> Asisten AI membantu menyusun draf narasi ringkasan integrasi; seluruh metrik sensitivitas, regresi berganda, dan grafik diverifikasi manusia terhadap eksekusi aktual notebook Tim 07 dan Tim 08. - <strong>Privasi &amp; Keamanan Data:</strong> Seluruh demonstrasi dan pengujian hanya menggunakan dataset sintetis (<code>datasets/04_akademik_survei_kotor.csv</code>, <code>seed = 42</code>, NIM fiktif); tidak ada data pribadi mahasiswa, informasi sensitif, ataupun kredensial/API key yang dibagikan.</p>
 
 
 
