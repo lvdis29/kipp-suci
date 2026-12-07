@@ -295,7 +295,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/01-penugasan-kontribusi.html">Contoh</a></p>
-<p><strong>Tim, tema, periode dan tautan repo resmi:</strong> [Isi].</p>
+<p><strong>Tim, tema, periode dan tautan repo resmi:</strong> Tim 08 (Eka Suci Ramadhani, Muhammad Faisal Ramadhan, Ariya Nanda Harimawan, Muhammad Rafi Fadillah, Tio Christian Doly Silitonga); tema 04 “AI for Coding &amp; Data Analysis”, dipasangkan dengan Tim 07; periode 17 November 2026 – 7 Desember 2026 (3 minggu); repo resmi https://github.com/azral1962/kipp-triune-academic-commons. Repo kerja tim: https://github.com/lvdis29/kipp-triune-academic-commons.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -315,15 +315,44 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>[Isi]</td>
-<td>[Ringkas temuan minimal 3 calon pengguna per tim]</td>
-<td>[Isi]</td>
-<td>[Tautkan]</td>
-<td>[Isi status dan kendala]</td>
+<td>Indeks topik 04 dan Learning Path 04</td>
+<td>Wawancara terhadap 3 calon pengguna mahasiswa S1 lintas prodi (responden R01, R02, R03 — disamarkan; mahasiswa yang mengolah data survei organisasi, praktikum, dan tugas akhir) menunjukkan tiga masalah utama: (1) kesulitan mengaudit dan membersihkan dataset kotor (koma desimal, duplikat NIM, anomali batas nilai) saat memakai skrip AI naif, (2) kebingungan menguji apakah hasil statistik stabil terhadap metode imputasi nilai kosong dan dapat direproduksi rekan lain, serta (3) kecenderungan menyimpulkan korelasi langsung sebagai sebab-akibat.</td>
+<td>Eka Suci Ramadhani (NIM 18225063), koordinator tim (L/C)</td>
+<td>Issue: #22 (<code>https://github.com/azral1962/kipp-triune-academic-commons/issues/22</code>). PR: branch <code>tim-08/agent-package-coding-data</code> (<code>topics/04-coding-data/index.qmd</code> &amp; <code>learning-paths/04-coding-data.qmd</code>)</td>
+<td>Di-approve reviewer Tim 09 (Azka Atha’us Salam) pada 6 Des 2026; revisi pencatatan review dan status <code>reviewed</code> telah diperbarui pada branch PR; belum di-merge ke <code>main</code> (menunggu PR <code>S-C02</code> di-merge lebih dulu agar tautan notebook dan visual tidak rusak).</td>
+</tr>
+<tr class="even">
+<td>K-C02 Analisis data, validasi, dan reproduksibilitas (Knowledge)</td>
+<td>sama dengan baris pertama</td>
+<td>Ariya Nanda Harimawan (18225089), penulis</td>
+<td>Issue: #22 (sub-tugas <code>K-C02</code>). PR: branch <code>tim-08/k-c02</code> (<code>topics/04-coding-data/01-knowledge/04-01-02-k-c02.qmd</code>)</td>
+<td>Draf lengkap dan terverifikasi silang; PR diajukan untuk review lintas tim (Tim 09) dan pencatatan uji pengguna sebelum merge ke <code>main</code>.</td>
+</tr>
+<tr class="odd">
+<td>S-C02 Notebook Pandas dan Matplotlib (Skill) beserta notebook dan dua visual</td>
+<td>sama</td>
+<td>Muhammad Rafi Fadillah (18225115), penulis</td>
+<td>Issue: #22 (sub-tugas <code>S-C02</code>). PR: branch <code>tim-08/s-c02</code> (<code>04-02-02-s-c02.qmd</code>, notebook <code>.ipynb</code>, dan 2 file visual <code>.png</code>)</td>
+<td>Notebook 8 sel lulus seluruh <code>assert</code> (<em>Restart &amp; Run All</em>) dan 2 grafik tersimpan di <code>visuals/</code>; PR diajukan untuk di-merge pertama kali sebelum PR indeks agar aset tautan tersedia di <code>main</code>.</td>
+</tr>
+<tr class="even">
+<td>P-C02 Data Analysis and Result Verification (AI Prompt)</td>
+<td>sama</td>
+<td>Tio Christian Doly Silitonga (18225057), penulis</td>
+<td>Issue: #22 (sub-tugas <code>P-C02</code>). PR: branch <code>tim-08/p-c02</code> (<code>topics/04-coding-data/03-ai-prompts/04-03-02-p-c02.qmd</code>)</td>
+<td>Template prompt <code>v0.2</code> dan log uji 3 skenario selesai diuji; PR diajukan untuk review lintas tim (Tim 09) dan uji pengguna sebelum merge ke <code>main</code>.</td>
+</tr>
+<tr class="odd">
+<td>C-C01 Analisis dataset akademik dengan verifikasi (Case, bagian integrasi Tim 08)</td>
+<td>sama</td>
+<td>Muhammad Faisal Ramadhan (18225085), penulis; Tim 07 menulis bagian Tim 07</td>
+<td>Issue: #22 (kolaborasi <code>C-C01</code>). PR: bagian integrasi Tim 08 pada <code>topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd</code> (PR #21)</td>
+<td>Bagian integrasi Tim 08 disusun pada bagian terpisah untuk mencegah konflik merge dengan Tim 07; diajukan untuk review lintas tim sebelum merge ke <code>main</code>.</td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.</p>
+<p>Kendala yang dialami: (1) pemisahan aset notebook (<code>notebooks/04_02_02_pandas_matplotlib_reproduksibilitas.ipynb</code>) dan dua visualisasi (<code>visuals/04_02_02_*.png</code>) ke dalam PR <code>S-C02</code> milik Rafi membuat tautan pada PR indeks &amp; <em>learning path</em> belum terbaca di <code>main</code> sebelum PR <code>S-C02</code> di-merge terlebih dahulu, sehingga tim mengoordinasikan urutan merge kepada pengelola repositori; (2) lima anggota bekerja menggunakan satu fork bersama (<code>lvdis29/kipp-triune-academic-commons</code>) dengan pemisahan branch per artefak dan pemisahan bagian khusus pada <code>C-C01</code> untuk mencegah <em>merge conflict</em> dengan Tim 07; serta (3) penyelarasan angka statistik (imputasi median <code>n = 142</code> vs eksklusi <code>n = 126</code>) dilakukan melalui implementasi ulang independen agar identik dengan dataset bersama Tim 07.</p>
+<p>Status PR dan status review ditulis sesuai kenyataan pada tanggal 7 Desember 2026.</p>
 
 
 
