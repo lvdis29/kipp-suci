@@ -1,0 +1,92 @@
+---
+pagetitle: "Eka Suci Ramadhani · Slide TAIDA · Cek Dulu Sebelum Kamu Kutip"
+lang: id
+format:
+  revealjs:
+    slide-number: true
+    footer: "Eka Suci Ramadhani (18225063) · II2100 KIPP 2026 · Cek dulu sebelum kamu kutip"
+    theme: simple
+    width: 1280
+    height: 720
+---
+
+## T — Target: cek referensi AI dalam tiga langkah {.smaller}
+
+**Untuk siapa:** mahasiswa S1 yang memakai AI untuk menulis laporan, makalah, atau tugas akhir.
+
+**Setelah ini, kamu bisa:**
+
+1. **Cari** judul referensi di basis data tepercaya, bukan bertanya ke AI
+2. **Cocokkan** penulis, tahun, jurnal, dan DOI
+3. **Baca** abstraknya: apakah mendukung kalimat yang kamu tulis?
+
+Tidak ketemu atau tidak cocok? **Jangan dipakai.**
+
+*Eka Suci Ramadhani · 18225063*
+
+::: notes
+(±1 menit) Perkenalkan diri. Jelaskan bahwa pesan ini singkat: tiga langkah memeriksa satu referensi. Tanyakan ke audiens: siapa yang pernah meminta AI mencarikan referensi untuk tugas?
+:::
+
+## A — Attention: referensinya terlihat nyata, tapi tidak ada {.smaller}
+
+<div style="font-size:0.9em">
+<p><b>GPT-3.5</b> · 636 sitasi, 42 topik</p>
+<div style="background:#eee;width:100%;height:34px;border-radius:4px"><div style="background:#b3402f;width:55%;height:34px;border-radius:4px;color:#fff;padding-left:10px;line-height:34px"><b>55% fiktif</b></div></div>
+<p><b>GPT-4</b> · 636 sitasi, 42 topik</p>
+<div style="background:#eee;width:100%;height:34px;border-radius:4px"><div style="background:#d98e04;width:18%;height:34px;border-radius:4px;color:#fff;padding-left:10px;line-height:34px"><b>18% fiktif</b></div></div>
+<p><b>GPT-3.5, artikel medis</b> · 115 referensi</p>
+<div style="background:#eee;width:100%;height:34px;border-radius:4px"><div style="background:#b3402f;width:47%;height:34px;border-radius:4px;color:#fff;padding-left:10px;line-height:34px"><b>47% fiktif</b>, 46% nyata tapi tidak akurat</div></div>
+</div>
+
+Sitasi palsu **tampak sah**, dan AI sering salah saat ditanya "apakah sitasi ini benar?"
+
+<small>Walters & Wilder (2023); Bhattacharyya dkk. (2023). Model tahun 2023, angka hari ini bisa berbeda.</small>
+
+::: notes
+(±1 menit) Tunjukkan tiga batang. Tekankan dua hal: sitasi palsu tampak meyakinkan, dan bertanya ke AI apakah sitasinya benar bukan cara verifikasi yang andal. Sebutkan jujur bahwa itu model 2023.
+:::
+
+## I — Interest: yang tanda tangan di tulisan itu kamu {.smaller}
+
+- Dosen dan penguji menganggap **setiap rujukan bisa dibuka**
+- Satu rujukan yang tidak ada membuat **seluruh tulisan dipertanyakan**
+- Yang bertanggung jawab adalah **mahasiswa**, bukan alat yang menghasilkannya
+- Kekhawatiran integritas akademik muncul justru karena AI mudah membuat teks akademik
+
+> Masalahnya muncul tepat ketika kamu menempelkan daftar pustaka ke dokumen.
+
+::: notes
+(±1 menit) Hubungkan ke pengalaman audiens: tugas besar, laporan, tugas akhir. Jelaskan bahwa ini bukan soal melarang AI, tetapi soal siapa yang menjamin sumbernya.
+:::
+
+## D — Desire: tulisan yang bisa kamu pertanggungjawabkan {.smaller}
+
+**Yang kamu dapat:**
+
+- Setiap rujukan **bisa dibuka dan dijelaskan** kalau ditanya
+- Lebih kecil risiko **temuan mendadak** saat review atau sidang
+- Tulisan lebih mudah **dipertanggungjawabkan**
+
+**Peran AI tetap ada:** membantu mencari kata kunci dan arah bacaan.
+**Keputusan memakai sumber:** tetap pada sumber yang **sudah kamu periksa sendiri**.
+
+::: notes
+(±1 menit) Tekankan manfaat realistis, bukan janji berlebihan. AI tidak dilarang, hanya diposisikan sebagai pembantu pencarian.
+:::
+
+## A — Action: coba pada lima referensimu {.smaller}
+
+1. Ambil **5 referensi** dari draf tugas yang dibantu AI
+2. Untuk tiap referensi: **cari judul → cocokkan identitas dan DOI → baca abstrak**
+3. Tidak lolos langkah 1 atau 2? **Buang.**
+4. Catat **berapa dari lima yang lolos**
+5. **Ceritakan hasilnya ke temanmu**
+
+**Batasan:** dua studi memakai model 2023 · tiga langkah ini rancangan penulis, belum diuji pada pengguna
+
+<small>Referensi: Walters, W. H., & Wilder, E. I. (2023). *Scientific Reports*, 13, 14045. doi:10.1038/s41598-023-41032-5 · Bhattacharyya, M. dkk. (2023). *Cureus*, 15(5), e39238. doi:10.7759/cureus.39238</small>
+
+::: notes
+(±1 menit) Tutup dengan ajakan yang bisa dilakukan hari ini. Sampaikan batasan dengan jujur, lalu minta satu pertanyaan dan satu saran dari reviewer.
+:::
