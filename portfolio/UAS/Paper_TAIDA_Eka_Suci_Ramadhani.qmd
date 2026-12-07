@@ -1,0 +1,58 @@
+---
+title: "Dari Data Kotor ke Kesimpulan yang Dapat Diperiksa: Alur Belajar AI for Coding & Data Analysis"
+author: "Eka Suci Ramadhani (18225063), Tim 08, II2100 KIPP 2026"
+lang: id
+format:
+  html:
+    toc: false
+    number-sections: false
+---
+
+## Abstrak
+
+Kode analisis data yang berjalan tanpa *error* belum tentu menghasilkan kesimpulan yang benar. Pada dataset survei akademik sintetis, pembersihan yang naif menghapus 44 mahasiswa unik secara keliru, tetapi tetap meloloskan nilai IPK 4,45 dan kehadiran 115%. Paper ini mempromosikan artefak yang saya kelola, yaitu indeks topik dan alur belajar (*learning path*) Tema 04 "AI for Coding & Data Analysis". Alur ini menyatukan jalur Tim 07 (data bersih) dan jalur Tim 08 (kesimpulan yang dapat dipercaya dan diulang) dalam satu urutan belajar. Penyajiannya mengikuti kerangka TAIDA (*Target, Audience, Intent, Design, Action*).
+
+## 1. Target dan Audience
+
+Audiens alur ini adalah mahasiswa sarjana lintas program studi yang mulai memakai Python atau *notebook* dan asisten AI untuk mengolah data akademik, misalnya survei organisasi, data praktikum, atau tugas akhir. Prasyaratnya sederhana: dasar Python (variabel, *list*/*dictionary*, fungsi), literasi dasar CSV, dan lingkungan Python 3.10 ke atas dengan `pandas`, `numpy`, `matplotlib`, serta Jupyter.
+
+Target belajarnya konkret. Peserta menyelesaikan analisis dari dataset kotor (150 baris) sampai dataset terverifikasi (142 mahasiswa unik, tanpa duplikat NIM, tanpa nilai kosong, tanpa anomali domain) yang lulus seluruh pernyataan `assert`. Setelah itu mereka melaporkan korelasi bersama cara penanganan data kosong, dan memastikan hasilnya dapat dijalankan ulang oleh orang lain.
+
+## 2. Intent: mengapa alur ini perlu ada
+
+Masalah yang saya tuju bukan kesulitan menulis kode, melainkan kepercayaan berlebih pada kode yang "jalan". Pada dataset yang sama ditemukan 8 baris duplikat, 21 angka dengan koma desimal, 26 nilai kosong, dan 8 anomali domain. Kode pembersihan naif yang dibantu AI berjalan mulus, tetapi hasilnya salah dan tidak ada tanda peringatan.
+
+Masalah kedua muncul setelah data bersih. Korelasi jam belajar dengan IPK bernilai 0,727 pada skenario imputasi median, tetapi 0,792 bila baris kosong dikeluarkan. Arah hubungannya stabil, tetapi besarnya bergantung pada keputusan teknis yang jarang dilaporkan. Korelasi juga hanya menunjukkan asosiasi, bukan sebab-akibat (Altman & Krzywinski, 2015). Analisis komputasional pun perlu didokumentasikan agar dapat diulang (Sandve dkk., 2013). Maka tujuan komunikasi artefak ini adalah menggeser kebiasaan dari "kodenya jalan berarti benar" menjadi "periksa dulu, baru simpulkan".
+
+## 3. Design: satu alur, dua jalur
+
+Alur belajar ini berdurasi sekitar 2,5 sampai 3 jam (mandiri dan praktikum *notebook*) untuk tingkat pemula sampai menengah. Jalur lanjutan Tim 08 menambah sekitar 1,5 jam. Urutannya mengikuti siklus PUDAL (*Perceive, Understand, Decide, Act, Learn*):
+
+| Tahap | Kegiatan belajar | Artefak |
+|---|---|---|
+| Perceive dan Understand | Mengenali cacat data dan prinsip pembersihan | K-C01 (Tim 07) |
+| Decide dan Act (kode) | Membandingkan pembersihan naif dan validasi ketat dengan `assert` | S-C01 (Tim 07) |
+| Decide dan Act (AI terkendali) | Memakai template prompt dengan batasan dan kriteria verifikasi | P-C01 (Tim 07) |
+| Learn dan Integrate | Menguji sensitivitas, reproduksibilitas, dan klaim kausal | K-C02, S-C02, P-C02 (Tim 08), lalu studi kasus C-C01 |
+
+Tiga keputusan desain mendasarinya. Pertama, jalur Tim 08 memakai dataset dan *pipeline* Tim 07, sehingga angka kedua tim identik dan pembaca tidak menemukan dua versi kebenaran. Kedua, setiap tahap disertai bukti yang bisa diperiksa: `assert` yang lulus, *seed* dan *checksum* yang tercatat, serta *Restart & Run All*. Ketiga, AI diposisikan sebagai pembantu yang dikendalikan: pada jalur Tim 08 ia menjadi auditor hasil analisis, bukan pembuat kesimpulan. Penilaiannya memakai rubrik singkat, ditambah rubrik reproduksibilitas dan verifikasi hasil, serta penilaian rekan yang menukar *notebook* dan menjalankannya ulang tanpa mengubah kode.
+
+Sebagai koordinator Tim 08, saya menyusun indeks topik dan alur belajar ini, memetakan pembagian artefak antaranggota, dan menindaklanjuti ulasan lintas tim. Ulasan reviewer Tim 09 pada 6 Desember 2026 menyetujui (*Approve*) artefak ini dan menilai angka pada rubrik cocok dengan dataset serta rubrik reproduksibilitasnya konkret. Reviewer menyarankan agar PR yang memuat *notebook* dan visual digabung lebih dulu supaya tautan tidak rusak, dan saran itu saya teruskan sebagai urutan *merge*.
+
+## 4. Action: cara mencoba dan memberi umpan balik
+
+1. Buka alur belajar Tema 04 di repositori KIPP Triune Academic Commons dan baca sasaran serta prasyaratnya.
+2. Jalankan ulang *notebook* Tim 07 dengan *Restart & Run All* pada dataset kotor, lalu pastikan seluruh `assert` lulus.
+3. Lanjutkan ke jalur Tim 08: jalankan *notebook* S-C02 dan tulis ringkasan satu halaman tentang apa yang boleh dan tidak boleh disimpulkan dari r = 0,727.
+4. Tukar *notebook* dengan rekan, jalankan ulang tanpa mengubah kode, dan catat apakah hasilnya identik.
+5. Kirim temuan atau saran melalui Issue atau forum repositori.
+
+**Batasan.** Dataset bersifat sintetis dan tidak menggambarkan mahasiswa nyata. Profil pengguna dirumuskan dari isi artefak, belum dari wawancara, dan uji pengguna sejauh ini baru dilakukan oleh tim mitra. Hasil bantuan AI dapat berubah antarversi model, sehingga perlu dicatat bersama tanggal dan model yang dipakai.
+
+**Catatan penggunaan AI.** Asisten AI generatif membantu menyusun kerangka dan draf kalimat paper ini. Angka dan keterangan diambil dari indeks topik dan alur belajar Tema 04 di repositori, lalu saya periksa ulang sebelum dikumpulkan.
+
+## Daftar Pustaka
+
+Altman, N., & Krzywinski, M. (2015). Association, correlation and causation. *Nature Methods*, 12(10), 899–900. <https://doi.org/10.1038/nmeth.3587>
+
+Sandve, G. K., Nekrutenko, A., Taylor, J., & Hovig, E. (2013). Ten simple rules for reproducible computational research. *PLoS Computational Biology*, 9(10), e1003285. <https://doi.org/10.1371/journal.pcbi.1003285>
