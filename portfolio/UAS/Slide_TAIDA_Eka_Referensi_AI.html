@@ -10,7 +10,7 @@
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
   <meta name="generator" content="quarto-1.11.9">
 
-  <title>Portfolio KIPP-2 – Eka Suci Ramadhani · Slide TAIDA · Alur Belajar AI for Coding &amp; Data Analysis</title>
+  <title>Portfolio KIPP-2 – Eka Suci Ramadhani · Slide TAIDA · Cek Dulu Sebelum Kamu Kutip</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -133,198 +133,136 @@
     <div class="slides">
 
 
-<section id="kodenya-jalan.-44-mahasiswa-hilang." class="slide level2 smaller">
-<h2>Kodenya jalan. 44 mahasiswa hilang.</h2>
-<p>Pembersihan data yang dibantu AI berjalan <strong>tanpa error</strong>, tetapi:</p>
-<ul>
-<li>menghapus <strong>44 mahasiswa unik</strong> secara keliru</li>
-<li>tetap meloloskan <strong>IPK = 4,45</strong> (skala maksimum 4,00)</li>
-<li>tetap meloloskan <strong>kehadiran = 115%</strong></li>
-</ul>
-<p>Tidak ada pesan kesalahan, jadi tidak ada yang curiga.</p>
-<p><strong>Eka Suci Ramadhani</strong> (18225063) · Koordinator Tim 08 · Pemilik indeks topik dan <em>Learning Path</em> Tema 04</p>
-<aside class="notes">
-<p>(±45 detik) Buka dengan pertanyaan ke audiens: “Kalau kode kalian jalan tanpa error, apakah datanya pasti benar?” Ceritakan kasus Putaran 1 dari alur belajar kami. Lalu sebut bahwa artefak saya adalah peta belajar yang membantu orang tidak jatuh ke jebakan ini.</p>
-<style type="text/css">
-        span.MJX_Assistive_MathML {
-          position:absolute!important;
-          clip: rect(1px, 1px, 1px, 1px);
-          padding: 1px 0 0 0!important;
-          border: 0!important;
-          height: 1px!important;
-          width: 1px!important;
-          overflow: hidden!important;
-          display:block!important;
-      }</style></aside>
-</section>
-<section id="t-a-target-dan-audience" class="slide level2 smaller">
-<h2>T · A — Target dan Audience</h2>
-<p><strong>Audience:</strong> mahasiswa S1 lintas prodi yang mulai memakai Python/Notebook dan AI untuk data akademik (survei organisasi, praktikum, tugas akhir).</p>
-<p><strong>Target:</strong> peserta menyelesaikan analisis dari data kotor sampai data terverifikasi, dan mampu memeriksa hasilnya.</p>
-<table class="caption-top">
-<thead>
-<tr class="header">
-<th></th>
-<th style="text-align: right;">Sebelum</th>
-<th style="text-align: right;">Sesudah</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Baris data</td>
-<td style="text-align: right;">150</td>
-<td style="text-align: right;"><strong>142 mahasiswa unik</strong></td>
-</tr>
-<tr class="even">
-<td>Duplikat NIM</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;"><strong>0</strong></td>
-</tr>
-<tr class="odd">
-<td>Nilai kosong</td>
-<td style="text-align: right;">26</td>
-<td style="text-align: right;"><strong>0</strong></td>
-</tr>
-<tr class="even">
-<td>Anomali domain</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;"><strong>0</strong></td>
-</tr>
-</tbody>
-</table>
-<p>Semua pernyataan <code>assert</code> lulus, dan hasilnya dapat dijalankan ulang oleh rekan.</p>
-<aside class="notes">
-<p>(±45 detik) Jelaskan siapa penggunanya dan apa yang bisa mereka lakukan setelah mengikuti alur. Jujur bahwa profil pengguna ini disusun dari isi artefak, belum dari wawancara, dan uji pengguna baru oleh tim mitra.</p>
-<style type="text/css">
-        span.MJX_Assistive_MathML {
-          position:absolute!important;
-          clip: rect(1px, 1px, 1px, 1px);
-          padding: 1px 0 0 0!important;
-          border: 0!important;
-          height: 1px!important;
-          width: 1px!important;
-          overflow: hidden!important;
-          display:block!important;
-      }</style></aside>
-</section>
-<section id="i-intent-dua-pertanyaan-yang-sering-terlewat" class="slide level2 smaller">
-<h2>I — Intent: dua pertanyaan yang sering terlewat</h2>
-<table class="caption-top">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Tahap</th>
-<th>Pertanyaan</th>
-<th>Bukti</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>1. Data</td>
-<td><strong>Apakah datanya bersih?</strong></td>
-<td>8 duplikat NIM, 21 koma desimal, 26 nilai kosong, 8 anomali domain</td>
-</tr>
-<tr class="even">
-<td>2. Kesimpulan</td>
-<td><strong>Apakah kesimpulannya boleh dipercaya dan bisa diulang?</strong></td>
-<td>r = <strong>0,727</strong> (imputasi median) vs <strong>0,792</strong> (baris kosong dikeluarkan)</td>
-</tr>
-</tbody>
-</table>
-<ul>
-<li>Besarnya korelasi berubah hanya karena <strong>keputusan teknis</strong> yang jarang dilaporkan</li>
-<li>Korelasi menunjukkan asosiasi, <strong>bukan sebab-akibat</strong> (Altman &amp; Krzywinski, 2015)</li>
-</ul>
-<p><strong>Pesan:</strong> dari <em>“kodenya jalan berarti benar”</em> menjadi <em>“periksa dulu, baru simpulkan”</em></p>
-<aside class="notes">
-<p>(±1 menit) Ini inti masalah. Tahap 1 dijawab jalur Tim 07, tahap 2 dijawab jalur Tim 08. Tunjuk dua angka r dari data yang sama untuk menunjukkan bahwa cara menangani data kosong mengubah hasil.</p>
-<style type="text/css">
-        span.MJX_Assistive_MathML {
-          position:absolute!important;
-          clip: rect(1px, 1px, 1px, 1px);
-          padding: 1px 0 0 0!important;
-          border: 0!important;
-          height: 1px!important;
-          width: 1px!important;
-          overflow: hidden!important;
-          display:block!important;
-      }</style></aside>
-</section>
-<section id="d-design-satu-peta-belajar-empat-tahap" class="slide level2 smaller">
-<h2>D — Design: satu peta belajar, empat tahap</h2>
-<table class="caption-top">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Tahap PUDAL</th>
-<th>Kegiatan</th>
-<th>Artefak</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Perceive · Understand</td>
-<td>Mengenali cacat data dan prinsip pembersihan</td>
-<td>K-C01 (Tim 07)</td>
-</tr>
-<tr class="even">
-<td>Decide · Act (kode)</td>
-<td>Pembersihan naif vs validasi ketat dengan <code>assert</code></td>
-<td>S-C01 (Tim 07)</td>
-</tr>
-<tr class="odd">
-<td>Decide · Act (AI)</td>
-<td>Prompt terkendali dengan batasan dan kriteria verifikasi</td>
-<td>P-C01 (Tim 07)</td>
-</tr>
-<tr class="even">
-<td>Learn · Integrate</td>
-<td>Uji sensitivitas, reproduksibilitas, klaim kausal</td>
-<td>K-C02 · S-C02 · P-C02 (Tim 08) → C-C01</td>
-</tr>
-</tbody>
-</table>
-<ul>
-<li>Durasi <strong>2,5–3 jam</strong>, tingkat pemula–menengah; jalur Tim 08 menambah <strong>±1,5 jam</strong></li>
-<li>Dataset dan <em>pipeline</em> sama untuk kedua jalur, jadi angkanya identik</li>
-<li>Penilaian: rubrik singkat + rubrik reproduksibilitas + <strong>penilaian rekan</strong> (tukar notebook, jalankan ulang)</li>
-<li>Ulasan lintas tim: <strong>Approve</strong> oleh reviewer Tim 09 (6 Des 2026)</li>
-</ul>
-<aside class="notes">
-<p>(±1 menit) Tunjukkan bahwa alur ini adalah peta dari data kotor sampai kesimpulan yang bisa dipercaya. Sebutkan peran: saya menyusun indeks dan alur belajarnya, anggota lain memegang artefak masing-masing (II), integrasi dengan Tim 07 dan review silang Tim 09 (CI), AI membantu draf dan semua angka dicek manusia (AI).</p>
-<style type="text/css">
-        span.MJX_Assistive_MathML {
-          position:absolute!important;
-          clip: rect(1px, 1px, 1px, 1px);
-          padding: 1px 0 0 0!important;
-          border: 0!important;
-          height: 1px!important;
-          width: 1px!important;
-          overflow: hidden!important;
-          display:block!important;
-      }</style></aside>
-</section>
-<section id="a-action-coba-sekarang-lalu-beri-masukan" class="slide level2 smaller">
-<h2>A — Action: coba sekarang, lalu beri masukan</h2>
+<section id="t-target-cek-referensi-ai-dalam-tiga-langkah" class="slide level2 smaller">
+<h2>T — Target: cek referensi AI dalam tiga langkah</h2>
+<p><strong>Untuk siapa:</strong> mahasiswa S1 yang memakai AI untuk menulis laporan, makalah, atau tugas akhir.</p>
+<p><strong>Setelah ini, kamu bisa:</strong></p>
 <ol type="1">
-<li>Buka <strong>alur belajar Tema 04</strong> di repositori</li>
-<li>Jalankan notebook Tim 07 dengan <em>Restart &amp; Run All</em> pada dataset kotor, pastikan semua <code>assert</code> lulus</li>
-<li>Lanjut ke jalur Tim 08: jalankan notebook S-C02 dan tulis ringkasan satu halaman tentang apa yang <strong>boleh dan tidak boleh</strong> disimpulkan dari r = 0,727</li>
-<li>Tukar notebook dengan rekan, jalankan ulang, catat apakah hasilnya identik</li>
-<li>Kirim temuan lewat <strong>Issue</strong> atau forum repositori</li>
+<li><strong>Cari</strong> judul referensi di basis data tepercaya, bukan bertanya ke AI</li>
+<li><strong>Cocokkan</strong> penulis, tahun, jurnal, dan DOI</li>
+<li><strong>Baca</strong> abstraknya: apakah mendukung kalimat yang kamu tulis?</li>
 </ol>
-<p><a href="https://github.com/azral1962/kipp-triune-academic-commons" class="uri">https://github.com/azral1962/kipp-triune-academic-commons</a></p>
-<p><strong>Batasan:</strong> data sintetis (tidak mewakili mahasiswa nyata) · profil pengguna belum dari wawancara · jawaban AI bisa berubah antarversi model</p>
+<p>Tidak ketemu atau tidak cocok? <strong>Jangan dipakai.</strong></p>
+<p><em>Eka Suci Ramadhani · 18225063</em></p>
 <aside class="notes">
-<p>(±1 menit) Tutup dengan ajakan konkret. Sampaikan batasan dengan jujur, lalu minta satu pertanyaan dan satu saran dari reviewer. Jika ditanya soal peran AI: AI membantu menyusun draf, angka diambil dari artefak di repositori dan diperiksa ulang.</p>
+<p>(±1 menit) Perkenalkan diri. Jelaskan bahwa pesan ini singkat: tiga langkah memeriksa satu referensi. Tanyakan ke audiens: siapa yang pernah meminta AI mencarikan referensi untuk tugas?</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="a-attention-referensinya-terlihat-nyata-tapi-tidak-ada" class="slide level2 smaller">
+<h2>A — Attention: referensinya terlihat nyata, tapi tidak ada</h2>
+<div style="font-size:0.9em">
+<p>
+<b>GPT-3.5</b> · 636 sitasi, 42 topik
+</p>
+<div style="background:#eee;width:100%;height:34px;border-radius:4px">
+<div style="background:#b3402f;width:55%;height:34px;border-radius:4px;color:#fff;padding-left:10px;line-height:34px">
+<b>55% fiktif</b>
+</div>
+</div>
+<p>
+<b>GPT-4</b> · 636 sitasi, 42 topik
+</p>
+<div style="background:#eee;width:100%;height:34px;border-radius:4px">
+<div style="background:#d98e04;width:18%;height:34px;border-radius:4px;color:#fff;padding-left:10px;line-height:34px">
+<b>18% fiktif</b>
+</div>
+</div>
+<p>
+<b>GPT-3.5, artikel medis</b> · 115 referensi
+</p>
+<div style="background:#eee;width:100%;height:34px;border-radius:4px">
+<div style="background:#b3402f;width:47%;height:34px;border-radius:4px;color:#fff;padding-left:10px;line-height:34px">
+<b>47% fiktif</b>, 46% nyata tapi tidak akurat
+</div>
+</div>
+</div>
+<p>Sitasi palsu <strong>tampak sah</strong>, dan AI sering salah saat ditanya “apakah sitasi ini benar?”</p>
+<p><small>Walters &amp; Wilder (2023); Bhattacharyya dkk. (2023). Model tahun 2023, angka hari ini bisa berbeda.</small></p>
+<aside class="notes">
+<p>(±1 menit) Tunjukkan tiga batang. Tekankan dua hal: sitasi palsu tampak meyakinkan, dan bertanya ke AI apakah sitasinya benar bukan cara verifikasi yang andal. Sebutkan jujur bahwa itu model 2023.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="i-interest-yang-tanda-tangan-di-tulisan-itu-kamu" class="slide level2 smaller">
+<h2>I — Interest: yang tanda tangan di tulisan itu kamu</h2>
+<ul>
+<li>Dosen dan penguji menganggap <strong>setiap rujukan bisa dibuka</strong></li>
+<li>Satu rujukan yang tidak ada membuat <strong>seluruh tulisan dipertanyakan</strong></li>
+<li>Yang bertanggung jawab adalah <strong>mahasiswa</strong>, bukan alat yang menghasilkannya</li>
+<li>Kekhawatiran integritas akademik muncul justru karena AI mudah membuat teks akademik</li>
+</ul>
+<blockquote>
+<p>Masalahnya muncul tepat ketika kamu menempelkan daftar pustaka ke dokumen.</p>
+</blockquote>
+<aside class="notes">
+<p>(±1 menit) Hubungkan ke pengalaman audiens: tugas besar, laporan, tugas akhir. Jelaskan bahwa ini bukan soal melarang AI, tetapi soal siapa yang menjamin sumbernya.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="d-desire-tulisan-yang-bisa-kamu-pertanggungjawabkan" class="slide level2 smaller">
+<h2>D — Desire: tulisan yang bisa kamu pertanggungjawabkan</h2>
+<p><strong>Yang kamu dapat:</strong></p>
+<ul>
+<li>Setiap rujukan <strong>bisa dibuka dan dijelaskan</strong> kalau ditanya</li>
+<li>Lebih kecil risiko <strong>temuan mendadak</strong> saat review atau sidang</li>
+<li>Tulisan lebih mudah <strong>dipertanggungjawabkan</strong></li>
+</ul>
+<p><strong>Peran AI tetap ada:</strong> membantu mencari kata kunci dan arah bacaan. <strong>Keputusan memakai sumber:</strong> tetap pada sumber yang <strong>sudah kamu periksa sendiri</strong>.</p>
+<aside class="notes">
+<p>(±1 menit) Tekankan manfaat realistis, bukan janji berlebihan. AI tidak dilarang, hanya diposisikan sebagai pembantu pencarian.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="a-action-coba-pada-lima-referensimu" class="slide level2 smaller">
+<h2>A — Action: coba pada lima referensimu</h2>
+<ol type="1">
+<li>Ambil <strong>5 referensi</strong> dari draf tugas yang dibantu AI</li>
+<li>Untuk tiap referensi: <strong>cari judul → cocokkan identitas dan DOI → baca abstrak</strong></li>
+<li>Tidak lolos langkah 1 atau 2? <strong>Buang.</strong></li>
+<li>Catat <strong>berapa dari lima yang lolos</strong></li>
+<li><strong>Ceritakan hasilnya ke temanmu</strong></li>
+</ol>
+<p><strong>Batasan:</strong> dua studi memakai model 2023 · tiga langkah ini rancangan penulis, belum diuji pada pengguna</p>
+<p><small>Referensi: Walters, W. H., &amp; Wilder, E. I. (2023). <em>Scientific Reports</em>, 13, 14045. doi:10.1038/s41598-023-41032-5 · Bhattacharyya, M. dkk. (2023). <em>Cureus</em>, 15(5), e39238. doi:10.7759/cureus.39238</small></p>
+<aside class="notes">
+<p>(±1 menit) Tutup dengan ajakan yang bisa dilakukan hari ini. Sampaikan batasan dengan jujur, lalu minta satu pertanyaan dan satu saran dari reviewer.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -342,7 +280,7 @@
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">
-<p>Eka Suci Ramadhani (18225063) · Tim 08 · Tema 04 AI for Coding &amp; Data Analysis · Indeks topik dan Learning Path</p>
+<p>Eka Suci Ramadhani (18225063) · II2100 KIPP 2026 · Cek dulu sebelum kamu kutip</p>
 </div>
 </div></div>
 
