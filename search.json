@@ -2296,6 +2296,55 @@
     ]
   },
   {
+    "objectID": "portfolio/UAS/Paper_TAIDA_Eka_Suci_Ramadhani.html",
+    "href": "portfolio/UAS/Paper_TAIDA_Eka_Suci_Ramadhani.html",
+    "title": "Dari Data Kotor ke Kesimpulan yang Dapat Diperiksa: Alur Belajar AI for Coding & Data Analysis",
+    "section": "",
+    "text": "Kode analisis data yang berjalan tanpa error belum tentu menghasilkan kesimpulan yang benar. Pada dataset survei akademik sintetis, pembersihan yang naif menghapus 44 mahasiswa unik secara keliru, tetapi tetap meloloskan nilai IPK 4,45 dan kehadiran 115%. Paper ini mempromosikan artefak yang saya kelola, yaitu indeks topik dan alur belajar (learning path) Tema 04 “AI for Coding & Data Analysis”. Alur ini menyatukan jalur Tim 07 (data bersih) dan jalur Tim 08 (kesimpulan yang dapat dipercaya dan diulang) dalam satu urutan belajar. Penyajiannya mengikuti kerangka TAIDA (Target, Audience, Intent, Design, Action)."
+  },
+  {
+    "objectID": "portfolio/UAS/Paper_TAIDA_Eka_Suci_Ramadhani.html#abstrak",
+    "href": "portfolio/UAS/Paper_TAIDA_Eka_Suci_Ramadhani.html#abstrak",
+    "title": "Dari Data Kotor ke Kesimpulan yang Dapat Diperiksa: Alur Belajar AI for Coding & Data Analysis",
+    "section": "",
+    "text": "Kode analisis data yang berjalan tanpa error belum tentu menghasilkan kesimpulan yang benar. Pada dataset survei akademik sintetis, pembersihan yang naif menghapus 44 mahasiswa unik secara keliru, tetapi tetap meloloskan nilai IPK 4,45 dan kehadiran 115%. Paper ini mempromosikan artefak yang saya kelola, yaitu indeks topik dan alur belajar (learning path) Tema 04 “AI for Coding & Data Analysis”. Alur ini menyatukan jalur Tim 07 (data bersih) dan jalur Tim 08 (kesimpulan yang dapat dipercaya dan diulang) dalam satu urutan belajar. Penyajiannya mengikuti kerangka TAIDA (Target, Audience, Intent, Design, Action)."
+  },
+  {
+    "objectID": "portfolio/UAS/Paper_TAIDA_Eka_Suci_Ramadhani.html#target-dan-audience",
+    "href": "portfolio/UAS/Paper_TAIDA_Eka_Suci_Ramadhani.html#target-dan-audience",
+    "title": "Dari Data Kotor ke Kesimpulan yang Dapat Diperiksa: Alur Belajar AI for Coding & Data Analysis",
+    "section": "1. Target dan Audience",
+    "text": "1. Target dan Audience\nAudiens alur ini adalah mahasiswa sarjana lintas program studi yang mulai memakai Python atau notebook dan asisten AI untuk mengolah data akademik, misalnya survei organisasi, data praktikum, atau tugas akhir. Prasyaratnya sederhana: dasar Python (variabel, list/dictionary, fungsi), literasi dasar CSV, dan lingkungan Python 3.10 ke atas dengan pandas, numpy, matplotlib, serta Jupyter.\nTarget belajarnya konkret. Peserta menyelesaikan analisis dari dataset kotor (150 baris) sampai dataset terverifikasi (142 mahasiswa unik, tanpa duplikat NIM, tanpa nilai kosong, tanpa anomali domain) yang lulus seluruh pernyataan assert. Setelah itu mereka melaporkan korelasi bersama cara penanganan data kosong, dan memastikan hasilnya dapat dijalankan ulang oleh orang lain."
+  },
+  {
+    "objectID": "portfolio/UAS/Paper_TAIDA_Eka_Suci_Ramadhani.html#intent-mengapa-alur-ini-perlu-ada",
+    "href": "portfolio/UAS/Paper_TAIDA_Eka_Suci_Ramadhani.html#intent-mengapa-alur-ini-perlu-ada",
+    "title": "Dari Data Kotor ke Kesimpulan yang Dapat Diperiksa: Alur Belajar AI for Coding & Data Analysis",
+    "section": "2. Intent: mengapa alur ini perlu ada",
+    "text": "2. Intent: mengapa alur ini perlu ada\nMasalah yang saya tuju bukan kesulitan menulis kode, melainkan kepercayaan berlebih pada kode yang “jalan”. Pada dataset yang sama ditemukan 8 baris duplikat, 21 angka dengan koma desimal, 26 nilai kosong, dan 8 anomali domain. Kode pembersihan naif yang dibantu AI berjalan mulus, tetapi hasilnya salah dan tidak ada tanda peringatan.\nMasalah kedua muncul setelah data bersih. Korelasi jam belajar dengan IPK bernilai 0,727 pada skenario imputasi median, tetapi 0,792 bila baris kosong dikeluarkan. Arah hubungannya stabil, tetapi besarnya bergantung pada keputusan teknis yang jarang dilaporkan. Korelasi juga hanya menunjukkan asosiasi, bukan sebab-akibat (Altman & Krzywinski, 2015). Analisis komputasional pun perlu didokumentasikan agar dapat diulang (Sandve dkk., 2013). Maka tujuan komunikasi artefak ini adalah menggeser kebiasaan dari “kodenya jalan berarti benar” menjadi “periksa dulu, baru simpulkan”."
+  },
+  {
+    "objectID": "portfolio/UAS/Paper_TAIDA_Eka_Suci_Ramadhani.html#design-satu-alur-dua-jalur",
+    "href": "portfolio/UAS/Paper_TAIDA_Eka_Suci_Ramadhani.html#design-satu-alur-dua-jalur",
+    "title": "Dari Data Kotor ke Kesimpulan yang Dapat Diperiksa: Alur Belajar AI for Coding & Data Analysis",
+    "section": "3. Design: satu alur, dua jalur",
+    "text": "3. Design: satu alur, dua jalur\nAlur belajar ini berdurasi sekitar 2,5 sampai 3 jam (mandiri dan praktikum notebook) untuk tingkat pemula sampai menengah. Jalur lanjutan Tim 08 menambah sekitar 1,5 jam. Urutannya mengikuti siklus PUDAL (Perceive, Understand, Decide, Act, Learn):\n\n\n\n\n\n\n\n\nTahap\nKegiatan belajar\nArtefak\n\n\n\n\nPerceive dan Understand\nMengenali cacat data dan prinsip pembersihan\nK-C01 (Tim 07)\n\n\nDecide dan Act (kode)\nMembandingkan pembersihan naif dan validasi ketat dengan assert\nS-C01 (Tim 07)\n\n\nDecide dan Act (AI terkendali)\nMemakai template prompt dengan batasan dan kriteria verifikasi\nP-C01 (Tim 07)\n\n\nLearn dan Integrate\nMenguji sensitivitas, reproduksibilitas, dan klaim kausal\nK-C02, S-C02, P-C02 (Tim 08), lalu studi kasus C-C01\n\n\n\nTiga keputusan desain mendasarinya. Pertama, jalur Tim 08 memakai dataset dan pipeline Tim 07, sehingga angka kedua tim identik dan pembaca tidak menemukan dua versi kebenaran. Kedua, setiap tahap disertai bukti yang bisa diperiksa: assert yang lulus, seed dan checksum yang tercatat, serta Restart & Run All. Ketiga, AI diposisikan sebagai pembantu yang dikendalikan: pada jalur Tim 08 ia menjadi auditor hasil analisis, bukan pembuat kesimpulan. Penilaiannya memakai rubrik singkat, ditambah rubrik reproduksibilitas dan verifikasi hasil, serta penilaian rekan yang menukar notebook dan menjalankannya ulang tanpa mengubah kode.\nSebagai koordinator Tim 08, saya menyusun indeks topik dan alur belajar ini, memetakan pembagian artefak antaranggota, dan menindaklanjuti ulasan lintas tim. Ulasan reviewer Tim 09 pada 6 Desember 2026 menyetujui (Approve) artefak ini dan menilai angka pada rubrik cocok dengan dataset serta rubrik reproduksibilitasnya konkret. Reviewer menyarankan agar PR yang memuat notebook dan visual digabung lebih dulu supaya tautan tidak rusak, dan saran itu saya teruskan sebagai urutan merge."
+  },
+  {
+    "objectID": "portfolio/UAS/Paper_TAIDA_Eka_Suci_Ramadhani.html#action-cara-mencoba-dan-memberi-umpan-balik",
+    "href": "portfolio/UAS/Paper_TAIDA_Eka_Suci_Ramadhani.html#action-cara-mencoba-dan-memberi-umpan-balik",
+    "title": "Dari Data Kotor ke Kesimpulan yang Dapat Diperiksa: Alur Belajar AI for Coding & Data Analysis",
+    "section": "4. Action: cara mencoba dan memberi umpan balik",
+    "text": "4. Action: cara mencoba dan memberi umpan balik\n\nBuka alur belajar Tema 04 di repositori KIPP Triune Academic Commons dan baca sasaran serta prasyaratnya.\nJalankan ulang notebook Tim 07 dengan Restart & Run All pada dataset kotor, lalu pastikan seluruh assert lulus.\nLanjutkan ke jalur Tim 08: jalankan notebook S-C02 dan tulis ringkasan satu halaman tentang apa yang boleh dan tidak boleh disimpulkan dari r = 0,727.\nTukar notebook dengan rekan, jalankan ulang tanpa mengubah kode, dan catat apakah hasilnya identik.\nKirim temuan atau saran melalui Issue atau forum repositori.\n\nBatasan. Dataset bersifat sintetis dan tidak menggambarkan mahasiswa nyata. Profil pengguna dirumuskan dari isi artefak, belum dari wawancara, dan uji pengguna sejauh ini baru dilakukan oleh tim mitra. Hasil bantuan AI dapat berubah antarversi model, sehingga perlu dicatat bersama tanggal dan model yang dipakai.\nCatatan penggunaan AI. Asisten AI generatif membantu menyusun kerangka dan draf kalimat paper ini. Angka dan keterangan diambil dari indeks topik dan alur belajar Tema 04 di repositori, lalu saya periksa ulang sebelum dikumpulkan."
+  },
+  {
+    "objectID": "portfolio/UAS/Paper_TAIDA_Eka_Suci_Ramadhani.html#daftar-pustaka",
+    "href": "portfolio/UAS/Paper_TAIDA_Eka_Suci_Ramadhani.html#daftar-pustaka",
+    "title": "Dari Data Kotor ke Kesimpulan yang Dapat Diperiksa: Alur Belajar AI for Coding & Data Analysis",
+    "section": "Daftar Pustaka",
+    "text": "Daftar Pustaka\nAltman, N., & Krzywinski, M. (2015). Association, correlation and causation. Nature Methods, 12(10), 899–900. https://doi.org/10.1038/nmeth.3587\nSandve, G. K., Nekrutenko, A., Taylor, J., & Hovig, E. (2013). Ten simple rules for reproducible computational research. PLoS Computational Biology, 9(10), e1003285. https://doi.org/10.1371/journal.pcbi.1003285"
+  },
+  {
     "objectID": "portfolio/UAS/03-showcase.html",
     "href": "portfolio/UAS/03-showcase.html",
     "title": "Showcase dan Hasil",
@@ -6311,6 +6360,41 @@
     "title": "Portfolio KIPP-2",
     "section": "",
     "text": "Kontribusi: Koordinator Tim 08 (L/C). Menyusun pembagian tugas dan timeline tim, memetakan 9 komponen file tiap anggota ke repositori, memandu anggota yang belum terbiasa dengan GitHub (fork bersama lvdis29/kipp-triune-academic-commons, branch per artefak, serta Pull Request ke repo kelas), dan menulis indeks topik 04 (topics/04-coding-data/index.qmd) serta Learning Path 04 (learning-paths/04-coding-data.qmd) hingga berstatus reviewed. PR: https://github.com/azral1962/kipp-triune-academic-commons/pull/22 (Issue #22, sekaligus mengoordinasikan integrasi PR #21, #29, #32, dan #33). Komentar tindak lanjut review Tim 09: https://github.com/azral1962/kipp-triune-academic-commons/pull/22 (komentar balasan pada PR #22 terkait ulasan Azka Atha’us Salam, 6 Desember 2026).\nKomunikasi dan kolaborasi: Dalam percakapan review pada PR #22, reviewer Tim 09 (Azka Atha’us Salam) menyetujui substansi Learning Path 04 tetapi mencatat bahwa tautan berkas notebook (04_02_02_pandas_matplotlib_reproduksibilitas.ipynb) dan dua visualisasi (04_02_02_*.png) belum ditemukan di PR #22. Temuan ini mengubah keputusan integrasi saya: alih-alih menggabungkan seluruh PR secara acak atau memindahkan file fisik antar-branch yang berisiko memicu konflik dengan PR #29 milik Rafi (S-C02), saya membalas komentar review Tim 09 secara transparan dengan menjelaskan lokasi berkas fisik tersebut dan meminta pengelola repositori melakukan merge PR #29 terlebih dahulu sebelum PR #22. Sementara itu, kepada anggota tim yang belum terbiasa memakai GitHub dan cenderung pasif karena takut merusak pekerjaan rekan lain, saya menghindari teguran terbuka di grup—saya menghubungi secara personal lewat pesan singkat, memecah instruksi menjadi langkah konkret per file, dan menegaskan bahwa revisi cukup di-push ke branch PR masing-masing tanpa membuka PR baru.\nIntegritas AI: Memakai asisten Claude dan Antigravity untuk menyusun pembagian tugas, draf pesan grup, penjelasan istilah GitHub, serta merapikan struktur narasi TAIDA/PUDAL pada indeks dan Learning Path 04. Draf tidak dipakai mentah: saya menolak saran AI untuk menyatukan seluruh artefak tim ke dalam satu Pull Request tunggal (karena melanggar pembagian tanggung jawab individu per artefak dan menyulitkan review lintas tim) serta mengubah draf balasan pesan grup yang terlalu kaku menjadi instruksi ringkas sesuai nama branch aktual tim. Cara memeriksa: mencocokkan setiap nama file, jalur relatif tautan, nama branch (tim-08/agent-package-coding-data, tim-08/s-c02, tim-08/k-c02, tim-08/p-c02), dan angka rubrik (150 baris mentah, 142 NIM unik, r = 0.727) secara manual terhadap repositori dan hasil eksekusi notebook, lalu memvalidasinya dengan skrip check_artifacts.py dan check_portal.py. Keterbatasan: asisten AI tidak memiliki visibilitas langsung atas status merge terbaru di GitHub maupun perubahan real-time pada PR anggota lain, sehingga status akhir tetap wajib dicek langsung oleh manusia di halaman repositori.\nPembelajaran: Cara saya memimpin berubah dari sekadar membagi daftar tugas di awal menjadi memastikan setiap anggota memahami alur kerja teknisnya dan tidak terhambat rasa sungkan bertanya saat menghadapi kendala Git. Satu langkah perbaikan konkret yang dapat diperiksa pada proyek tim berikutnya: menetapkan jadwal check-in rutin setiap tiga hari sekali di grup tim dengan format catatan singkat terstandar (apa yang sudah di-push, nomor PR/Issue aktif, dan kendala tautan/konflik) sehingga ketergantungan urutan merge antaranggota terdeteksi lebih awal sebelum tenggat pengumpulan."
+  },
+  {
+    "objectID": "portfolio/UAS/Slide_TAIDA_Eka_Suci_Ramadhani.html#kodenya-jalan.-44-mahasiswa-hilang.",
+    "href": "portfolio/UAS/Slide_TAIDA_Eka_Suci_Ramadhani.html#kodenya-jalan.-44-mahasiswa-hilang.",
+    "title": "Portfolio KIPP-2",
+    "section": "Kodenya jalan. 44 mahasiswa hilang.",
+    "text": "Kodenya jalan. 44 mahasiswa hilang.\nPembersihan data yang dibantu AI berjalan tanpa error, tetapi:\n\nmenghapus 44 mahasiswa unik secara keliru\ntetap meloloskan IPK = 4,45 (skala maksimum 4,00)\ntetap meloloskan kehadiran = 115%\n\nTidak ada pesan kesalahan, jadi tidak ada yang curiga.\nEka Suci Ramadhani (18225063) · Koordinator Tim 08 · Pemilik indeks topik dan Learning Path Tema 04\n\n(±45 detik) Buka dengan pertanyaan ke audiens: “Kalau kode kalian jalan tanpa error, apakah datanya pasti benar?” Ceritakan kasus Putaran 1 dari alur belajar kami. Lalu sebut bahwa artefak saya adalah peta belajar yang membantu orang tidak jatuh ke jebakan ini."
+  },
+  {
+    "objectID": "portfolio/UAS/Slide_TAIDA_Eka_Suci_Ramadhani.html#t-a-target-dan-audience",
+    "href": "portfolio/UAS/Slide_TAIDA_Eka_Suci_Ramadhani.html#t-a-target-dan-audience",
+    "title": "Portfolio KIPP-2",
+    "section": "T · A — Target dan Audience",
+    "text": "T · A — Target dan Audience\nAudience: mahasiswa S1 lintas prodi yang mulai memakai Python/Notebook dan AI untuk data akademik (survei organisasi, praktikum, tugas akhir).\nTarget: peserta menyelesaikan analisis dari data kotor sampai data terverifikasi, dan mampu memeriksa hasilnya.\n\n\n\n\nSebelum\nSesudah\n\n\n\n\nBaris data\n150\n142 mahasiswa unik\n\n\nDuplikat NIM\n8\n0\n\n\nNilai kosong\n26\n0\n\n\nAnomali domain\n8\n0\n\n\n\nSemua pernyataan assert lulus, dan hasilnya dapat dijalankan ulang oleh rekan.\n\n(±45 detik) Jelaskan siapa penggunanya dan apa yang bisa mereka lakukan setelah mengikuti alur. Jujur bahwa profil pengguna ini disusun dari isi artefak, belum dari wawancara, dan uji pengguna baru oleh tim mitra."
+  },
+  {
+    "objectID": "portfolio/UAS/Slide_TAIDA_Eka_Suci_Ramadhani.html#i-intent-dua-pertanyaan-yang-sering-terlewat",
+    "href": "portfolio/UAS/Slide_TAIDA_Eka_Suci_Ramadhani.html#i-intent-dua-pertanyaan-yang-sering-terlewat",
+    "title": "Portfolio KIPP-2",
+    "section": "I — Intent: dua pertanyaan yang sering terlewat",
+    "text": "I — Intent: dua pertanyaan yang sering terlewat\n\n\n\n\n\n\n\n\nTahap\nPertanyaan\nBukti\n\n\n\n\n1. Data\nApakah datanya bersih?\n8 duplikat NIM, 21 koma desimal, 26 nilai kosong, 8 anomali domain\n\n\n2. Kesimpulan\nApakah kesimpulannya boleh dipercaya dan bisa diulang?\nr = 0,727 (imputasi median) vs 0,792 (baris kosong dikeluarkan)\n\n\n\n\nBesarnya korelasi berubah hanya karena keputusan teknis yang jarang dilaporkan\nKorelasi menunjukkan asosiasi, bukan sebab-akibat (Altman & Krzywinski, 2015)\n\nPesan: dari “kodenya jalan berarti benar” menjadi “periksa dulu, baru simpulkan”\n\n(±1 menit) Ini inti masalah. Tahap 1 dijawab jalur Tim 07, tahap 2 dijawab jalur Tim 08. Tunjuk dua angka r dari data yang sama untuk menunjukkan bahwa cara menangani data kosong mengubah hasil."
+  },
+  {
+    "objectID": "portfolio/UAS/Slide_TAIDA_Eka_Suci_Ramadhani.html#d-design-satu-peta-belajar-empat-tahap",
+    "href": "portfolio/UAS/Slide_TAIDA_Eka_Suci_Ramadhani.html#d-design-satu-peta-belajar-empat-tahap",
+    "title": "Portfolio KIPP-2",
+    "section": "D — Design: satu peta belajar, empat tahap",
+    "text": "D — Design: satu peta belajar, empat tahap\n\n\n\n\n\n\n\n\nTahap PUDAL\nKegiatan\nArtefak\n\n\n\n\nPerceive · Understand\nMengenali cacat data dan prinsip pembersihan\nK-C01 (Tim 07)\n\n\nDecide · Act (kode)\nPembersihan naif vs validasi ketat dengan assert\nS-C01 (Tim 07)\n\n\nDecide · Act (AI)\nPrompt terkendali dengan batasan dan kriteria verifikasi\nP-C01 (Tim 07)\n\n\nLearn · Integrate\nUji sensitivitas, reproduksibilitas, klaim kausal\nK-C02 · S-C02 · P-C02 (Tim 08) → C-C01\n\n\n\n\nDurasi 2,5–3 jam, tingkat pemula–menengah; jalur Tim 08 menambah ±1,5 jam\nDataset dan pipeline sama untuk kedua jalur, jadi angkanya identik\nPenilaian: rubrik singkat + rubrik reproduksibilitas + penilaian rekan (tukar notebook, jalankan ulang)\nUlasan lintas tim: Approve oleh reviewer Tim 09 (6 Des 2026)\n\n\n(±1 menit) Tunjukkan bahwa alur ini adalah peta dari data kotor sampai kesimpulan yang bisa dipercaya. Sebutkan peran: saya menyusun indeks dan alur belajarnya, anggota lain memegang artefak masing-masing (II), integrasi dengan Tim 07 dan review silang Tim 09 (CI), AI membantu draf dan semua angka dicek manusia (AI)."
+  },
+  {
+    "objectID": "portfolio/UAS/Slide_TAIDA_Eka_Suci_Ramadhani.html#a-action-coba-sekarang-lalu-beri-masukan",
+    "href": "portfolio/UAS/Slide_TAIDA_Eka_Suci_Ramadhani.html#a-action-coba-sekarang-lalu-beri-masukan",
+    "title": "Portfolio KIPP-2",
+    "section": "A — Action: coba sekarang, lalu beri masukan",
+    "text": "A — Action: coba sekarang, lalu beri masukan\n\nBuka alur belajar Tema 04 di repositori\nJalankan notebook Tim 07 dengan Restart & Run All pada dataset kotor, pastikan semua assert lulus\nLanjut ke jalur Tim 08: jalankan notebook S-C02 dan tulis ringkasan satu halaman tentang apa yang boleh dan tidak boleh disimpulkan dari r = 0,727\nTukar notebook dengan rekan, jalankan ulang, catat apakah hasilnya identik\nKirim temuan lewat Issue atau forum repositori\n\nhttps://github.com/azral1962/kipp-triune-academic-commons\nBatasan: data sintetis (tidak mewakili mahasiswa nyata) · profil pengguna belum dari wawancara · jawaban AI bisa berubah antarversi model\n\n(±1 menit) Tutup dengan ajakan konkret. Sampaikan batasan dengan jujur, lalu minta satu pertanyaan dan satu saran dari reviewer. Jika ditanya soal peran AI: AI membantu menyusun draf, angka diambil dari artefak di repositori dan diperiksa ulang."
   },
   {
     "objectID": "portfolio/UTS/hasil_1.html",
