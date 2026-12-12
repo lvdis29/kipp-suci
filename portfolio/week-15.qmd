@@ -1,27 +1,113 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
 ---
 
-## Kompetensi target
+## Kompetensi Target
 
-Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
+Mengintegrasikan pemahaman *person*, *character*, *objective*, *state*, *repertoire*, *language*, *response*, *agreement*, *action*, *relationship*, dan *AI judgment* dalam satu performa komunikasi terpadu.
 
-## Evidence wajib
+---
 
-Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai [UAS](../lk/lk-UAS/index.qmd) dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.
+## Person, Character, dan Performance Plan
 
-- Person/character/state map dan performance plan.
-- Rekaman/transcript, observer feedback, serta decisive adaptation.
-- Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
+**Konteks Pertemuan Capstone (Rapat Evaluasi Akhir Pilot & Transisi Kepemilikan):**  
+Setelah menjalani dua pekan uji coba alur *Reusable Menu Card* & klip penanda stok habis di dua stan makanan berat kantin (Minggu 10–14), Eka Suci Ramadhani mempertemukan empat perwakilan utama untuk menentukan keberlanjutan sistem menjelang libur semester: lanjut diperluas, dimodifikasi, atau dihentikan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+| Person & Peran | Character & Authority | Objective & Hidden Concern | Initial State (TAIDA) |
+|---|---|---|---|
+| **Ibu Maryam** *(Pemilik & Kasir Stan Barokah)* | Pelaksana harian di meja saji; berwenang menentukan alur transaksi di stannya. | Menginginkan kelancaran layanan tanpa tambahan biaya alat atau beban membersihkan kartu sendirian setelah jam tutup. | **Desire bersyarat** *(Merasa terbantu di meja saji, tetapi khawatir saat tim mahasiswa libur semester)* |
+| **Pak Hendra** *(Pengelola Sarana Kantin)* | Penjaga ketertiban fasilitas umum; memegang otoritas izin penempatan atribut di area kantin. | Memastikan koridor utama tetap tertib dan tidak ada atribut liar yang ditempel sembarangan di tiang fasilitas. | **Attention / Evaluatif** *(Menunggu bukti kepatuhan aturan setelah insiden stiker Minggu 14)* |
+| **Pak Ujang** *(Petugas Kebersihan Kantin)* | Pemelihara kebersihan lantai dan meja komunal; sering terabaikan dalam rapat kebijakan. | Menjaga agar meja komunal dan lantai tidak dipenuhi spidol jatuh, kartu tercecer, atau sampah tisu bekas lap. | **Target / Skeptis** *(Khawatir kebersihan terganggu bila mahasiswa tidak lagi mendampingi)* |
+| **Fayza** *(Perwakilan Mahasiswa Pengguna)* | Konsumen rutin jam makan siang; mewakili suara kecepatan dan higienitas bagi mahasiswa. | Menginginkan sistem ini diterapkan ke seluruh 12 stan kantin sekaligus agar semua antrean siang cepat. | **Desire tinggi** *(Mendorong ekspansi penuh tanpa mempertimbangkan kapasitas logistik stan lain)* |
 
-{{< include ../includes/evidence-template.md >}}
+- **Communicator Character (Eka Suci Ramadhani):** Berperan sebagai *Facilitator & Student Researcher*—bukan pemilik permanen operasional kantin. Fokus memfasilitasi keputusan berbasis bukti lapangan dan merancang transisi kepemilikan (*handover*) agar sistem tidak bergantung pada kehadiran tim mahasiswa.
+- **Objective Pertemuan:** Menghasilkan keputusan yang *feasible* mengenai nasib pilot (lanjut terbatas, perluasan, atau berhenti) beserta pembagian *owner* dan jadwal *review*, sambil melindungi kepentingan kelompok berkuasa rendah (*low-power stakeholder*).
+- **Performance Plan:** Paparan data evaluasi 2 menit tanpa klaim berlebihan $\rightarrow$ verifikasi interpretasi bersama tiap pihak $\rightarrow$ pembahasan opsi & *trade-off* $\rightarrow$ negosiasi *handover* & *specific disagreement* $\rightarrow$ penutupan eksplisit.
+
+---
+
+## Evidence dan Decisive Adaptation
+
+### Ringkasan Data Pilot (Sampel 2 Stan, 10 Hari Kerja)
+- Median waktu interaksi di meja kasir turun dari sekitar **52 detik** menjadi **20 detik** pada fase ramai (11.30–12.45 WIB).
+- Tercatat **3 kali insiden** pembeli tetap mencentang lauk habis karena juru masak terlambat menjepit klip merah saat wajan penuh.
+- Ditemukan **2 kartu menu hilang** dan **4 spidol kehilangan tutup** selama dua pekan evaluasi.
+
+### Transkrip Momen Kritis & Adaptasi
+
+> **Eka:** *"Dari catatan sepuluh hari terakhir, waktu transaksi di meja kasir rata-rata turun ke kisaran 20 detik. Melihat hasil ini, kita bisa mempertimbangkan perluasan bertahap ke stan lain semester depan."*  
+> **Ibu Maryam:** *"Kalau saya sih terbantu, Neng. Cuma kalau kalian nanti libur semester dan tidak ada yang jaga di tiang antrean, siapa yang mengganti kartu yang hilang atau mengawasi pembeli yang bingung?"*  
+> **Pak Ujang:** *"Betul, Bu. Kemarin saja saya menemukan dua tutup spidol dan tisu basah jatuh di kolong meja dekat stan. Kalau diperluas ke semua stan tanpa pengawas, saya yang kewalahan menyapu."*  
+> **Eka:** *"Saya terlalu cepat menyinggung perluasan. Jadi hambatan utamanya bukan pada cara kerja kartunya, melainkan siapa yang memegang tanggung jawab perawatan alat dan kebersihan ketika tim mahasiswa tidak berjaga di lapangan?"*  
+> **Pak Hendra:** *"Tepat. Pengelola tidak bisa menyediakan anggaran penggantian alat tulis untuk tiap stan secara mandiri."*
+
+**Decisive Adaptation:**  
+Eka segera menghentikan pembahasan opsi perluasan ke seluruh kantin. Alih-alih mempertahankan desain lama yang bergantung pada pendampingan mahasiswa, alur diadaptasi menjadi **versi mandiri berbiaya nol-perawatan**: mengganti spidol lepas-tutup dengan penjepit penanda geser (*sliding clip*) yang menyatu pada kartu laminasi tebal, serta membatasi implementasi hanya pada stan yang bersedia merawat set kartunya sendiri.
+
+---
+
+## Outcome
+
+### 1. Explicit Agreement
+- **Keputusan Pilot:** Pilot dilanjutkan secara mandiri hanya pada **2 stan percontohan** (Stan Ibu Maryam dan Stan Pak Budi) selama 4 minggu awal semester berikutnya, bukan ekspansi ke seluruh kantin.
+- **Owner & Transisi Peran:**
+  - *Ibu Maryam & Staf Stan:* Menjadi pemilik operasional (*owner*) harian, menyimpan *drop-box* di bibir etalase, dan mengelap kartu di akhir jam tutup.
+  - *Pak Ujang:* Menyediakan satu tempat sampah kecil tertutup tepat di sisi *drop-box* agar tisu sanitasi tidak jatuh ke lantai, dengan inspeksi singkat pukul 13.30 WIB.
+  - *Pak Hendra:* Memberikan izin pemasangan dudukan menu portabel di bibir etalase stan (tetap melarang atribut di tiang koridor umum).
+  - *Eka & Fayza:* Menyerahkan 40 set kartu laminasi baru dengan penjepit geser (*tanpa spidol lepas*) dan panduan pemeliharaan 1 halaman, lalu **selesai sebagai operator lapangan** pada Jumat pukul 15.00 WIB.
+- **Stop Rule & Review:** Jika lebih dari 30% kartu rusak/hilang dalam sebulan atau muncul keluhan sampah di area stan, pemilik stan berhak menghentikan penggunaan kartu tanpa kewajiban laporan ke mahasiswa. Tinjauan bersama dijadwalkan pada pekan ke-4 perkuliahan semester depan.
+
+### 2. Specific Disagreement (Ketidaksepakatan yang Dicatat)
+Fayza (perwakilan mahasiswa) tetap menginginkan agar sistem ini langsung diwajibkan bagi seluruh stan minuman dan makanan ringan karena antrean minuman juga panjang. Usulan ini **tidak disetujui** karena stan minuman memiliki variasi *topping* dan es yang terlalu dinamis untuk kartu statis, serta belum ada kesiapan perawatan mandiri dari pemilik stan lain. *Dissent* ini dicatat secara resmi dalam notulensi sebagai bahan kajian terpisah.
+
+### 3. Relationship Outcome
+Pertemuan ditutup tanpa paksaan (*zero coercion*). Ibu Maryam merasa tenang karena tidak dibebani biaya belanja spidol berulang; Pak Ujang merasa martabat kerjanya dihargai karena keluhan tutup spidol dan tisu langsung direspons lewat perubahan desain alat; dan Pak Hendra mengapresiasi kedisiplinan tim mahasiswa menjaga batas aturan fasilitas kampus.
+
+---
+
+## Observer Feedback dan Replay
+
+### Masukan Observer (Rekan Pengamat Sesi Capstone)
+- **Kekuatan Teramati:** Fasilitator peka menangkap kecemasan tersembunyi (*hidden concern*) Ibu Maryam dan Pak Ujang mengenai masa transisi libur semester, serta berani membatalkan rencana ekspansi di tengah sesi.
+- **Titik Perbaikan:** Pada kalimat pembuka paparan data, Eka sempat terdengar menyimpulkan keberhasilan terlalu cepat sebelum meminta tanggapan pelaksana lapangan, dan sempat memotong sedikit kalimat Fayza saat membahas stan minuman.
+
+### Eksekusi Replay (3 Menit pada Momen Transisi)
+Eka mengulang momen pembukaan data dan tanggapan terhadap usulan Fayza:
+1. **Perubahan Bahasa Data:** Mengganti kalimat pembuka menjadi: *"Catatan 10 hari di dua stan menunjukkan waktu layanan meja kasir berkisar di angka 20 detik, namun muncul 3 insiden stok terlambat ditandai dan beberapa alat tulis hilang. Sebelum membahas langkah berikutnya, saya ingin mendengar bagaimana pengalaman Ibu Maryam dan Pak Ujang menjalani alur ini."*
+2. **Perubahan Respons pada Dissent:** Memberikan jeda penuh hingga Fayza selesai berbicara, memparafrasa kepentingannya (*"Jadi fokusmu adalah antrean panjang di stan minuman saat cuaca panas"*), lalu menjelaskan batasan teknis secara tenang tanpa terkesan menolak secara sepihak.
+
+---
+
+## AI Critique dan Reflection
+
+### Audit & Kritik Penggunaan AI
+- **Peran AI yang Dipilih:** *Mirror* & *Coach* (sebelum pertemuan) untuk menguji potensi *blind spot* pada transisi kepemilikan (*handover*) dan merapikan lembar panduan pemeliharaan 1 halaman.
+- **Mengapa Tidak Menggunakan Lebih Banyak AI:** Tidak menggunakan AI untuk membuat notulensi otomatis dari rekaman suara rapat demi menjaga privasi suara penjual stan dan petugas kebersihan (*privacy boundary*), serta menolak saran AI untuk membuat formulir evaluasi daring berbasis QR karena tidak sesuai dengan kebiasaan kerja staf kantin.
+- **Koreksi terhadap Output AI:** Saat diminta menyusun draf rekomendasi akhir, AI cenderung menyarankan "ekspansi bertahap ke 50% stan berdasarkan penurunan waktu transaksi sebesar ~61%". Rekomendasi AI tersebut **ditolak** karena AI hanya menghitung angka efisiensi waktu tanpa memperhitungkan ketiadaan anggaran perawatan alat dan beban petugas kebersihan.
+
+### Refleksi Pribadi Semester Ini
+1. **Default lama saya:** Cenderung langsung merancang solusi teknis/sistem dan meyakinkan orang lain dengan daftar kelebihan fitur, sambil menganggap penolakan sebagai tanda kurangnya pemahaman audiens.
+2. **Evidence perubahan saya:** Pada Minggu 7 hingga Minggu 15, saya memangkas fitur digital menjadi alur fisik sederhana, dan pada sesi Capstone bersedia membatalkan rekomendasi perluasan stan begitu mendengar kekhawatiran perawatan dari penjual dan petugas kebersihan.
+3. **Character communicator yang ingin saya bangun:** Komunikator yang rendah hati secara epistemik (*epistemic humility*)—berani menguji asumsi sendiri, memperlakukan keberatan sebagai data desain, dan siap melepas kendali operasional agar solusi dimiliki oleh pihak yang paling berwenang.
+4. **Satu relationship habit saya:** Selalu memeriksa pihak mana yang paling terdampak namun paling diam (*silent stakeholder*) dalam sebuah ruangan, lalu memberikan ruang bicara aman sebelum keputusan diambil.
+5. **Aturan pribadi saya untuk AI:** AI hanya bertindak sebagai cermin reflektif dan penguji logika sebelum interaksi; keputusan menyangkut komitmen, permohonan maaf, negosiasi nilai, dan pemeliharaan kepercayaan harus tetap dipegang dan dipertanggungjawabkan sepenuhnya oleh manusia.
+
+---
+
+## Self-Assessment
+
+| Dimensi | Skor | Evidence Singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Memetakan empat pemangku kepentingan beserta ketimpangan wewenang dan merancang transisi peran fasilitator keluar dari posisi operator. |
+| **Objective & State** | 4 | Mengelola ragam *state* (*Target* hingga *Desire bersyarat*), menyajikan angka pilot beserta batas sampelnya secara jujur tanpa klaim mutlak. |
+| **Repertoire, Language & AI** | 4 | Menerapkan *fair paraphrase*, *replay* berbasis umpan balik observer, serta mengkritik dan menolak bias rekomendasi *scale-up* dari AI. |
+| **Response & Adaptation** | 4 | Keberatan penjual dan petugas kebersihan terkait hilangnya spidol dan masa libur langsung mengubah desain alat menjadi penjepit geser mandiri. |
+| **Agreement, Action & Relationship** | 3 | Menghasilkan *handover agreement* yang konkret beserta *stop rule*, mencatat *specific disagreement* dengan hormat, dan menjaga kepercayaan seluruh pihak. |
+
+**Total Skor: 19/20 — Unggul.**
