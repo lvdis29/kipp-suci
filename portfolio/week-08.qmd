@@ -15,8 +15,8 @@ categories: [Assessment, UTS]
 | Nama | Eka Suci Ramadhani |
 | NIM | 18225063 |
 | Kelas | K1 |
-| Periode/tanggal pelaksanaan | 14 Oktober 2026 |
-| Versi bank/paket aktif | Paket UTS NIM 18225063 |
+| Periode/tanggal pelaksanaan | 14 Oktober – 12 Desember 2026 |
+| Versi bank/paket aktif | Bank 2.0; Paket 2.0 (NIM 18225063) |
 | Modalitas | Teks |
 | Status pengumpulan | Siap diajukan melalui Pull Request |
 
@@ -29,7 +29,7 @@ categories: [Assessment, UTS]
 | 2a | [hasil_2a.qmd](UTS/hasil_2a.qmd) | Target Kasus 2a | Selesai | Lengkap |
 | 2b | [hasil_2b.qmd](UTS/hasil_2b.qmd) | Target Kasus 2b | Selesai | Lengkap |
 | 3a | [hasil_3a.qmd](UTS/hasil_3a.qmd) | Dimas (K3-04) | Selesai | Lengkap (Kesepakatan uji coba jam makan siang) |
-| 3b | [hasil_3b.qmd](UTS/hasil_3b.qmd) | Ali (K3-01) | Selesai | Lengkap (Kesepakatan simulasi internal dan uji coba sore) |
+| 3b | [hasil_3b_18225063.qmd](UTS/hasil_3b_18225063.qmd) | Ali (K3-01) | Selesai | Lengkap (Transkrip `AI001`–`U011`; kesepakatan pilot test 4 hari Papan Klip & label warna WhatsApp Business) |
 
 {{< include "../includes/uts-penilaian.md" >}}
 
@@ -42,6 +42,6 @@ categories: [Assessment, UTS]
 | Sesi 2a | 18% | 92 | — | — | Transkrip lengkap |
 | Sesi 2b | 18% | 92 | — | — | Transkrip lengkap |
 | Sesi 3a | 18% | 94 | — | — | Transkrip lengkap |
-| Sesi 3b | 18% | 94 | — | — | Transkrip lengkap |
+| Sesi 3b | 18% | 94 | 100 *(moderasi dosen)* | — | Transkrip lengkap (`AI001`–`U011`) |
 
 **Nilai akhir UTS resmi:** Belum dihitung. Isi `assessor_score` dengan nilai akhir /100 hanya setelah seluruh komponen resmi tersedia; jangan memakai total /20.
