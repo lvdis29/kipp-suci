@@ -77,6 +77,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -281,7 +310,36 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#profil-awal-komunikator" id="toc-profil-awal-komunikator" class="nav-link" data-scroll-target="#profil-awal-komunikator">Profil awal komunikator</a></li>
   <li><a href="#dugaan-awal-profil-target-dan-rencana" id="toc-dugaan-awal-profil-target-dan-rencana" class="nav-link" data-scroll-target="#dugaan-awal-profil-target-dan-rencana">Dugaan awal profil target dan rencana</a></li>
   </ul></li>
-  <li><a href="#c-skrip-percakapan" id="toc-c-skrip-percakapan" class="nav-link" data-scroll-target="#c-skrip-percakapan">C) Skrip Percakapan</a></li>
+  <li><a href="#c-skrip-percakapan" id="toc-c-skrip-percakapan" class="nav-link" data-scroll-target="#c-skrip-percakapan">C) Skrip Percakapan</a>
+  <ul class="collapse">
+  <li><a href="#ai001---fasilitator---identifikasi" id="toc-ai001---fasilitator---identifikasi" class="nav-link" data-scroll-target="#ai001---fasilitator---identifikasi">AI001 - Fasilitator - Identifikasi</a></li>
+  <li><a href="#u001---mahasiswa---identifikasi" id="toc-u001---mahasiswa---identifikasi" class="nav-link" data-scroll-target="#u001---mahasiswa---identifikasi">U001 - Mahasiswa - Identifikasi</a></li>
+  <li><a href="#ai002---fasilitator---kasus-dan-tujuan" id="toc-ai002---fasilitator---kasus-dan-tujuan" class="nav-link" data-scroll-target="#ai002---fasilitator---kasus-dan-tujuan">AI002 - Fasilitator - Kasus dan Tujuan</a></li>
+  <li><a href="#brief-kasus-3-sesi-3b-target-kedua" id="toc-brief-kasus-3-sesi-3b-target-kedua" class="nav-link" data-scroll-target="#brief-kasus-3-sesi-3b-target-kedua">Brief Kasus 3 (Sesi 3b — Target Kedua)</a></li>
+  <li><a href="#u002---mahasiswa---rencana" id="toc-u002---mahasiswa---rencana" class="nav-link" data-scroll-target="#u002---mahasiswa---rencana">U002 - Mahasiswa - Rencana</a></li>
+  <li><a href="#ai003---ali-customer---simulasi-awal" id="toc-ai003---ali-customer---simulasi-awal" class="nav-link" data-scroll-target="#ai003---ali-customer---simulasi-awal">AI003 - Ali (Customer) - Simulasi Awal</a></li>
+  <li><a href="#u003---mahasiswa---simulasi-awal" id="toc-u003---mahasiswa---simulasi-awal" class="nav-link" data-scroll-target="#u003---mahasiswa---simulasi-awal">U003 - Mahasiswa - Simulasi Awal</a></li>
+  <li><a href="#ai004---ali-customer---simulasi-awal" id="toc-ai004---ali-customer---simulasi-awal" class="nav-link" data-scroll-target="#ai004---ali-customer---simulasi-awal">AI004 - Ali (Customer) - Simulasi Awal</a></li>
+  <li><a href="#u004---mahasiswa---simulasi-awal" id="toc-u004---mahasiswa---simulasi-awal" class="nav-link" data-scroll-target="#u004---mahasiswa---simulasi-awal">U004 - Mahasiswa - Simulasi Awal</a></li>
+  <li><a href="#ai005---ali-customer---simulasi-awal" id="toc-ai005---ali-customer---simulasi-awal" class="nav-link" data-scroll-target="#ai005---ali-customer---simulasi-awal">AI005 - Ali (Customer) - Simulasi Awal</a></li>
+  <li><a href="#u005---mahasiswa---simulasi-awal" id="toc-u005---mahasiswa---simulasi-awal" class="nav-link" data-scroll-target="#u005---mahasiswa---simulasi-awal">U005 - Mahasiswa - Simulasi Awal</a></li>
+  <li><a href="#ai006---ali-customer---simulasi-awal" id="toc-ai006---ali-customer---simulasi-awal" class="nav-link" data-scroll-target="#ai006---ali-customer---simulasi-awal">AI006 - Ali (Customer) - Simulasi Awal</a></li>
+  <li><a href="#u006---mahasiswa---simulasi-awal" id="toc-u006---mahasiswa---simulasi-awal" class="nav-link" data-scroll-target="#u006---mahasiswa---simulasi-awal">U006 - Mahasiswa - Simulasi Awal</a></li>
+  <li><a href="#ai007---ali-fasilitator---simulasi-awal-evaluasi-sementara" id="toc-ai007---ali-fasilitator---simulasi-awal-evaluasi-sementara" class="nav-link" data-scroll-target="#ai007---ali-fasilitator---simulasi-awal-evaluasi-sementara">AI007 - Ali &amp; Fasilitator - Simulasi Awal &amp; Evaluasi Sementara</a></li>
+  <li><a href="#u007---mahasiswa---evaluasi-sementara" id="toc-u007---mahasiswa---evaluasi-sementara" class="nav-link" data-scroll-target="#u007---mahasiswa---evaluasi-sementara">U007 - Mahasiswa - Evaluasi Sementara</a></li>
+  <li><a href="#ai008---ali-customer---uji-ulang" id="toc-ai008---ali-customer---uji-ulang" class="nav-link" data-scroll-target="#ai008---ali-customer---uji-ulang">AI008 - Ali (Customer) - Uji Ulang</a></li>
+  <li><a href="#u008---mahasiswa---uji-ulang" id="toc-u008---mahasiswa---uji-ulang" class="nav-link" data-scroll-target="#u008---mahasiswa---uji-ulang">U008 - Mahasiswa - Uji Ulang</a></li>
+  <li><a href="#ai009---ali-customer---uji-ulang" id="toc-ai009---ali-customer---uji-ulang" class="nav-link" data-scroll-target="#ai009---ali-customer---uji-ulang">AI009 - Ali (Customer) - Uji Ulang</a></li>
+  <li><a href="#u009---mahasiswa---uji-ulang" id="toc-u009---mahasiswa---uji-ulang" class="nav-link" data-scroll-target="#u009---mahasiswa---uji-ulang">U009 - Mahasiswa - Uji Ulang</a></li>
+  <li><a href="#ai010---ali-fasilitator---uji-ulang-hasilrefleksi" id="toc-ai010---ali-fasilitator---uji-ulang-hasilrefleksi" class="nav-link" data-scroll-target="#ai010---ali-fasilitator---uji-ulang-hasilrefleksi">AI010 - Ali &amp; Fasilitator - Uji Ulang &amp; Hasil/Refleksi</a></li>
+  <li><a href="#u010---mahasiswa---hasil-dan-refleksi" id="toc-u010---mahasiswa---hasil-dan-refleksi" class="nav-link" data-scroll-target="#u010---mahasiswa---hasil-dan-refleksi">U010 - Mahasiswa - Hasil dan Refleksi</a></li>
+  <li><a href="#ai011---fasilitator---konfirmasi-akhir" id="toc-ai011---fasilitator---konfirmasi-akhir" class="nav-link" data-scroll-target="#ai011---fasilitator---konfirmasi-akhir">AI011 - Fasilitator - Konfirmasi Akhir</a></li>
+  <li><a href="#ringkasan-identitas-paket" id="toc-ringkasan-identitas-paket" class="nav-link" data-scroll-target="#ringkasan-identitas-paket">1. Ringkasan Identitas &amp; Paket</a></li>
+  <li><a href="#ringkasan-tujuan-dugaan-awal" id="toc-ringkasan-tujuan-dugaan-awal" class="nav-link" data-scroll-target="#ringkasan-tujuan-dugaan-awal">2. Ringkasan Tujuan &amp; Dugaan Awal</a></li>
+  <li><a href="#ringkasan-hasil-simulasi-uji-ulang" id="toc-ringkasan-hasil-simulasi-uji-ulang" class="nav-link" data-scroll-target="#ringkasan-hasil-simulasi-uji-ulang">3. Ringkasan Hasil Simulasi &amp; Uji Ulang</a></li>
+  <li><a href="#ringkasan-refleksi-tindak-lanjut" id="toc-ringkasan-refleksi-tindak-lanjut" class="nav-link" data-scroll-target="#ringkasan-refleksi-tindak-lanjut">4. Ringkasan Refleksi &amp; Tindak Lanjut</a></li>
+  <li><a href="#u011---mahasiswa---konfirmasi-akhir" id="toc-u011---mahasiswa---konfirmasi-akhir" class="nav-link" data-scroll-target="#u011---mahasiswa---konfirmasi-akhir">U011 - Mahasiswa - Konfirmasi Akhir</a></li>
+  </ul></li>
   <li><a href="#d-hasil-evaluasi-dan-refleksi" id="toc-d-hasil-evaluasi-dan-refleksi" class="nav-link" data-scroll-target="#d-hasil-evaluasi-dan-refleksi">D) Hasil, Evaluasi, dan Refleksi</a>
   <ul class="collapse">
   <li><a href="#hasil-tujuan-dan-perubahan-swotask" id="toc-hasil-tujuan-dan-perubahan-swotask" class="nav-link" data-scroll-target="#hasil-tujuan-dan-perubahan-swotask">Hasil tujuan dan perubahan SWOT/ASK</a></li>
@@ -302,7 +360,7 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Laporan UTS KIPP 2026 — Versi 2.0</h1>
-<p class="subtitle lead">Sesi 3a — Kasus 3</p>
+<p class="subtitle lead">Sesi 3b — Kasus 3</p>
 </div>
 
 
@@ -343,31 +401,39 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="odd">
 <td>Kelas dan tanggal</td>
-<td>K1; 14 Oktober 2026</td>
+<td>K1; 12 Desember 2026</td>
 </tr>
 <tr class="even">
 <td>Nomor/judul kasus</td>
-<td>Sesi 3a; Kasus 3 — Menawarkan Solusi TI dan AI</td>
+<td>Sesi 3b (urutan 5 dari 5); Kasus 3 — Menawarkan solusi TI dan AI (target kedua)</td>
 </tr>
 <tr class="odd">
 <td>Nama dan ID target</td>
-<td>Dimas (K3-04)</td>
+<td>Ali (K3-01)</td>
 </tr>
 <tr class="even">
 <td>Versi bank/aturan penugasan</td>
-<td>Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md</td>
+<td>Bank 2.0; paket 2.0 (<code>kasus_3b_18225063.zip</code>); penugasan dalam <code>PENUGASAN.md</code></td>
 </tr>
 <tr class="odd">
 <td>Modalitas</td>
-<td>Teks</td>
+<td>Teks (percakapan langsung berbasis teks; bukan transkripsi suara sehingga tidak menilai prosodi/bahasa tubuh)</td>
 </tr>
 <tr class="even">
 <td>Kasus nyata/fiktif</td>
-<td>Simulasi edukatif fiktif terstandardisasi</td>
+<td>Tokoh simulasi (Ali, K3-01) dan konteks usaha bersifat fiktif/simulasi; profil diri, tujuan, rancangan strategi, serta refleksi mahasiswa bersifat aktual</td>
 </tr>
 <tr class="odd">
 <td>Kelengkapan transkrip</td>
-<td>Lengkap (U001/AI001 hingga U006/AI006)</td>
+<td>Lengkap dari tahap identifikasi hingga konfirmasi akhir (<code>AI001</code>–<code>U011</code>); berkas konfigurasi paket awal tidak dimasukkan ke dalam skrip percakapan sesuai aturan asesmen</td>
+</tr>
+<tr class="even">
+<td>Nama laporan wajib</td>
+<td><code>hasil_3b_18225063.qmd</code></td>
+</tr>
+<tr class="odd">
+<td>Konfirmasi identitas/ringkasan</td>
+<td>Dikonfirmasi pada giliran <code>U001</code> dan <code>U011</code> (data tertulis merupakan penugasan paket, bukan verifikasi identitas resmi)</td>
 </tr>
 </tbody>
 </table>
@@ -376,8 +442,17 @@ ul.task-list li input[type="checkbox"] {
 <h1>B) Kasus dan Tujuan</h1>
 <section id="kasus-dan-tujuan-tindakan" class="level2">
 <h2 class="anchored" data-anchor-id="kasus-dan-tujuan-tindakan">Kasus dan tujuan tindakan</h2>
-<p>Brief Kasus: Pengelola usaha (Dimas) menghadapi kendala pesan berulang dan pesanan pelanggan yang tercecer dengan tenaga operasional terbatas. Ia belum yakin terhadap efektivitas dan kebutuhan adopsi teknologi/AI.</p>
-<p>Tujuan Tindakan: * Menyepakati pelaksanaan uji coba terbatas (pilot project) solusi alur pesan terstruktur dan pencatatan otomatis selama jam makan siang (11.30–13.30) tanpa biaya awal. * Menetapkan cakupan pada penanganan pesan repetitif dan format pesanan masuk dengan verifikasi ganda. * Indikator Keberhasilan: Komitmen eksplisit Dimas untuk simulasi internal dan uji coba, tolok ukur akurasi 100% pada catatan khusus/alergi, efisiensi penanganan admin di bawah 1 menit per transaksi, serta adanya batas aman operasional melalui protokol sakelar darurat (kill-switch 1 detik).</p>
+<ul>
+<li><strong>Brief kasus:</strong> Komunikan (Ali, pengelola usaha) sehari-hari menangani pertanyaan pelanggan yang berulang dan pesanan yang sering tercecer dengan tenaga terbatas, serta menyatakan belum yakin mampu menerapkan solusi baru (<em>“Terima kasih, tetapi saya belum yakin bisa melakukannya”</em>). Mahasiswa bertugas menggali kebutuhan nyata secara bertahap dan menawarkan solusi TI/AI yang proporsional dengan sasaran keputusan atau uji coba yang konkret.</li>
+<li><strong>Tujuan komunikasi dan tindakan (<code>U002</code>):</strong>
+<ul>
+<li><strong>Tujuan Kognitif:</strong> Memetakan pola pertanyaan pelanggan yang paling sering berulang, titik kelengahan yang menyebabkan pesanan tercecer, serta kapasitas waktu, anggaran, dan literasi digital Ali.</li>
+<li><strong>Tujuan Afektif:</strong> Meredakan kecemasan Ali terhadap kerumitan teknologi, membangun rasa aman (<em>psychological safety</em>), dan menumbuhkan keyakinan bahwa alat bantu digital dapat meringankan pekerjaannya tanpa menambah beban belajar yang berat.</li>
+<li><strong>Tujuan Konatif (Tindakan):</strong> Mencapai kesepakatan uji coba (<em>pilot test</em>) skala kecil selama 3–7 hari menggunakan satu solusi TI/AI paling sederhana dan minim biaya (seperti fitur balas cepat WhatsApp Business atau formulir pesanan terstruktur) untuk menangani satu alur kerja yang paling menyita waktu.</li>
+</ul></li>
+<li><strong>Indikator keberhasilan:</strong> Teridentifikasinya kebutuhan dan hambatan spesifik tanpa memicu sikap defensif; disepakatinya langkah awal yang terukur lingkup, waktu, pembagian peran, dukungan, serta kriteria evaluasi uji coba tanpa memaksakan penggunaan AI yang rumit.</li>
+<li><strong>Batas dan penghormatan pilihan target:</strong> Tidak mengganti alur pencatatan manual yang sudah nyaman digunakan jika belum siap; tidak memaksakan aplikasi AI berbayar/rumit; menghormati keputusan dan tempo belajar pemilik usaha serta staf.</li>
+</ul>
 </section>
 <section id="profil-awal-komunikator" class="level2">
 <h2 class="anchored" data-anchor-id="profil-awal-komunikator">Profil awal komunikator</h2>
@@ -399,45 +474,55 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>SWOT subjektif</td>
-<td>Peluang: penguasaan alur sistem terstruktur; Kendala: perlu meyakinkan pengguna skeptis tanpa jargon.</td>
-<td>Rencana awal mahasiswa</td>
-<td>Tinggi</td>
+<td><strong>Kekuatan:</strong> Mampu menerjemahkan solusi teknologi ke manfaat operasional konkret dan peka terhadap keraguan emosional lawan bicara.<br><strong>Kelemahan:</strong> Berisiko menawarkan terlalu banyak fitur sekaligus jika tidak disiplin membatasi rekomendasi.<br><strong>Peluang:</strong> Masalah operasional Ali nyata dan berulang setiap hari sehingga solusi praktis mudah dirasakan manfaatnya.<br><strong>Ancaman:</strong> Ali berpotensi defensif atau menutup diri apabila merasa cara kerjanya disalahkan atau dipaksa berubah drastis.</td>
+<td><code>U002</code></td>
+<td>Laporan diri / sementara</td>
 </tr>
 <tr class="even">
 <td>Attitude</td>
-<td>Terbuka mendengarkan kebutuhan riil mitra, berorientasi keselamatan bisnis mitra.</td>
-<td>U002, U003</td>
-<td>Tinggi</td>
+<td>Empatik, sabar, terbuka, tidak menggurui, dan berorientasi pada solusi praktis sesuai kemampuan lawan bicara.</td>
+<td><code>U002</code></td>
+<td>Laporan diri (diperagakan dalam <code>U003</code>–<code>U009</code>)</td>
 </tr>
 <tr class="odd">
 <td>Knowledge</td>
-<td>Memahami integrasi alur data otomatis mikro, alur verifikasi dua arah, dan mitigasi disrupsi operasional.</td>
-<td>U002, U004</td>
-<td>Tinggi</td>
-</tr>
-<tr class="even">
-<td>Skill</td>
-<td>Mampu merancang alur human-in-the-loop, menyusun template data modular, dan meredam resistensi operasional.</td>
-<td>U003, U005</td>
-<td>Tinggi</td>
-</tr>
-<tr class="odd">
-<td>Preferensi/MBTI jika dilaporkan</td>
-<td>Analitis terstruktur, adaptif terhadap umpan balik operasional.</td>
-<td>U001, U002</td>
+<td>Pemahaman mengenai pemanfaatan perangkat digital dan AI ringan berbiaya rendah untuk operasional usaha kecil, alur pencatatan pesanan dasar, serta hambatan psikologis maupun teknis adopsi teknologi.</td>
+<td><code>U002</code></td>
 <td>Laporan diri</td>
 </tr>
 <tr class="even">
+<td>Skill</td>
+<td>Mendengarkan aktif (<em>active listening</em>), menggali masalah dengan pertanyaan terbuka (<em>probing</em>), menyederhanakan istilah teknis ke bahasa operasional sehari-hari, serta <em>reframing</em> atas keraguan lawan bicara.</td>
+<td><code>U002</code></td>
+<td>Laporan diri (diperagakan dalam simulasi)</td>
+</tr>
+<tr class="odd">
+<td>Preferensi/MBTI jika dilaporkan</td>
+<td>Tidak dilaporkan / belum diketahui (tidak didiagnosis dari percakapan).</td>
+<td><code>U002</code></td>
+<td>Belum dilaporkan</td>
+</tr>
+<tr class="even">
 <td>Karakter, peran, kultur/ko-kultur</td>
-<td>Konsultan solusi teknologi yang memprioritaskan kenyamanan tim operasional mitra.</td>
-<td>U002, U005</td>
-<td>Tinggi</td>
+<td>Berperan sebagai konsultan/pendamping solusi TI &amp; AI yang komunikatif, menjaga kesantunan, dan menghindari gaya instruktif yang menggurui pengelola usaha.</td>
+<td><code>U002</code>, <code>U003</code></td>
+<td>Sementara</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="dugaan-awal-profil-target-dan-rencana" class="level2">
 <h2 class="anchored" data-anchor-id="dugaan-awal-profil-target-dan-rencana">Dugaan awal profil target dan rencana</h2>
+<p><em>Catatan: Dicatat sebelum pengungkapan profil tokoh simulasi (<code>U002</code>), memisahkan fakta dari dugaan.</em></p>
+<ul>
+<li><strong>Fakta awal yang diketahui (<code>AI002</code>, <code>AI003</code>):</strong> Ali adalah pengelola usaha yang menghadapi pertanyaan pelanggan berulang dan pesanan tercecer dengan tenaga terbatas, serta membuka percakapan dengan kalimat: <em>“Terima kasih, tetapi saya belum yakin bisa melakukannya.”</em></li>
+<li><strong>Dugaan awal sebelum pengungkapan profil (<code>U002</code>):</strong>
+<ol type="1">
+<li><em>Peran dan beban kerja:</em> Mengalami kelelahan kognitif (<em>mental overload</em>) karena menangani layanan pelanggan, pencatatan pesanan, dan operasional inti secara mandiri atau dengan tim sangat kecil.</li>
+<li><em>Akar keraguan:</em> Penolakan halus muncul bukan karena tidak butuh bantuan, melainkan khawatir terhadap kurva belajar rumit, keterbatasan waktu <em>setup</em>, biaya tambahan, atau pengalaman kurang baik sebelumnya.</li>
+<li><em>Preferensi komunikasi:</em> Praktis, menghargai efisiensi waktu, kurang nyaman dengan istilah teknis, dan butuh jaminan langkah baru tidak mengganggu operasional berjalan.</li>
+</ol></li>
+</ul>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -457,39 +542,39 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Target</td>
-<td>Skeptis menjadi bersedia uji coba bertahap.</td>
-<td>Edukasi batas sistem dan kontrol manusia.</td>
-<td>Pengajuan uji coba zero-risk di jam sibuk.</td>
-<td>Kesepakatan jadwal dan alur uji coba.</td>
+<td><strong>Target</strong></td>
+<td>Ali sebagai pengelola usaha; tujuan akhir berupa kesepakatan <em>pilot test</em> 3–7 hari pada satu alur kerja utama.</td>
+<td>Diagnosis awal hambatan A, K, dan S sebelum menawarkan solusi.</td>
+<td>Pertanyaan diagnostik terbuka yang tidak menghakimi.</td>
+<td>Pemetaan akar masalah operasional dan kapasitas tim.</td>
 </tr>
 <tr class="even">
-<td>Attention</td>
-<td>Bertahan pada metode manual.</td>
-<td>Menghargai beban kerja jam sibuk.</td>
-<td>Menggali jam paling rentan pesanan tercecer.</td>
-<td>Komunikan membuka jam 11.30–13.30 dan 18.30–20.30.</td>
+<td><strong>Attention</strong></td>
+<td>Resisten halus / ragu (<em>“belum yakin bisa melakukannya”</em>).</td>
+<td><strong>Attitude:</strong> Menurunkan persepsi ancaman dan membangun <em>psychological safety</em>.</td>
+<td>Validasi empatik atas keraguan di tengah kesibukan dan penegasan tidak membawa sistem rumit.</td>
+<td>Kesediaan Ali merespons secara terbuka tanpa sikap defensif.</td>
 </tr>
 <tr class="odd">
-<td>Interest</td>
-<td>Khawatir pesanan salah rekap.</td>
-<td>Penjelasan alur verifikasi ganda (double-check).</td>
-<td>Menampilkan mekanisme penanda visual merah (high-priority flag).</td>
-<td>Komunikan menilai logika alur masuk akal.</td>
+<td><strong>Interest</strong></td>
+<td>Belum melihat kaitan solusi dengan rutinitas harian tanpa menambah beban.</td>
+<td><strong>Knowledge:</strong> Mengaitkan pola keluhan berulang dan kelengahan pencatatan dengan kebutuhan nyata.</td>
+<td><em>Probing</em> 1–2 pertanyaan ringan mengenai jenis pertanyaan berulang dan momen pesanan tercecer.</td>
+<td>Ali membeberkan detail operasional, jam sibuk, dan pembagian kerja.</td>
 </tr>
 <tr class="even">
-<td>Desire</td>
-<td>Menolak jadwal terburu-buru.</td>
-<td>Validasi beban kerja persiapan stok harian.</td>
-<td>Menarik target besok siang, menawarkan format tabel santai.</td>
-<td>Komunikan bersedia meminta admin mengisi data menu.</td>
+<td><strong>Desire</strong></td>
+<td>Khawatir kemampuan teknis, biaya, dan gangguan ritme kerja.</td>
+<td><strong>Attitude &amp; Knowledge:</strong> <em>Value framing</em> manfaat konkret dan <em>de-risking</em> (menurunkan persepsi risiko).</td>
+<td>Menawarkan solusi memakai aplikasi yang sudah akrab, mempertahankan alur lama, serta membantu pengaturan awal.</td>
+<td>Ali menyatakan solusi masuk akal dan relevan dengan kondisi timnya.</td>
 </tr>
 <tr class="odd">
-<td>Action</td>
-<td>Menghadapi penolakan dari dapur.</td>
-<td>Menjamin zero kitchen disruption.</td>
-<td>Isolasi dapur: format tiket fisik 100% identik dan tombol bahan habis.</td>
-<td>Komunikan mengunci jadwal uji coba lusa.</td>
+<td><strong>Action</strong></td>
+<td>Membutuhkan langkah awal aman dengan dukungan praktis.</td>
+<td><strong>Skill:</strong> Latihan mikro dan pendampingan terstruktur sebelum jam ramai.</td>
+<td>Menyepakati uji coba 3–4 hari pada satu alur kerja, jadwal persiapan, pembagian peran, dan indikator evaluasi.</td>
+<td>Kesepakatan eksplisit mengenai langkah pertama, waktu, dukungan, dan indikator penilaian.</td>
 </tr>
 </tbody>
 </table>
@@ -497,54 +582,420 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="c-skrip-percakapan" class="level1">
 <h1>C) Skrip Percakapan</h1>
-<p><strong>[Tahap A: Identifikasi]</strong></p>
+<p><strong>Transkrip aktual lengkap (<code>AI001</code> hingga <code>U011</code>, modalitas teks).</strong></p>
+<section id="ai001---fasilitator---identifikasi" class="level3">
+<h3 class="anchored" data-anchor-id="ai001---fasilitator---identifikasi">AI001 - Fasilitator - Identifikasi</h3>
+<p>Paket <strong>Sesi 3b (Kasus 3: Menawarkan solusi TI dan AI — target kedua)</strong> aktif. Berdasarkan data penugasan tertulis (bukan verifikasi identitas), tercatat: * <strong>Nama:</strong> Eka Suci Ramadhani * <strong>NIM:</strong> <code>18225063</code> * <strong>Target simulasi:</strong> Ali (pengelola usaha / <em>customer</em>)</p>
+<p>Untuk melengkapi bagian identitas laporan (<code>hasil_3b_18225063.qmd</code>), silakan tuliskan <strong>Kelas</strong>, <strong>Tanggal pelaksanaan sesi</strong>, dan <strong>Modalitas</strong> yang digunakan (misalnya: teks).</p>
+</section>
+<section id="u001---mahasiswa---identifikasi" class="level3">
+<h3 class="anchored" data-anchor-id="u001---mahasiswa---identifikasi">U001 - Mahasiswa - Identifikasi</h3>
+<p>K1 tanggal pelaksanaan 12 Desember 2026 modalitas teks</p>
+</section>
+<section id="ai002---fasilitator---kasus-dan-tujuan" class="level3">
+<h3 class="anchored" data-anchor-id="ai002---fasilitator---kasus-dan-tujuan">AI002 - Fasilitator - Kasus dan Tujuan</h3>
+<p>Data identitas telah dicatat (sebagai catatan tertulis sesi, bukan verifikasi identitas): * <strong>Nama / NIM:</strong> Eka Suci Ramadhani / <code>18225063</code> * <strong>Kelas:</strong> K1 * <strong>Tanggal &amp; Modalitas:</strong> 12 Desember 2026 | Teks</p>
+<hr>
+</section>
+<section id="brief-kasus-3-sesi-3b-target-kedua" class="level3">
+<h3 class="anchored" data-anchor-id="brief-kasus-3-sesi-3b-target-kedua">Brief Kasus 3 (Sesi 3b — Target Kedua)</h3>
 <ul>
-<li><strong>AI001</strong>: Sesi 3a (Kasus 3) diaktifkan dengan target komunikan Dimas (K3-04). Untuk memulai tahap Identifikasi, silakan lengkapi data berikut: Nama lengkap, NIM, Kelas, Tanggal pelaksanaan, Modalitas.</li>
-<li><strong>U001</strong>: Eka Suci Ramadhani / 18225063 / K1 / 14 Oktober 2026 / Teks</li>
+<li><strong>Situasi:</strong> Anda berinteraksi dengan <strong>Ali</strong> (pengelola usaha / <em>customer</em>) yang sehari-hari menangani pertanyaan pelanggan berulang dan pesanan yang sering tercecer dengan tenaga terbatas.</li>
+<li><strong>Pernyataan pembuka Ali:</strong> <em>“Terima kasih, tetapi saya belum yakin bisa melakukannya.”</em></li>
+<li><strong>Tugas Anda:</strong> Menggali kebutuhan nyata Ali serta menawarkan solusi TI/AI yang proporsional dan sesuai kapasitasnya, dengan sasaran keputusan atau kesepakatan uji coba yang konkret.</li>
 </ul>
-<p><strong>[Tahap B: Kasus dan Rencana Awal]</strong></p>
+<p>Sebelum simulasi percakapan dimulai, silakan tuliskan <strong>tujuan komunikasi/tindakan Anda</strong>, <strong>gambaran singkat profil awal diri Anda sebagai komunikator (SWOT/ASK diri)</strong>, serta <strong>dugaan awal Anda terhadap status/profil Ali dan rencana strategi TAIDA awal</strong>.</p>
+</section>
+<section id="u002---mahasiswa---rencana" class="level3">
+<h3 class="anchored" data-anchor-id="u002---mahasiswa---rencana">U002 - Mahasiswa - Rencana</h3>
+<ol type="1">
+<li>Tujuan Komunikasi dan Tindakan</li>
+</ol>
 <ul>
-<li><strong>AI002</strong>: Data identifikasi telah dicatat. [Menampilkan Brief Kasus 3 dan meminta tujuan tindakan, dugaan profil awal komunikan, serta rencana repertoar komunikasi TAIDA].</li>
-<li><strong>U002</strong>: [Menyampaikan dokumen perencanaan: Target hasil uji coba pilot project 3-5 hari di jam sibuk, indikator akurasi dan efisiensi waktu, dugaan ASK dan SWOT Dimas yang skeptis terhadap jargon, serta tahapan repertoar TAIDA dengan zero-risk trial].</li>
+<li>Tujuan Kognitif: Memetakan pola pertanyaan pelanggan yang paling sering berulang, titik kelengahan yang menyebabkan pesanan tercecer, serta kapasitas waktu, anggaran, dan literasi digital Ali.</li>
+<li>Tujuan Afektif: Meredakan kecemasan Ali terhadap kerumitan teknologi, membangun rasa aman (psychological safety), dan menumbuhkan keyakinan bahwa alat bantu digital dapat meringankan pekerjaannya tanpa menambah beban belajar yang berat.</li>
+<li>Tujuan Konatif (Tindakan): Mencapai kesepakatan uji coba (pilot test) skala kecil selama 3–7 hari menggunakan satu solusi TI/AI paling sederhana dan minim biaya (seperti fitur balas cepat WhatsApp Business atau formulir pesanan terstruktur) untuk menangani satu alur kerja yang paling menyita waktu.</li>
 </ul>
-<p><strong>[Tahap C: Simulasi Awal]</strong></p>
+<ol start="2" type="1">
+<li>Gambaran Profil Awal Komunikator (Analisis ASK &amp; SWOT Diri) Analisis ASK (Attitude, Skill, Knowledge)</li>
+</ol>
 <ul>
-<li><strong>AI003 (Dimas)</strong>: “Apa bukti pendekatan ini lebih baik?”</li>
-<li><strong>U003</strong>: “Buktinya bukan di teknologi yang muluk-muluk, Mas, tapi di dua hal konkret yang langsung kerasa di operasional harian dan laci kasir: Nol pesanan tercecer saat jam sibuk… Hemat 2–3 jam waktu kerja tim… Tapi bukti terbaik jelas bukan dari kata-kata saya, melainkan melihat langsung hasilnya di usaha Mas Dimas. Karena itu, saya tawarkan uji coba terbatas selama 3 hari di jam-jam paling ramai tanpa biaya dan tanpa merombak sistem kerja yang sudah ada. Kalau dalam 3 hari sistem ini malah bikin ribet staf atau pesanan tetap ada yang luput, kita hentikan saat itu juga tanpa konsekuensi apa pun. Di jam-jam operasional mana yang biasanya paling sering bikin tim Mas Dimas kewalahan membalas chat sampai pesanan rawan terlewat?”</li>
-<li><strong>AI004 (Dimas)</strong>: “Angka 70% dan klaim ‘nol pesanan tercecer’ itu masih asumsi di atas kertas, karena variasi pesanan di tempat saya sering memuat permintaan khusus yang tidak bisa disamaratakan. Kalau bicara jam sibuk, beban tertinggi memang ada di dua rentang: makan siang pukul 11.30–13.30 dan malam pukul 18.30–20.30. Di rentang itu, admin harus membalas ketersediaan stok sekaligus mencatat alamat pengiriman. Masalah utamanya bukan sekadar membalas cepat, tapi akurasi: sekali admin salah catat varian atau catatan alergi pelanggan, komplainnya memakan waktu lebih lama untuk diselesaikan. Jika sistem otomatis yang Anda tawarkan menangani pesan di jam tersebut, bagaimana mekanisme kontrolnya agar pesanan dengan catatan khusus tidak salah rekap sebelum masuk ke bagian dapur?”</li>
-<li><strong>U004</strong>: “Poin Mas Dimas tepat sekali. Di bisnis kuliner, kecepatan tanpa akurasi justru bom waktu—terutama jika menyangkut alergi dan varian khusus. Prinsip sistem ini bukan memotong kendali manusia, melainkan menjadi asisten pencatat yang menyiapkan draf sebelum disetujui. Mekanisme kontrol tiga lapisnya dirancang agar tidak ada tiket salah yang tembus ke dapur: 1. Kotak Catatan Khusus dengan Penanda Visual (High-Priority Flag)… 2. Konfirmasi Balik Mandiri ke Pelanggan (Double Check)… 3. Gerbang Kendali Admin (Human-in-the-Loop Approval)… Dengan mekanisme ini, admin tidak lagi pusing mengetik alamat atau rincian harga berulang kali, tetapi fokus 100% pada fungsi pengawasan… Untuk uji coba 3 hari nanti, kita tidak perlu pasang di semua jam. Kita bisa uji khusus di satu rentang paling padat, misalnya jam makan siang (11.30–13.30)… Bagaimana jika kita siapkan draf template alur pesan dan penanda catatan khususnya sore ini untuk diuji coba besok siang?”</li>
-<li><strong>AI005 (Dimas)</strong>: “Mekanisme verifikasi dua arah dan tombol persetujuan admin itu masuk akal secara logika alur, karena kontrol akhir tetap dipegang staf saya sebelum pesanan masuk ke dapur. Namun, ajakan menyiapkan draf sore ini untuk uji coba besok siang terlalu terburu-buru. Menyiapkan template itu bukan sekadar teknis pengetikan, tapi butuh sinkronisasi daftar menu aktif, batasan varian bumbu, dan penyesuaian alur kerja admin agar mereka tidak kagok saat jam makan siang yang sangat padat. Beban kerja kami hari ini sudah penuh untuk persiapan stok. Sebelum bicara jadwal eksekusi, saya ingin kejelasan indikatornya dulu: parameter apa persisnya yang kita jadikan tolok ukur evaluasi mandiri selama uji coba tersebut, dan bagaimana pembagian tanggung jawabnya jika terjadi gangguan teknis saat jam 11.30–13.30 berlangsung?”</li>
-<li><strong>U005</strong>: “Mas Dimas benar sekali. Memaksakan uji coba besok siang saat persiapan stok sedang penuh justru menjadi risiko operasional yang tidak perlu. Kita batalkan target besok; persiapan tidak boleh mengorbankan kelancaran layanan yang sedang berjalan. Mengenai dua pertanyaan kunci Mas Dimas, berikut kejelasan parameter dan protokol pembagian tanggung jawabnya: 1. Parameter Tolok Ukur Evaluasi Mandiri: Tingkat Akurasi Catatan Khusus (Target: 100%), Efisiensi Waktu Penanganan Pesanan (Handling Time di bawah 1 menit), Tingkat Kenyamanan Staf… 2. Pembagian Tanggung Jawab &amp; Protokol Gangguan Teknis: Protokol Sakelar Darurat (Kill-Switch 1 Detik), Tanggung Jawab Teknis Pihak Saya (standby penuh real-time), Tanggung Jawab Operasional Staf Mas Dimas (fokus verifikasi stok fisik)… Hari ini dan besok fokuskan sepenuhnya pada operasional rutin Mas Dimas. Sinkronisasi daftar menu dan varian bumbu cukup dilakukan santai lewat satu lembar tabel sederhana saat ada waktu luang… Apakah batasan parameter dan protokol sakelar darurat ini sudah memberikan rasa aman operasional yang Mas Dimas butuhkan?”</li>
-<li><strong>AI006 (Dimas)</strong>: “Adanya protokol kill-switch dan pemisahan tanggung jawab teknis itu memberi batas aman yang jelas bagi operasional kami. Tolok ukur akurasi 100% dan evaluasi kenyamanan staf juga sudah sesuai dengan apa yang kami butuhkan. Saya setuju dengan alur bertahap ini: simulasi internal terlebih dahulu sebelum sistem menyentuh pelanggan langsung. Kirimkan format tabel sederhana untuk daftar menu dan batasan varian bumbu tersebut hari ini. Saya akan minta admin mengisinya di sela jam istirahat sore saat beban kerja mulai melandai. Jika pengisian data selesai besok dan simulasi internal 10 menit bersama admin berjalan tanpa kendala, kita bisa jadwalkan uji coba jam makan siang mulai lusa. Berapa lama waktu yang Anda perlukan untuk menyiapkan draf sistem setelah data menu dan varian tersebut kami serahkan?”</li>
-<li><strong>U006</strong>: “Saya hanya memerlukan waktu maksimal 2 hingga 3 jam setelah tabel data menu dan varian tersebut diserahkan… [Menyajikan tabel format menu, varian, dan catatan khusus]… Rencana Eksekusi Menuju Uji Coba Lusa: Hari ini pengisian tabel santai; Besok penyerahan data, sinkronisasi 2-3 jam, simulasi internal 10 menit; Lusa uji coba perdana 11.30-13.30 dengan pendampingan penuh. Karena kesepakatan uji coba bertahap, tolok ukur, dan pembagian tanggung jawab operasional telah terkunci lengkap, sesi simulasi percakapan awal ini telah selesai.”</li>
+<li>Attitude: Empatik, sabar, terbuka, tidak menggurui, dan berorientasi pada solusi praktis sesuai kemampuan lawan bicara.</li>
+<li>Skill: Mendengarkan aktif (active listening), menggali masalah dengan pertanyaan terbuka (probing), menyederhanakan istilah teknis ke bahasa operasional sehari-hari, serta melakukan reframing atas keraguan lawan bicara.</li>
+<li>Knowledge: Pemahaman mengenai pemanfaatan perangkat digital dan AI ringan berbiaya rendah untuk operasional usaha kecil, alur pencatatan pesanan dasar, serta hambatan psikologis maupun teknis dalam adopsi teknologi. Analisis SWOT Diri Kekuatan (Strengths)Kelemahan (Weaknesses)Mampu menerjemahkan solusi teknologi ke dalam manfaat operasional yang konkret; peka terhadap keraguan emosional lawan bicara.Berisiko menawarkan terlalu banyak fitur sekaligus jika tidak disiplin membatasi rekomendasi pada kebutuhan paling mendesak.Peluang (Opportunities)Ancaman (Threats)Masalah operasional Ali nyata dan berulang setiap hari, sehingga solusi yang langsung terasa manfaatnya cenderung lebih mudah diterima.Ali berpotensi bersikap defensif atau menutup diri apabila merasa cara kerjanya disalahkan atau dipaksa berubah secara drastis.</li>
 </ul>
-<p><strong>[Tahap D: Evaluasi Sementara]</strong></p>
+<ol start="3" type="1">
+<li>Dugaan Awal terhadap Status dan Profil Ali Berdasarkan situasi kerja dan pernyataan pembukanya (“Terima kasih, tetapi saya belum yakin bisa melakukannya”), profil awal Ali diperkirakan sebagai berikut:</li>
+</ol>
 <ul>
-<li><strong>AI007</strong>: [Beralih ke peran fasilitator evaluasi; meminta pembacaan status ASK dan SWOT komunikan saat ini, revisi dugaan awal, serta status relasional].</li>
-<li><strong>U007</strong>: [Menyampaikan evaluasi sementara: Membaca pergeseran Dimas dari skeptis menjadi terbuka bersyarat; mengoreksi dugaan awal bahwa masalah utama bukan sekadar chat lambat melainkan akurasi catatan khusus/alergi; mencatat tingginya rasa aman operasional berkat kill-switch dan pembatalan target buru-buru].</li>
+<li>Peran dan Beban Kerja: Pengelola operasional harian dengan tenaga terbatas (kemungkinan besar menangani layanan pelanggan, pencatatan pesanan, dan operasional inti secara mandiri atau dengan tim yang sangat kecil) sehingga mengalami kelelahan kognitif (mental overload).</li>
+<li>Akar Keraguan: Penolakan halus tersebut kemungkinan besar muncul bukan karena ia tidak butuh bantuan, melainkan karena khawatir terhadap kurva belajar yang rumit, keterbatasan waktu untuk melakukan pengaturan awal (setup), biaya tambahan, atau pengalaman kurang baik saat mencoba aplikasi di masa lalu.</li>
+<li>Preferensi Komunikasi: Praktis, menghargai efisiensi waktu, kurang nyaman dengan istilah teknis, dan membutuhkan jaminan bahwa langkah baru tidak akan mengganggu kelancaran operasional yang sudah berjalan.</li>
 </ul>
-<p><strong>[Tahap E: Uji Ulang]</strong></p>
+<ol start="4" type="1">
+<li>Rencana Strategi TAIDA Awal</li>
+<li>T — Tarik Perhatian &amp; Validasi Empatik</li>
+</ol>
 <ul>
-<li><strong>AI008</strong>: [Membuka ringkasan profil internal Dimas K3-04 (INTJ, penilai teknis, butuh kontrol manusia). Memulai simulasi uji ulang].</li>
-<li><strong>AI009 (Dimas)</strong>: “Saya sudah sampaikan rencana pengisian tabel dan simulasi internal ini ke staf admin dan kepala juru masak. Tapi juru masak langsung keberatan. Dia bilang: ‘Kalau format tiket pesanan dari admin berubah jadi cetakan atau tampilan digital baru, anak dapur bakal bingung baca catatan modifikasi menu pas jam sibuk. Lagian admin juga suka mendadak ubah pesanan di tengah jalan kalau ada bahan yang tiba-tiba habis di rak depan.’ Melihat kekhawatiran orang dapur ini, bagaimana penyesuaian Anda agar uji coba lusa tidak justru mengacaukan ritme kerja di area dapur?”</li>
-<li><strong>U008</strong>: “Kekhawatiran kepala juru masak sangat beralasan, Mas Dimas. Di tengah jam sibuk, area dapur bergerak berdasarkan memori otot (muscle memory). Mengubah format visual tiket atau memaksa mereka melihat layar digital baru adalah resep pasti terjadinya kekacauan dan keterlambatan saji. Prinsip dasar kita: area dapur tidak boleh dibebani adaptasi apa pun. Sistem baru ini berhenti di meja admin, bukan di dapur. Berikut dua penyesuaian konkret untuk menjawab kekhawatiran kepala juru masak secara tuntas: 1. Menjaga Format Tiket Dapur 100% Sama (Zero Kitchen Disruption): Tata letak, media fisik kertas kasir, dan urutan penulisan tetap dipertahankan persis… 2. Penanganan Bahan Habis Mendadak &amp; Revisi di Tengah Jalan: Tombol Cepat ‘Bahan Habis’ di sisi admin untuk mematikan menu di chat secara instan, serta keleluasaan revisi manual (manual override) di mana admin tetap bisa mencoret tiket fisik… Uji Visual Bersama Kepala Juru Masak: Besok kita cetak 1 lembar contoh tiket simulasi dan tunjukkan 2 menit ke kepala juru masak untuk memastikan tata letaknya aman. Bagaimana menurut Mas Dimas, apakah pendekatan isolasi dapur ini sudah menjawab kekhawatiran tim juru masak?”</li>
-<li><strong>AI010 (Dimas)</strong>: “Pendekatan mengisolasi area dapur dan mempertahankan format fisik tiket yang sudah biasa dibaca itu masuk akal. Poin kuncinya memang ada di sana: anak dapur tidak boleh dipaksa beradaptasi dengan layar baru pas jam sibuk. Adanya tombol cepat bahan habis dan validasi visual langsung 2 menit ke kepala juru masak besok juga memberi kepastian buat dia. Kalau batasannya jelas seperti itu, keberatan dari pihak dapur selesai. Saya pegang komitmen ini: besok sore setelah tabel menu diisi admin, kita lakukan simulasi internal 10 menit sekaligus validasi sampel tiket ke kepala juru masak. Kalau dia setuju tampilannya identik, kita jalan uji coba jam makan siang lusa dengan pengawasan Anda.”</li>
+<li>Menerima dan memvalidasi keraguan Ali tanpa membantah agar resistensi menurun sejak awal.</li>
+<li>Langkah: Mengakui bahwa wajar merasa ragu di tengah kesibukan operasional harian, lalu menegaskan bahwa tujuan percakapan ini bukan untuk membebaninya dengan sistem yang rumit.</li>
 </ul>
-<p><strong>[Tahap F: Hasil dan Refleksi]</strong></p>
+<ol start="2" type="1">
+<li>A — Arahkan Minat melalui Pertanyaan Diagnostik (Probing)</li>
+</ol>
 <ul>
-<li><strong>AI011</strong>: [Menutup simulasi uji ulang dan meminta refleksi akhir mahasiswa terkait pencapaian tujuan, evaluasi stimulus-respons, pertanyaan netral protokol relasional, dan lesson learned].</li>
-<li><strong>U009</strong>: [Menyampaikan refleksi komprehensif: Target tercapai 100%; analisis pergeseran ASK dan SWOT; evaluasi efektivitas stimulus verifikasi 3 lapis dan isolasi dapur; menjawab pertanyaan protokol bahwa pengakuan kebiasaan dapur membangun rasa dipercaya; serta menyusun rencana tindak lanjut operasional].</li>
+<li>Mengalihkan fokus pembicaraan dari “teknologi” ke “rutinitas dan keluhan nyata Ali”.</li>
+<li>Langkah: Mengajukan 1–2 pertanyaan ringan untuk mengetahui jenis pertanyaan pelanggan yang paling sering diulang dan momen ketika pesanan biasanya mulai tercecer.</li>
 </ul>
-<p><strong>[Tahap G: Konfirmasi]</strong></p>
+<ol start="3" type="1">
+<li>I — Identifikasi Kebutuhan &amp; Bangkitkan Keinginan (Value Framing)</li>
+</ol>
 <ul>
-<li><strong>AI012</strong>: [Menyajikan konfirmasi identitas, ringkasan hasil, dan menerbitkan laporan utuh hasil_3a_18225063.qmd].</li>
+<li>Menghubungkan keluhan spesifik Ali dengan satu solusi yang paling proporsional menggunakan aplikasi yang sudah akrab dengannya.</li>
+<li>Langkah: Menunjukkan gambaran penghematan waktu dan tenaga secara konkret apabila pertanyaan berulang dapat dijawab otomatis dalam hitungan detik dan format pesanan tercatat rapi di satu tempat.</li>
 </ul>
+<ol start="4" type="1">
+<li>D — Dorong Keputusan dengan Menurunkan Risiko (De-risking)</li>
+</ol>
+<ul>
+<li>Menghilangkan hambatan teknis dari sisi Ali dan menekan persepsi risiko kegagalan.</li>
+<li>Langkah: Menawarkan bantuan langsung untuk menyiapkan pengaturan awal (misalnya 3 templat jawaban otomatis utama) serta memastikan alur kerja lamanya tetap bisa berjalan berdampingan selama masa percobaan.</li>
+</ul>
+<ol start="5" type="1">
+<li>A — Aksi / Kesepakatan Uji Coba Konkret</li>
+</ol>
+<ul>
+<li>Mengunci komitmen kecil yang terukur waktu dan ruang lingkupnya untuk menciptakan keberhasilan awal (quick win).</li>
+<li>Langkah: Menyepakati uji coba terbatas selama 3 hari khusus pada satu jenis alur (seperti balasan informasi produk dan format pemesanan) beserta jadwal evaluasi singkat setelahnya.</li>
+</ul>
+</section>
+<section id="ai003---ali-customer---simulasi-awal" class="level3">
+<h3 class="anchored" data-anchor-id="ai003---ali-customer---simulasi-awal">AI003 - Ali (Customer) - Simulasi Awal</h3>
+<p>Rencana tujuan, profil awal diri, dan dugaan awal Anda telah dicatat sebelum pengungkapan profil tokoh.</p>
+<p>Sekarang kita masuk ke simulasi percakapan (sekitar 8–12 giliran). Silakan sampaikan pesan pembuka Anda langsung kepada <strong>Ali</strong> (pengelola usaha).</p>
+<hr>
+<p><strong>Ali:</strong> “Terima kasih, tetapi saya belum yakin bisa melakukannya.”</p>
+</section>
+<section id="u003---mahasiswa---simulasi-awal" class="level3">
+<h3 class="anchored" data-anchor-id="u003---mahasiswa---simulasi-awal">U003 - Mahasiswa - Simulasi Awal</h3>
+<p>Wajar sekali kok Pak Ali merasa ragu, apalagi dengan kesibukan Bapak mengurus operasional dan melayani pelanggan setiap hari dengan tenaga yang terbatas. Saya justru tidak ingin menambah beban Bapak dengan sistem yang rumit atau meminta Bapak belajar hal teknis dari nol.</p>
+<p>Sebelum kita bicara soal alat atau cara baru apa pun, saya ingin dengar dulu dari pengalaman Bapak sehari-hari: biasanya, pertanyaan pelanggan seperti apa yang paling sering membuat Bapak harus mengetik jawaban yang sama berulang-ulang, dan di momen seperti apa pesanan paling sering mulai tercecer?</p>
+</section>
+<section id="ai004---ali-customer---simulasi-awal" class="level3">
+<h3 class="anchored" data-anchor-id="ai004---ali-customer---simulasi-awal">AI004 - Ali (Customer) - Simulasi Awal</h3>
+<p>“Terima kasih sudah mau mendengarkan dulu, Mbak. Jujur, kalau dibilang capek mengetik ulang, memang hampir setiap hari begitu. Pertanyaan yang paling sering masuk itu soal daftar harga, stok yang masih tersedia, jam operasional, sama ongkos kirim. Biasanya pesanan mulai tercecer pas jam ramai—misalnya siang menjelang sore—ketika chat masuk bersamaan sementara saya dan staf juga harus menyiapkan pesanan di tempat. Kadang chat yang sudah terbaca terlewat dicatat ke buku.</p>
+<p>Sebenarnya bukan berarti saya menolak bantuan, Mbak. Hanya saja saya kepikiran staf saya. Kami di sini sudah terbiasa kerja bareng dengan cara manual, dan saya tidak mau kalau tiba-tiba pakai teknologi atau AI baru, mereka malah bingung, takut salah, atau merasa terbebani. Memangnya kalau menurut Mbak, cara seperti apa yang bisa membantu tanpa bikin saya dan staf kewalahan?”</p>
+</section>
+<section id="u004---mahasiswa---simulasi-awal" class="level3">
+<h3 class="anchored" data-anchor-id="u004---mahasiswa---simulasi-awal">U004 - Mahasiswa - Simulasi Awal</h3>
+<p>Wah, saya sangat menghargai kepedulian Pak Ali terhadap staf. Justru pemimpin usaha yang memikirkan kenyamanan timnya seperti ini biasanya lebih berhasil saat melakukan perubahan kecil, karena Bapak tidak asal memaksakan alat baru.</p>
+<p>Kalau begitu, prinsip utamanya satu, Pak: kita tidak perlu mengganti buku catatan manual Bapak, dan staf tidak perlu mengunduh aplikasi AI baru yang asing. Kita cukup memanfaatkan fitur bawaan dari aplikasi chat yang sehari-hari sudah Bapak dan staf pegang—seperti WhatsApp Business—dengan dua penyesuaian ringan:</p>
+<ol type="1">
+<li>Untuk pertanyaan yang diulang-ulang (harga, ongkir, jam buka): Kita bisa pakai fitur Balas Cepat (Quick Replies). Staf tidak perlu mengetik panjang atau takut salah info; cukup ketik satu kata kunci singkat, misalnya /harga atau /ongkir, lalu jawaban lengkapnya langsung muncul dan tinggal kirim.</li>
+<li>Untuk pesanan yang terlewat saat jam ramai: Buku catatan manual tetap dipakai seperti biasa, tapi kita bantu pakai Label Chat berwarna di WhatsApp—misalnya label kuning untuk “Belum Dicatat” dan hijau untuk “Sudah Masuk Buku”. Jadi meskipun chat sudah telanjur terbaca di tengah sibuknya siang menjelang sore, staf punya penanda visual yang jelas mana pesanan yang belum dipindahkan ke buku. Dengan cara ini, kebiasaan kerja tim Bapak tetap berjalan, hanya saja jari dan ingatan mereka dibantu supaya tidak kewalahan.</li>
+</ol>
+<p>Kira-kira selama ini Bapak dan staf menggunakan WhatsApp biasa atau sudah WhatsApp Business, Pak? Dan saat jam ramai siang-sore itu, biasanya pembagian tugas antara Bapak dan staf di depan layar chat seperti apa?</p>
+</section>
+<section id="ai005---ali-customer---simulasi-awal" class="level3">
+<h3 class="anchored" data-anchor-id="ai005---ali-customer---simulasi-awal">AI005 - Ali (Customer) - Simulasi Awal</h3>
+<p>“Jujur saya langsung merasa lebih lega mendengar buku catatan kami tidak perlu diganti dan tidak harus memasang aplikasi AI yang macam-macam, Mbak. Kalau staf tidak perlu belajar hal asing dari nol, hati saya jauh lebih tenang.</p>
+<p>Saat ini kami masih pakai WhatsApp biasa di satu ponsel khusus toko. Kalau pas jam ramai sekitar pukul 12.00 sampai 15.00, biasanya saya fokus menyiapkan pesanan dan melayani pembeli di tempat, sementara satu staf kasir saya yang memegang ponsel toko untuk membalas chat di sela-sela melayani kasir. Karena harus bolak-balik melayani pembeli langsung dan mengetik balasan chat yang panjang, di situlah dia sering kewalahan sampai lupa mencatat pesanan yang masuk.</p>
+<p>Konsep Balas Cepat dan Label warna itu terdengar masuk akal sekali dan sesuai dengan cara kerja kami. Cuma terus terang, Mbak, saya dan staf belum pernah mengatur atau mencoba fitur seperti itu sebelumnya. Saya khawatir kalau kami atur sendiri malah salah pencet atau bingung cara pakainya pas toko lagi ramai. Kalau memang mau dicoba pelan-pelan, langkah pertama yang paling aman untuk kami mulai dan bagaimana cara mendampingi staf saya supaya tidak bingung itu seperti apa ya, Mbak?”</p>
+</section>
+<section id="u005---mahasiswa---simulasi-awal" class="level3">
+<h3 class="anchored" data-anchor-id="u005---mahasiswa---simulasi-awal">U005 - Mahasiswa - Simulasi Awal</h3>
+<p>Kekhawatiran itu sangat masuk akal, Pak. Memang paling berisiko kalau mencoba fitur baru justru di tengah jam sibuk pukul 12.00–15.00 saat kasir sedang antre. Karena itu, kuncinya adalah menyiapkan semuanya di jam sepi dan membuat staf merasa sedang dibantu, bukan sedang diuji. Untuk langkah pertama yang paling aman, kita bisa membaginya menjadi tiga tahap sederhana: 1. Pindah ke WhatsApp Business di Jam Sepi (Dengan Backup Aman) 2. Kita lakukan di pagi hari sebelum jam ramai atau setelah toko tutup. Sebelum beralih dari WhatsApp biasa ke WhatsApp Business di ponsel toko, kita cadangkan (backup) dulu riwayat chat-nya supaya data pelanggan lama tetap aman. 3. Atur 4 Templat Utama &amp; 2 Warna Label Saja 4. Supaya tidak membingungkan, jangan atur terlalu banyak fitur dulu. Cukup siapkan 4 kata kunci Balas Cepat yang paling sering ditanyakan (/harga, /stok, /ongkir, /jambuka) dan 2 label warna (Kuning: Belum Dicatat ke Buku, Hijau: Sudah Masuk Buku). Bagian pengaturan ini bisa kita kerjakan bersama-sama, jadi Bapak dan staf tinggal pakai. 5. Latihan Santai 5 Menit Sebelum Jam 12.00 6. Sebelum jam makan siang tiba, ajak staf kasir mencoba membalas chat percobaan dari nomor pribadi Pak Ali selama sekitar 5 menit. Tujuannya supaya jarinya terbiasa tanpa ada tekanan pembeli yang menunggu. Lalu, supaya staf kasir tidak merasa canggung atau takut salah saat mendampinginya, ada tiga hal kecil yang biasanya sangat efektif: - Libatkan staf sejak menyusun kalimat: Tanyakan ke dia, “Menurut kamu, kalimat balasan mana yang paling enak dibaca pembeli?” Kalau dia ikut memilih kata-katanya, rasa memiliki dan percaya dirinya biasanya langsung naik. - Tempel “contekan kecil” di meja kasir: Tulis 4 kode pintas tadi dan arti 2 warna label di kertas kecil dekat ponsel toko. Jadi pas toko ramai, staf tidak perlu menghafal apa-apa—tinggal melirik kertas itu. - Beri “izin aman” kalau lupa: Sampaikan ke staf bahwa selama masa percobaan ini, kalau di tengah jam ramai dia tiba-tiba bingung atau lupa pakai fitur barunya, dia boleh langsung kembali ke cara mengetik manual dulu. Tidak ada target wajib sempurna di hari pertama. Bagaimana menurut Pak Ali? Kalau Bapak berkenan, kita bisa mulai dengan uji coba ringan selama 3–4 hari ke depan khusus untuk 4 balasan cepat dan 2 label warna tadi—dan saya bisa bantu susunkan draf kalimat balasannya terlebih dahulu supaya Bapak tidak perlu repot memikirkannya dari nol. Kira-kira kapan waktu senggang yang paling pas bagi Bapak dan staf untuk mulai menyiapkan ini?</p>
+</section>
+<section id="ai006---ali-customer---simulasi-awal" class="level3">
+<h3 class="anchored" data-anchor-id="ai006---ali-customer---simulasi-awal">AI006 - Ali (Customer) - Simulasi Awal</h3>
+<p>“Ide melibatkan staf untuk memilih kalimat balasan dan menempel contekan kecil di meja kasir itu pas sekali dengan karakter tim kami, Mbak. Staf saya jadi tidak merasa sedang dites atau dipermalukan kalau belum hafal, apalagi ada ‘izin aman’ untuk kembali ke cara manual kalau keadaan mendadak terlalu ramai.</p>
+<p>Saya setuju untuk mencoba langkah kecil ini selama 4 hari ke depan. Untuk waktunya, besok pagi sekitar pukul 09.00 sebelum toko buka dan sebelum jam ramai dimulai adalah waktu yang paling senggang bagi saya dan staf kasir. Saya juga bisa bantu menyiapkan draf jawaban untuk keempat pertanyaan itu dari malam ini supaya besok pagi tinggal kita rapikan dan masukkan bersama.</p>
+<p>Supaya uji coba 4 hari ini jelas arahnya dan tidak terasa mengambang, menurut Mbak indikator sederhana apa yang sebaiknya kita jadikan patokan bersama di akhir hari keempat untuk menilai bahwa cara ini benar-benar membantu tanpa merepotkan staf?”</p>
+</section>
+<section id="u006---mahasiswa---simulasi-awal" class="level3">
+<h3 class="anchored" data-anchor-id="u006---mahasiswa---simulasi-awal">U006 - Mahasiswa - Simulasi Awal</h3>
+<p>Luar biasa sekali, Pak Ali. Inisiatif Bapak untuk menyiapkan draf jawabannya malam ini akan membuat proses besok pagi berjalan jauh lebih cepat dan santai.</p>
+<p>Supaya penilaian di akhir hari keempat tidak menambah beban staf untuk menghitung-hitung sesuatu di tengah kesibukan, kita cukup pakai tiga indikator sederhana yang bisa dilihat langsung dalam beberapa menit saat toko tutup:</p>
+<ol type="1">
+<li>Ada atau tidaknya pesanan yang tertinggal saat tutup toko</li>
+<li>Setiap sore atau malam setelah toko tutup, Bapak dan staf cukup mengecek layar WhatsApp. Jika tidak ada lagi chat berlabel kuning (Belum Dicatat ke Buku) yang terlewat dan semuanya sudah rapi berpindah menjadi hijau (Sudah Masuk Buku), artinya alur pencatatan di jam ramai sudah jauh lebih aman.</li>
+<li>Seberapa sering fitur Balas Cepat terpakai di jam 12.00–15.00</li>
+<li>Kita tidak perlu menghitung angka pastinya, cukup perhatikan apakah staf kasir sudah mulai refleks memakai empat pintasan tadi saat pembeli menanyakan harga, stok, ongkir, atau jam buka, sehingga ia tidak perlu lagi mengetik panjang di sela-sela melayani kasir.</li>
+<li>Kenyamanan dan pendapat jujur staf kasir sendiri</li>
+<li>Ini indikator yang paling penting, Pak. Di akhir hari keempat, Bapak cukup bertanya santai kepada staf kasir: “Menurut kamu, lebih ringan pakai cara ini atau cara lama?” Jika ia merasa lebih terbantu dan tidak terbebani, berarti langkah kecil ini sudah tepat sasaran untuk tim Bapak. Jadi, kesepakatan kita sudah jelas ya, Pak: besok pagi pukul 09.00 kita mulai pengaturan awal bersama—mulai dari mencadangkan chat, memasang empat draf jawaban Bapak, menyiapkan dua label warna, hingga latihan singkat selama lima menit dengan staf kasir—lalu kita luangkan waktu sekitar 10 menit di akhir hari keempat untuk melihat ketiga indikator tadi bersama-sama.</li>
+</ol>
+<p>Terima kasih banyak atas keterbukaan Pak Ali hari ini. Sampai bertemu besok pagi pukul 09.00, Pak!</p>
+</section>
+<section id="ai007---ali-fasilitator---simulasi-awal-evaluasi-sementara" class="level3">
+<h3 class="anchored" data-anchor-id="ai007---ali-fasilitator---simulasi-awal-evaluasi-sementara">AI007 - Ali &amp; Fasilitator - Simulasi Awal &amp; Evaluasi Sementara</h3>
+<p><strong>Ali:</strong> “Indikatornya sangat masuk akal dan sama sekali tidak membebani kami, Mbak. Mengecek sisa label kuning saat tutup toko itu jelas dan praktis, dan menanyakan langsung pendapat staf kasir di akhir hari keempat membuat saya merasa keputusan lanjut atau tidaknya tetap menghormati kondisi tim kami.</p>
+<p>Baik, Mbak. Saya siapkan draf empat jawaban itu malam ini, dan besok pagi pukul 09.00 kita mulai pengaturan dan latihan singkatnya bersama staf kasir. Terima kasih banyak atas kesabaran dan pendekatannya yang sangat menghargai tim kami. Sampai bertemu besok pagi, Mbak.”</p>
+<hr>
+<p><strong>[Tahap D — Evaluasi Sementara]</strong></p>
+<p>Simulasi awal telah selesai dengan kesepakatan uji coba yang konkret. Sebelum profil tokoh simulasi diungkapkan, silakan lakukan evaluasi sementara atas percakapan tadi:</p>
+<p><strong>Berdasarkan ucapan dan respons Pak Ali sepanjang simulasi tadi, bagaimana diagnosis Anda terhadap status SWOT subjektif dan profil ASK (Attitude, Knowledge, Skill) Pak Ali serta dinamika relasinya, dan bagian mana dari dugaan atau rencana awal Anda yang terbukti tepat maupun perlu direvisi?</strong></p>
+</section>
+<section id="u007---mahasiswa---evaluasi-sementara" class="level3">
+<h3 class="anchored" data-anchor-id="u007---mahasiswa---evaluasi-sementara">U007 - Mahasiswa - Evaluasi Sementara</h3>
+<ol type="1">
+<li>Diagnosis Profil ASK ( Attitude, Skill, Knowledge) Pak Ali</li>
+</ol>
+<ul>
+<li>Attitude (Sikap):
+<ul>
+<li>Protektif dan Empatik terhadap Tim: Pak Ali menunjukkan gaya kepemimpinan yang sangat peduli pada kesejahteraan psikologis stafnya. Keraguannya di awal ternyata berakar pada keinginan melindungi staf kasir agar tidak bingung, takut salah, atau merasa dipermalukan.</li>
+<li>Hati-hati namun Terbuka (Cautious yet Receptive): Ia tidak menolak secara impulsif; begitu merasa cara kerja lamanya dihargai, sikapnya cepat melunak menjadi kooperatif.</li>
+<li>Proaktif dan Bertanggung Jawab: Terlihat dari kesediaannya menyusun draf jawaban untuk keempat pertanyaan utama pada malam hari sebelum sesi pengaturan pagi dilakukan.</li>
+</ul></li>
+<li>Knowledge (Pengetahuan):
+<ul>
+<li>Menguasai Pemetaan Masalah Operasional: Ia mengetahui secara presisi empat jenis pertanyaan yang paling sering berulang (harga, stok, jam buka, ongkir), rentang jam kritis terjadinya kelengahan (12.00–15.00), serta titik lemah perpindahan informasi dari layar chat ke buku catatan.</li>
+<li>Terbatas pada Pemahaman Fitur Digital Bisnis: Pengetahuannya mengenai perangkat komunikasi masih terbatas pada penggunaan WhatsApp standar untuk bertukar pesan; ia belum mengenal fitur produktivitas bisnis seperti Quick Replies maupun pelabelan alur kerja.</li>
+</ul></li>
+<li>Skill (Keterampilan):
+<ul>
+<li>Terampil dalam Pembagian Kerja Manual: Ia mampu membagi peran operasional secara jelas (dirinya fokus pada penyiapan pesanan dan layanan langsung, sementara staf kasir mengelola pembayaran dan chat).</li>
+<li>Keterbatasan Keterampilan Konfigurasi Teknis: Belum terbiasa melakukan pengaturan fitur aplikasi secara mandiri dan membutuhkan pendampingan praktis berbasis langkah konkret di luar jam sibuk.</li>
+</ul></li>
+</ul>
+<ol start="2" type="1">
+<li>Diagnosis SWOT Subjektif Pak Ali</li>
+</ol>
+<ul>
+<li><p>Kekuatan (Strengths)Kelemahan (Weaknesses)Kepedulian tinggi terhadap kenyamanan staf membangun fondasi adopsi yang sehat.</p></li>
+<li><p>Pemahaman tajam atas pola keluhan pelanggan dan jam sibuk toko.</p></li>
+<li><p>Inisiatif tinggi untuk berkontribusi menyiapkan materi uji coba.</p></li>
+<li><p>Literasi terhadap fitur digital bisnis masih rendah.</p></li>
+<li><p>Ketergantungan penuh pada pencatatan manual dan daya ingat di tengah situasi multitasking.</p></li>
+<li><p>Peluang (Opportunities)Ancaman (Threats)Struktur pembagian tugas antara pemilik dan kasir sudah jelas sehingga titik intervensinya spesifik.</p></li>
+<li><p>Tersedia waktu senggang yang konsisten setiap pagi (sekitar pukul 09.00) untuk pengaturan dan latihan ringan.</p></li>
+<li><p>Beban ganda staf kasir pada pukul 12.00–15.00 rawan memicu kepanikan jika prosedur baru terasa rumit.</p></li>
+<li><p>Potensi mundur kembali ke cara lama apabila staf merasa dinilai atau terbebani oleh target uji coba.</p></li>
+</ul>
+<ol start="3" type="1">
+<li>Analisis Dinamika Relasi Relasi komunikasi bergerak secara bertahap dari jarak defensif yang sopan menuju kemitraan kolaboratif:</li>
+<li>Fase Pembuka (Resisten Halus): Pak Ali berada pada posisi bertahan secara sopan (“belum yakin bisa melakukannya”). Ia menjaga batas agar tidak dipaksa mengikuti standar teknis yang asing.</li>
+<li>Fase Titik Balik (Validasi &amp; Rasa Aman): Dinamika berubah signifikan ketika fokus pembicaraan digeser dari “memasang teknologi” menjadi “mempertahankan buku catatan manual dan melindungi staf”. Pengakuan atas kepeduliannya terhadap tim membuat Pak Ali merasa dipahami sebagai pemimpin usaha, bukan sekadar pengguna yang gagap teknologi.</li>
+<li>Fase Kolaborasi Aktif: Pemberian “izin aman” (safe permission) bagi staf untuk kembali ke cara manual saat kondisi terlalu padat serta pelibatan staf dalam memilih kalimat balasan menurunkan rasa terancam. Hasilnya, Pak Ali mengambil peran aktif dengan menawarkan diri menyusun draf dan menyepakati jadwal serta indikator evaluasi bersama.</li>
+<li>Evaluasi Dugaan Awal &amp; Strategi TAIDA: Tepat vs.&nbsp;Perlu Direvisi A. Bagian yang Terbukti Tepat</li>
+</ol>
+<ul>
+<li>Akar Keraguan Bukan Penolakan Manfaat: Dugaan bahwa kalimat “belum yakin bisa melakukannya” bersumber dari kekhawatiran atas kurva belajar dan gangguan ritme kerja terbukti akurat.</li>
+<li>Efektivitas Validasi Empatik &amp; Probing Rutinitas: Memulai percakapan dengan memvalidasi keraguan Pak Ali dan menanyakan pola kerja harian (tahap T dan A dalam TAIDA) berhasil membuat beliau terbuka membeberkan detail operasional tanpa merasa dihakimi.</li>
+<li>Kebutuhan akan Solusi Berbasis Alat yang Sudah Akrab: Rekomendasi untuk tetap memakai ekosistem WhatsApp dan mempertahankan buku catatan manual terbukti langsung meredakan kecemasan Pak Ali. B. Bagian yang Perlu Direvisi</li>
+<li>Asumsi Aktor Tunggal (One-Man Show): Pada analisis awal, diduga Pak Ali bekerja sendirian atau sepenuhnya kewalahan mengurus semuanya sendiri. Dalam percakapan terungkap bahwa ia memiliki staf kasir yang memegang ponsel toko, dan hambatan utamanya justru bersifat sosial-manajerial (khawatir stafnya bingung dan terbebani), bukan semata ketidakmampuan pribadi Pak Ali.</li>
+<li>Target Utama Pengguna (End-User) di Lapangan: Rencana awal lebih banyak berfokus pada membimbing Pak Ali secara langsung. Kenyataannya, pengguna utama fitur chat di jam sibuk (12.00–15.00) adalah staf kasir, sehingga strategi pendampingan perlu direvisi untuk memprioritaskan kesiapan psikologis dan kemudahan teknis bagi staf kasir (melalui contekan meja kasir, latihan 5 menit, dan indikator berbasis kenyamanan kasir).</li>
+<li>Pembagian Peran dalam Persiapan Awal: Rencana awal mengasumsikan komunikator harus menyusun seluruh draf dari nol untuk meringankan beban Pak Ali. Pada praktiknya, Pak Ali memiliki rasa kepemilikan (sense of ownership) yang kuat dan justru lebih nyaman jika ia ikut menyusun draf awal sesuai gaya bahasa tokonya sendiri.</li>
+</ul>
+</section>
+<section id="ai008---ali-customer---uji-ulang" class="level3">
+<h3 class="anchored" data-anchor-id="ai008---ali-customer---uji-ulang">AI008 - Ali (Customer) - Uji Ulang</h3>
+<p>Evaluasi sementara Anda telah dicatat.</p>
+<p>Sekarang kita masuk ke tahap <strong>Uji Ulang</strong> (sekitar 3–5 giliran percakapan) untuk menguji adaptasi Anda ketika muncul kendala operasional baru yang berkaitan dengan kesiapan dan latihan tim di lapangan.</p>
+<hr>
+<p><strong>Ali:</strong> “Pagi, Mbak. Terima kasih sudah datang tepat waktu jam 09.00. Empat draf jawaban sudah saya siapkan semalam, dan barusan saya sudah sempat mengajak staf kasir saya—namanya Rina—mencoba sekilas di ponsel toko.</p>
+<p>Cuma ada kendala baru yang muncul pagi ini, Mbak. Rina bilang dia masih agak kaku dan takut salah pencet garis miring (<code>/</code>) kalau tangan kirinya sedang memegang nota pesanan di meja kasir. Selain itu, saya baru ingat kalau pas jam ramai pukul 12.00–15.00 nanti, ada satu staf paruh waktu lagi yang kadang ikut memegang ponsel toko kalau Rina sedang istirahat sebentar atau ke belakang—dan dia sama sekali belum tahu soal label kuning dan hijau ini.</p>
+<p>Saya khawatir kalau cuma Rina yang coba 5 menit, pas giliran ponsel dipegang staf yang satunya lagi, alur labelnya malah berantakan atau dia bingung harus berbuat apa. Sebaiknya kita sesuaikan seperti apa ya, Mbak, supaya dua-duanya tetap aman tanpa bikin pagi ini jadi terlalu padat?”</p>
+</section>
+<section id="u008---mahasiswa---uji-ulang" class="level3">
+<h3 class="anchored" data-anchor-id="u008---mahasiswa---uji-ulang">U008 - Mahasiswa - Uji Ulang</h3>
+<p>Pagi, Pak Ali, dan pagi juga buat Mbak Rina. Terima kasih banyak sudah gerak cepat menyiapkan drafnya semalam—masukan dari Mbak Rina pagi ini justru sangat berharga sebelum toko buka. Dua kendala itu bisa kita bereskan tanpa bikin sesi pagi ini jadi padat: 1. Solusi Satu Tangan untuk Mbak Rina (Tanpa Harus Cari Tombol /): 2. Kalau tangan kiri Mbak Rina sedang memegang nota, mencari simbol garis miring (/) di papan ketik memang rawan salah pencet. Kita bisa pakai fitur Papan Klip (Clipboard) yang disematkan (Pin) langsung di keyboard ponsel toko—atau jika pakai WhatsApp Business versi terbaru, cukup ketuk ikon garis miring di kolom ketik tanpa perlu pindah layar simbol. Dengan fitur Pin di keyboard, Mbak Rina cukup mengetuk ikon papan klip dengan satu jempol dan langsung memilih satu dari empat jawaban yang sudah tertempel di sana. Lebih cepat dan minim salah pencet. 3. Aturan Aman untuk Staf Paruh Waktu (Cukup 1 Aturan Saja): 4. Karena staf paruh waktu hanya memegang ponsel sebentar saat Mbak Rina istirahat, dia tidak perlu ikut menghafal warna label atau cara ganti status. Cukup sepakati satu aturan sederhana: selama memegang ponsel, dia hanya boleh membalas chat pakai empat jawaban yang sudah di-pin tadi, dan membiarkan semua chat baru tetap berlabel kuning (atau tidak mengubah label apa pun) sampai Mbak Rina kembali. Jadi saat Mbak Rina balik ke meja kasir, semua pesanan yang masuk saat ia pergi tetap terkumpul rapi di label kuning dan tinggal dipindahkan ke buku. 5. Penyesuaian Latihan Pagi Ini: 6. Pagi ini kita cukup pasang empat draf Bapak ke keyboard dan label warna bersama Mbak Rina sekitar 5–7 menit. Lalu untuk staf paruh waktu, nanti menjelang pukul 12.00 cukup diberi penjelasan 2 menit sambil menunjuk kertas panduan kecil di meja kasir. Bagaimana menurut Pak Ali dan Mbak Rina—apakah cara pin di keyboard ponsel toko ini terasa lebih nyaman buat jempol Mbak Rina saat pegang nota, dan kira-kira jam berapa staf paruh waktu itu biasanya mulai masuk shift siang?</p>
+</section>
+<section id="ai009---ali-customer---uji-ulang" class="level3">
+<h3 class="anchored" data-anchor-id="ai009---ali-customer---uji-ulang">AI009 - Ali (Customer) - Uji Ulang</h3>
+<p>“Barusan Rina langsung mencoba mengetuk ikon papan klip di keyboard ponsel toko pakai satu jempol, Mbak—katanya jauh lebih gampang dan tidak bikin panik dibanding harus mencari tanda garis miring sambil pegang nota. Aturan satu pintu untuk staf paruh waktu kami—namanya Dimas, dia masuk pukul 11.45—juga sangat melegakan, karena Dimas tidak perlu takut salah mencet warna label dan merusak catatan Rina.</p>
+<p>Supaya nanti pukul 11.45 saya tinggal menunjuk kertas panduan di meja kasir tanpa perlu menjelaskan panjang lebar di depan pembeli, boleh minta tolong Mbak tuliskan langsung contoh kalimat singkat untuk kertas panduan kecil di meja kasir itu, sekaligus cara singkat saya menyampaikannya ke Dimas agar dia tidak merasa terbebani?”</p>
+</section>
+<section id="u009---mahasiswa---uji-ulang" class="level3">
+<h3 class="anchored" data-anchor-id="u009---mahasiswa---uji-ulang">U009 - Mahasiswa - Uji Ulang</h3>
+<p>Senang sekali mendengarnya, Pak Ali! Kalau jempol Mbak Rina sudah nyaman dengan ikon papan klip, alur di jam ramai nanti akan terasa jauh lebih ringan.</p>
+<p>Berikut contoh tulisan untuk kertas panduan kecil di meja kasir yang bisa langsung Bapak salin, beserta cara singkat menyampaikannya ke Mas Dimas pukul 11.45 nanti.</p>
+<ol type="1">
+<li>Contoh Tulisan Kertas Panduan di Meja Kasir (Cukup ditulis di kertas seukuran kartu pos atau sticky note besar)</li>
+</ol>
+<p>PANDUAN SINGKAT CHAT TOKO</p>
+<ol type="1">
+<li><p>Balas Cepat (Harga, Stok, Ongkir, Jam Buka): Ketuk ikon Papan Klip di keyboard → pilih jawaban yang sudah disematkan.</p></li>
+<li><p>Penanda Pesanan (Khusus Rina):</p></li>
+</ol>
+<ul>
+<li>🟡 Kuning: Pesanan masuk, belum dicatat ke buku.</li>
+<li>🟢 Hijau: Pesanan sudah masuk buku catatan.</li>
+</ul>
+<ol start="3" type="1">
+<li>Khusus saat Rina Istirahat / Shift Dimas:</li>
+</ol>
+<ul>
+<li>Balas chat pakai Papan Klip saja.</li>
+<li>Jangan ubah warna label—biarkan semua chat baru tetap Kuning supaya nanti langsung dicatat Rina. Catatan: Kalau toko sedang sangat ramai, boleh ketik manual seperti biasa. Santai saja!</li>
+</ul>
+<ol start="2" type="1">
+<li>Cara Singkat Menyampaikan ke Dimas (Cukup 30 Detik) Saat Dimas datang pukul 11.45 sebelum jam ramai dimulai, Bapak bisa menunjuk kertas di meja kasir sambil berkata santai seperti ini:</li>
+</ol>
+<p>“Dim, nanti kalau Rina pas istirahat atau ke belakang dan kamu pegang HP toko, sekarang balas chat harga sama ongkir nggak usah capek ngetik panjang lagi. Tinggal pencet ikon papan klip di keyboard, jawabannya sudah ada di situ. Terus kalau ada pesanan masuk, kamu nggak perlu pusing ngatur label warna—biarin aja tetap kuning, nanti biar Rina yang catat ke buku pas dia balik. Kalau lagi ramai banget dan kagok, ketik biasa aja ya.”</p>
+<p>Dengan kalimat seperti itu, Dimas langsung menangkap bahwa aturan ini dibuat untuk meringankan pekerjaannya, bukan menambah hafalan baru.</p>
+<p>Apakah draf tulisan kertas panduan dan cara penyampaiannya sudah sesuai dengan gaya komunikasi Bapak sehari-hari dengan tim?</p>
+</section>
+<section id="ai010---ali-fasilitator---uji-ulang-hasilrefleksi" class="level3">
+<h3 class="anchored" data-anchor-id="ai010---ali-fasilitator---uji-ulang-hasilrefleksi">AI010 - Ali &amp; Fasilitator - Uji Ulang &amp; Hasil/Refleksi</h3>
+<p><strong>Ali:</strong> “Bahasa di kertas panduannya ringan sekali dan kalimat buat Dimas itu persis seperti cara saya mengobrol sehari-hari di toko—santai, tidak menggurui, dan langsung bikin orang merasa dibantu. Rina juga barusan ikut membaca draf kertasnya dan langsung mengangguk setuju karena pembagian tugasnya jelas.</p>
+<p>Terima kasih banyak sudah menemani dan membantu menyiapkan semuanya pagi ini, Mbak. Kami siap menjalankan uji coba ringan ini selama 4 hari ke depan sesuai kesepakatan, dan nanti di akhir hari keempat kita evaluasi hasilnya bersama.”</p>
+<hr>
+<p><strong>[Tahap F — Hasil dan Refleksi]</strong></p>
+<p>Simulasi awal dan uji ulang telah selesai. Berikut adalah <strong>ringkasan profil tokoh simulasi (Ali, ID K3-01)</strong> untuk bahan perbandingan evaluasi Anda (terpisah dari perkiraan awal Anda sebelum pengungkapan):</p>
+<ul>
+<li><strong>Peran &amp; konteks:</strong> Pengelola usaha dengan masalah pertanyaan pelanggan berulang dan pesanan tercecer.</li>
+<li><strong>SWOT subjektif awal:</strong> Melihat adanya peluang bantuan, tetapi merasa belum mampu; merasa mampu melakukan langkah dasar jika ada latihan, membutuhkan demo serta pelatihan kecil, dan khawatir staf tidak sanggup.</li>
+<li><strong>ASK awal:</strong> Attitude ingin berkembang namun takut gagal/khawatir staf kewalahan; Knowledge memiliki gambaran manfaat tetapi belum memahami prosedur teknis; Skill mampu langkah dasar namun memerlukan latihan praktis.</li>
+<li><strong>Preferensi &amp; karakter (parameter fiktif):</strong> Mengutamakan makna personal, pertanyaan lembut, waktu berpikir, menjaga harmoni, serta budaya komunitas sebaya yang enggan mempermalukan orang.</li>
+<li><strong>Hambatan spesifik:</strong> A (takut staf tidak sanggup), K (belum paham TI/AI dan batasnya), S (perlu demo dan pelatihan kecil).</li>
+</ul>
+<hr>
+<p>Untuk menyusun bagian akhir laporan (<code>hasil_3b_18225063.qmd</code>), silakan tuliskan <strong>refleksi dan pembelajaran (lesson learned)</strong> Anda yang mencakup: 1. <strong>Pencapaian tujuan serta perubahan ASK dan kesimpulan SWOT</strong> (bedakan perkembangan kesiapan dalam simulasi dari bukti pelaksanaan nyata di luar sesi). 2. <strong>Stimulus yang efektif maupun kurang efektif</strong> beserta bukti nomor giliran/kutipan responsnya. 3. <strong>Evaluasi kualitas relasi:</strong> <em>Pesan apa yang membantu atau menghambat rasa dipercaya dan dipedulikan, dan apa bukti responsnya?</em> 4. <strong>Pelajaran utama (lesson learned)</strong> untuk situasi berikutnya serta <strong>rencana tindak lanjut dan batas bukti</strong> percakapan ini.</p>
+</section>
+<section id="u010---mahasiswa---hasil-dan-refleksi" class="level3">
+<h3 class="anchored" data-anchor-id="u010---mahasiswa---hasil-dan-refleksi">U010 - Mahasiswa - Hasil dan Refleksi</h3>
+<ol type="1">
+<li>Pencapaian Tujuan, Perubahan ASK, dan Kesimpulan SWOT A. Pencapaian Tujuan Komunikasi dan Tindakan Secara keseluruhan, tujuan komunikasi dan tindakan dalam sesi pendampingan ini tercapai sesuai sasaran awal:</li>
+</ol>
+<ul>
+<li>Tujuan Kognitif: Akar masalah operasional terpetakan secara spesifik—meliputi empat jenis pertanyaan berulang (harga, stok, jam buka, ongkir), rentang jam kritis kelengahan (pukul 12.00–15.00), pembagian kerja antara Pak Ali, Rina (kasir utama), dan Dimas (staf paruh waktu shift pukul 11.45), serta kendala ergonomis saat memegang nota di meja kasir.</li>
+<li>Tujuan Afektif: Kecemasan Pak Ali terhadap kerumitan teknologi dan kekhawatirannya bahwa staf akan terbebani mereda secara bertahap. Rasa aman psikologis (psychological safety) terbentuk setelah dipastikan bahwa buku catatan manual tetap dipertahankan dan staf diberi ruang untuk kembali ke cara manual bila keadaan terlalu padat.</li>
+<li>Tujuan Konatif (Tindakan): Tercapai kesepakatan uji coba (pilot test) skala kecil selama 4 hari menggunakan fitur bawaan ponsel tanpa aplikasi tambahan (Papan Klip/Clipboard Pin dan Label Warna WhatsApp Business), lengkap dengan jadwal pengaturan pukul 09.00, pembekalan singkat pukul 11.45, serta tiga indikator evaluasi di akhir hari keempat. B. Perubahan Profil ASK (Kesiapan Simulasi vs.&nbsp;Bukti Pelaksanaan Nyata) Dimensi ASKKondisi Awal (Profil K3-01)Perkembangan Selama Simulasi &amp; Uji UlangStatus Bukti (Simulasi vs.&nbsp;Lapangan)Attitude (Sikap)Ingin berkembang tetapi ragu (“belum yakin bisa melakukannya”), protektif terhadap staf, dan takut gagal.Menjadi terbuka, lega, proaktif menyiapkan draf jawaban semalam sebelum sesi, serta antusias melibatkan Rina dan Dimas dalam uji coba.Baru menunjukkan kesiapan mental dan komitmen awal; ketahanan sikap di bawah tekanan antrean pembeli nyata belum teruji.Knowledge (Pengetahuan)Memahami manfaat efisiensi secara umum, tetapi belum mengenal prosedur teknis fitur bisnis dan batas penerapannya.Memahami fungsi Quick Replies, Clipboard Pin, sistem dua label warna (Kuning/Hijau), serta protokol satu pintu untuk staf paruh waktu.Terbukti pada pemahaman konseptual dan alur kerja selama sesi diskusi; pemahaman praktis saat menangani kasus chat yang bervariasi di lapangan masih perlu diamati.Skill (Keterampilan)Mampu menjalankan langkah dasar jika ada demo dan latihan kecil.Mampu menyusun empat draf jawaban bersama tim, melakukan uji coba sentuhan satu jempol pada ikon Papan Klip bersama Rina, serta menyiapkan panduan meja kasir.Baru terbukti pada simulasi mikro di jam sepi (pukul 09.00); kelancaran motorik dan konsistensi pencatatan saat jam sibuk (12.00–15.00) selama 4 hari belum terbukti secara empiris. C. Kesimpulan Analisis SWOT Akhir</li>
+<li>Strengths (Kekuatan): Kepemimpinan Pak Ali yang empatik dan protektif terhadap staf menjadi modal utama adopsi yang sehat; ia juga memiliki pemetaan masalah operasional yang tajam serta respons cepat untuk menyesuaikan alat dengan kebiasaan tim.</li>
+<li>Weaknesses (Kelemahan): Literasi fitur digital bisnis pada pengelola dan staf masih berada pada tahap dasar sehingga tetap membutuhkan alat bantu visual (contekan meja kasir) dan pembatasan aturan agar tidak memicu beban kognitif berlebih.</li>
+<li>Opportunities (Peluang): Solusi yang dirancang menyatu dengan alur kerja eksisting (buku catatan tetap digunakan) serta memanfaatkan jendela waktu sepi yang konsisten (pukul 09.00 dan 11.45) untuk sinkronisasi tim.</li>
+<li>Threats (Threats/Ancaman): Tekanan antrean pelanggan langsung pada pukul 12.00–15.00 berpotensi memicu staf kembali mengetik manual secara terburu-buru, serta adanya risiko miskomunikasi transisi shift antara Rina dan Dimas apabila aturan label tidak dijalankan secara disiplin.</li>
+</ul>
+<ol start="2" type="1">
+<li>Analisis Stimulus Efektif dan Kurang Efektif A. Stimulus yang Efektif</li>
+<li>Validasi Empatik dan Penegasan Tidak Mengganti Sistem Lama (Giliran 1–2):</li>
+</ol>
+<ul>
+<li>Stimulus: Memvalidasi keraguan Pak Ali secara wajar dan menegaskan bahwa buku catatan manual tidak diganti serta tidak perlu mengunduh aplikasi AI baru.</li>
+<li>Bukti Respons (Giliran 2): Ali menyatakan, “Jujur saya langsung merasa lebih lega mendengar buku catatan kami tidak perlu diganti dan tidak harus memasang aplikasi AI yang macam-macam, Mbak. Kalau staf tidak perlu belajar hal asing dari nol, hati saya jauh lebih tenang.”</li>
+</ul>
+<ol start="2" type="1">
+<li>Pemberian “Izin Aman” (Safe Permission) dan Pelibatan Staf (Giliran 3):</li>
+</ol>
+<ul>
+<li>Stimulus: Menyarankan pelibatan kasir dalam memilih kalimat balasan, menempel kertas panduan kecil di kasir, serta memberi izin kembali ke cara manual jika situasi mendadak terlalu ramai.</li>
+<li>Bukti Respons (Giliran 4): Ali merespons, “Ide melibatkan staf untuk memilih kalimat balasan dan menempel contekan kecil di meja kasir itu pas sekali dengan karakter tim kami, Mbak. Staf saya jadi tidak merasa sedang dites atau dipermalukan kalau belum hafal, apalagi ada ‘izin aman’ untuk kembali ke cara manual…”</li>
+</ul>
+<ol start="3" type="1">
+<li>Adaptasi Ergonomi Satu Tangan via Papan Klip dan Aturan Satu Pintu (Giliran 6):</li>
+</ol>
+<ul>
+<li>Stimulus: Mengganti mekanisme ketik garis miring (/) dengan fitur Clipboard Pin satu jempol dan menetapkan aturan bahwa staf paruh waktu (Dimas) cukup membiarkan chat baru tetap berlabel kuning tanpa mengubah status.</li>
+<li>Bukti Respons (Giliran 7): Ali menyampaikan, “Barusan Rina langsung mencoba mengetuk ikon papan klip di keyboard ponsel toko pakai satu jempol, Mbak—katanya jauh lebih gampang dan tidak bikin panik… Aturan satu pintu untuk staf paruh waktu kami… juga sangat melegakan…”</li>
+</ul>
+<ol start="4" type="1">
+<li>Penyusunan Panduan dan Skrip Komunikasi dengan Bahasa Setara (Giliran 7):</li>
+</ol>
+<ul>
+<li>Stimulus: Menyusun draf kertas panduan kasir yang ringkas dan contoh kalimat penyampaian 30 detik untuk Dimas dengan gaya bahasa obrolan toko yang santai.</li>
+<li>Bukti Respons (Giliran 8): Ali menyatakan, “Bahasa di kertas panduannya ringan sekali dan kalimat buat Dimas itu persis seperti cara saya mengobrol sehari-hari di toko—santai, tidak menggurui, dan langsung bikin orang merasa dibantu. Rina juga barusan ikut membaca draf kertasnya dan langsung mengangguk setuju…” B. Stimulus yang Kurang Efektif / Perlu Penyesuaian</li>
+</ul>
+<ol type="1">
+<li>Pengenalan Pintasan Simbol Garis Miring (/) pada Awal Saran (Giliran 2–3):</li>
+</ol>
+<ul>
+<li>Analisis: Meskipun secara fitur WhatsApp Business pintasan / tergolong standar, saran tersebut kurang mempertimbangkan kondisi ergonomis kasir di lapangan yang tangan kirinya kerap memegang nota pesanan.</li>
+<li>Bukti Respons (Giliran 6): Ali melaporkan kendala baru bahwa “Rina bilang dia masih agak kaku dan takut salah pencet garis miring (/) kalau tangan kirinya sedang memegang nota pesanan di meja kasir.” Stimulus ini kemudian diperbaiki pada Giliran 6 melalui peralihan ke fitur Papan Klip.</li>
+</ul>
+<ol start="2" type="1">
+<li>Pemetaan Aktor Pengguna yang Belum Mencakup Staf Lapis Kedua sejak Awal (Giliran 1–4):</li>
+</ol>
+<ul>
+<li>Analisis: Penggalian awal berfokus pada pembagian peran antara Pak Ali dan satu staf kasir utama (Rina), sehingga belum menggali kemungkinan adanya staf pengganti saat jam istirahat.</li>
+<li>Bukti Respons (Giliran 6): Ali baru mengungkapkan menjelang latihan bahwa “ada satu staf paruh waktu lagi yang kadang ikut memegang ponsel toko kalau Rina sedang istirahat sebentar atau ke belakang—dan dia sama sekali belum tahu soal label kuning dan hijau ini.”</li>
+</ul>
+<ol start="3" type="1">
+<li>Evaluasi Kualitas Relasi Kualitas relasi berkembang dari sikap hati-hati yang menjaga jarak (Giliran 1) menjadi kemitraan kerja yang terbuka dan saling percaya (Giliran 4–8). A. Pesan yang Membangun Rasa Dipercaya dan Dipedulikan</li>
+</ol>
+<ul>
+<li>Pengakuan atas Nilai Kepemimpinan Komunikan: Pada Giliran 2, komunikator memuji kepedulian Pak Ali terhadap stafnya (“Justru pemimpin usaha yang memikirkan kenyamanan timnya seperti ini biasanya lebih berhasil…”). Pesan ini selaras dengan karakter Pak Ali yang menjunjung harmoni, makna personal, dan enggan mempermalukan orang lain.</li>
+<li>Pendekatan Non-Judgmental dan Penurunan Risiko Sosial: Komunikator tidak menyalahkan kebiasaan pencatatan manual yang menyebabkan pesanan tercecer, melainkan memosisikan teknologi sebagai alat bantu ringan. Konsep “izin aman” (Giliran 3) dan catatan “Santai saja!” pada panduan kasir (Giliran 7) menunjukkan kepedulian nyata terhadap tekanan psikologis staf.</li>
+<li>Bukti Respons Relasional: Pak Ali secara sukarela membagikan detail kelemahan operasional internalnya (Giliran 2–3), mengambil inisiatif menyiapkan draf jawaban pada malam hari (Giliran 4), mengajak Rina membaca dan menguji saran secara langsung bersama komunikator (Giliran 6–8), serta menutup sesi dengan apresiasi eksplisit: “Terima kasih banyak atas kesabaran dan pendekatannya yang sangat menghargai tim kami” (Giliran 5). B. Pesan yang Berpotensi Menghambat Relasi</li>
+<li>Penggunaan Istilah Fitur Teknis di Awal (Quick Replies &amp; Simbol / pada Giliran 2): Meskipun dibingkai secara sederhana, penyebutan kombinasi tanda baca dan istilah teknis sempat memicu kekhawatiran teknis pada staf kasir sebelum dicoba langsung. Namun, potensi hambatan ini tidak merusak kepercayaan karena komunikator merespons keluhan tersebut secara tanggap dan tanpa defensif pada tahap uji ulang (Giliran 6).</li>
+</ul>
+<ol start="4" type="1">
+<li>Pelajaran Utama (Lesson Learned), Rencana Tindak Lanjut, dan Batas Bukti A. Pelajaran Utama (Lesson Learned) untuk Situasi Berikutnya</li>
+<li>Keamanan Psikologis Mendahului Adopsi Teknologi: Pada pengelola usaha yang mengutamakan harmoni tim, hambatan utama adopsi TI/AI sering kali bukan terletak pada biaya atau fitur, melainkan kekhawatiran akan beban dan rasa malu staf. Menjamin keamanan psikologis tim harus dilakukan sebelum memperkenalkan prosedur teknis.</li>
+<li>Validasi Ergonomi Kerja di Lapangan: Solusi yang terlihat mudah secara teori (seperti mengetik kode pintas /) dapat menjadi hambatan nyata ketika berhadapan dengan konteks fisik pengguna (satu tangan memegang nota sambil melayani pembeli). Simulasi mikro langsung di perangkat pengguna sangat penting untuk mendeteksi friksi teknis sejak dini.</li>
+<li>Identifikasi Pengguna Sekunder (Shadow Users) Sejak Tahap Diagnosis: Dalam usaha kecil dengan tenaga terbatas, satu perangkat operasional sering dipakai bergantian antar-shift. Pertanyaan diagnostik awal perlu mencakup siapa saja yang memegang perangkat saat pengguna utama beristirahat agar protokol tidak terputus di tengah jam sibuk. B. Rencana Tindak Lanjut (Follow-Up Plan)</li>
+<li>Hari ke-1 (Pukul 11.45 WIB): Pak Ali melakukan pembekalan singkat selama ±30 detik kepada Dimas menggunakan kertas panduan di meja kasir sebelum jam ramai dimulai.</li>
+<li>Hari ke-1 hingga Hari ke-4 (Pelaksanaan Pilot Test): Tim menjalankan alur Papan Klip untuk empat pertanyaan utama serta pemisahan Label Kuning/Hijau selama jam operasional (terutama pukul 12.00–15.00), dengan tetap memberlakukan “izin aman” apabila situasi sangat padat.</li>
+<li>Akhir Hari ke-4 (Evaluasi Singkat 10 Menit): Komunikator bersama Pak Ali dan tim meninjau tiga indikator keberhasilan:</li>
+</ol>
+<ul>
+<li>Berkurangnya atau tidak adanya chat berlabel kuning yang terlewat saat toko tutup.</li>
+<li>Kebiasaan penggunaan fitur Papan Klip oleh kasir pada jam sibuk.</li>
+<li>Umpan balik jujur dari Rina dan Dimas mengenai kenyamanan dan keringanan beban kerja.</li>
+</ul>
+<ol start="4" type="1">
+<li>Keputusan Iterasi: Apabila indikator terpenuhi dan tim merasa terbantu, penggunaan dapat dilanjutkan atau diperluas ke templat format pemesanan; jika ditemukan hambatan baru, alur disederhanakan kembali sesuai kapasitas tim. C. Batas Bukti Percakapan Ini</li>
+</ol>
+<ul>
+<li>Terbatas pada Kesiapan dan Kesepakatan Awal: Percakapan ini hanya membuktikan terjadinya perubahan sikap (attitude), pemahaman prosedur (knowledge), dan keberhasilan simulasi sentuhan awal (skill dasar) dalam suasana tenang sebelum toko buka.</li>
+<li>Belum Mengukur Efektivitas Operasional Nyata: Tingkat keberhasilan dalam menekan jumlah pesanan yang tercecer, kecepatan respons aktual pada pukul 12.00–15.00, serta konsistensi koordinasi antara Rina dan Dimas selama empat hari berturut-turut belum terverifikasi dan baru dapat dibuktikan melalui data evaluasi di akhir hari keempat.</li>
+</ul>
+</section>
+<section id="ai011---fasilitator---konfirmasi-akhir" class="level3">
+<h3 class="anchored" data-anchor-id="ai011---fasilitator---konfirmasi-akhir">AI011 - Fasilitator - Konfirmasi Akhir</h3>
+<p>Terima kasih atas refleksi dan analisis yang sangat komprehensif pada Tahap F. Sebelum dokumen laporan akhir (<code>hasil_3b_18225063.qmd</code>) disusun, silakan periksa dan konfirmasi (atau koreksi jika ada bagian yang perlu diubah) ringkasan data berikut:</p>
+</section>
+<section id="ringkasan-identitas-paket" class="level3">
+<h3 class="anchored" data-anchor-id="ringkasan-identitas-paket">1. Ringkasan Identitas &amp; Paket</h3>
+<ul>
+<li><strong>Nama Mahasiswa:</strong> Eka Suci Ramadhani</li>
+<li><strong>NIM:</strong> <code>18225063</code> <em>(catatan tertulis penugasan, bukan verifikasi identitas)</em></li>
+<li><strong>Kelas &amp; Tanggal:</strong> K1 | 12 Desember 2026</li>
+<li><strong>Sesi &amp; Kasus:</strong> Sesi 3b (urutan 5 dari 5) — Kasus 3: Menawarkan solusi TI dan AI (target kedua)</li>
+<li><strong>Komunikan (Target):</strong> Ali (<code>K3-01</code>), pengelola usaha <em>(tokoh simulasi fiktif)</em></li>
+<li><strong>Modalitas &amp; Kelengkapan:</strong> Teks | Lengkap (dari identifikasi hingga konfirmasi)</li>
+<li><strong>Paket &amp; Nama Berkas Wajib:</strong> Bank 2.0 / Paket 2.0 (<code>kasus_3b_18225063.zip</code>) → <code>hasil_3b_18225063.qmd</code></li>
+</ul>
+</section>
+<section id="ringkasan-tujuan-dugaan-awal" class="level3">
+<h3 class="anchored" data-anchor-id="ringkasan-tujuan-dugaan-awal">2. Ringkasan Tujuan &amp; Dugaan Awal</h3>
+<ul>
+<li><strong>Tujuan (Kognitif, Afektif, Konatif):</strong> Memetakan pertanyaan pelanggan berulang dan titik kelengahan pesanan; meredakan kecemasan teknologi serta membangun rasa aman psikologis; mencapai kesepakatan <em>pilot test</em> 3–7 hari berbasis alat digital sederhana minim biaya.</li>
+<li><strong>Dugaan Awal (Sebelum Pengungkapan Profil):</strong> Ali diperkirakan mengalami kelelahan kognitif sebagai pengelola operasional dengan tenaga terbatas, ragu karena khawatir pada kurva belajar dan gangguan ritme kerja, serta membutuhkan pendekatan praktis yang tidak menggurui. <em>(Pada simulasi terungkap peran spesifik staf kasir utama Rina dan staf paruh waktu Dimas).</em></li>
+</ul>
+</section>
+<section id="ringkasan-hasil-simulasi-uji-ulang" class="level3">
+<h3 class="anchored" data-anchor-id="ringkasan-hasil-simulasi-uji-ulang">3. Ringkasan Hasil Simulasi &amp; Uji Ulang</h3>
+<ul>
+<li><strong>Status Tujuan:</strong> Tercapai pada tingkat kesepakatan uji coba dan simulasi mikro awal (dibedakan dari bukti pelaksanaan nyata selama 4 hari di lapangan).</li>
+<li><strong>Kesepakatan Utama:</strong> Uji coba 4 hari menggunakan fitur bawaan ponsel tanpa aplikasi tambahan:
+<ol type="1">
+<li><strong>Papan Klip (<em>Clipboard Pin</em>)</strong> satu jempol untuk 4 jawaban cepat (<code>/harga</code>, <code>/stok</code>, <code>/ongkir</code>, <code>/jambuka</code>) menggantikan ketikan garis miring (<code>/</code>) agar ergonomis saat kasir memegang nota.</li>
+<li><strong>Dua Label Warna WhatsApp Business</strong> (Kuning: belum dicatat ke buku; Hijau: sudah masuk buku) tanpa menghapus buku catatan manual, disertai <em>“izin aman”</em> kembali ke manual bila antrean sangat padat.</li>
+<li><strong>Adaptasi Transisi Shift (Uji Ulang):</strong> Aturan satu pintu bagi staf paruh waktu (Dimas, masuk pukul 11.45) untuk membalas via Papan Klip tanpa mengubah status label kuning, didukung kertas panduan meja kasir dan penyampaian singkat ±30 detik.</li>
+<li><strong>Jadwal &amp; Indikator Evaluasi:</strong> Pengaturan awal dan latihan mikro pukul 09.00; evaluasi 10 menit di akhir hari ke-4 berdasarkan nihilnya label kuning tertinggal saat tutup toko, kebiasaan penggunaan Papan Klip pada pukul 12.00–15.00, serta umpan balik kenyamanan dari Rina dan Dimas.</li>
+</ol></li>
+</ul>
+</section>
+<section id="ringkasan-refleksi-tindak-lanjut" class="level3">
+<h3 class="anchored" data-anchor-id="ringkasan-refleksi-tindak-lanjut">4. Ringkasan Refleksi &amp; Tindak Lanjut</h3>
+<ul>
+<li><strong>Perubahan ASK &amp; SWOT:</strong> Pak Ali bergerak dari sikap ragu/protektif (<em>“belum yakin bisa melakukannya”</em>) menjadi proaktif (menyiapkan draf jawaban malam hari dan melibatkan staf), memahami alur kerja Papan Klip &amp; label warna, serta menguji sentuhan satu jempol bersama Rina—dengan catatan batas bukti bahwa ketahanan di bawah tekanan jam ramai nyata baru teruji selama pelaksanaan 4 hari.</li>
+<li><strong>Kualitas Relasi &amp; Pelajaran Utama:</strong> Validasi non-judgmental dan perlindungan terhadap psikologis tim membangun kepercayaan tinggi; pelajaran utamanya meliputi pentingnya keamanan psikologis sebelum teknis, validasi ergonomi lapangan, serta identifikasi pengguna sekunder (<em>shadow users</em>) lintas shift sejak awal.</li>
+</ul>
+<hr>
+<p>Apakah seluruh ringkasan <strong>identitas, tujuan, hasil, dan refleksi</strong> di atas sudah sesuai dan siap untuk saya susun menjadi berkas lengkap <strong><code>hasil_3b_18225063.qmd</code></strong>?</p>
+</section>
+<section id="u011---mahasiswa---konfirmasi-akhir" class="level3">
+<h3 class="anchored" data-anchor-id="u011---mahasiswa---konfirmasi-akhir">U011 - Mahasiswa - Konfirmasi Akhir</h3>
+<p>siap</p>
+</section>
 </section>
 <section id="d-hasil-evaluasi-dan-refleksi" class="level1">
 <h1>D) Hasil, Evaluasi, dan Refleksi</h1>
 <section id="hasil-tujuan-dan-perubahan-swotask" class="level2">
 <h2 class="anchored" data-anchor-id="hasil-tujuan-dan-perubahan-swotask">Hasil tujuan dan perubahan SWOT/ASK</h2>
-<p>Target tindakan awal tercapai penuh. Dimas menyetujui pelaksanaan uji coba terbatas (pilot project) sistem otomasi alur pesan dan verifikasi pesanan pada jam makan siang (11.30–13.30) lusa, didahului pengisian tabel menu sore ini serta simulasi internal 10 menit dan validasi tiket 2 menit bersama kepala juru masak besok sore.</p>
+<p><strong>Status pencapaian tujuan:</strong> Tercapai pada tingkat kesepakatan uji coba (<em>pilot test</em>) 4 hari yang konkret, terukur, dan disetujui oleh komunikan beserta staf (<code>AI006</code>, <code>AI007</code>, <code>AI010</code>). Hasil ini secara tegas dibedakan dari pelaksanaan nyata di luar sesi: percakapan membuktikan terbentuknya kesiapan sikap, pemahaman alur kerja, serta simulasi sentuhan mikro di jam sepi (<code>AI009</code>), sedangkan efektivitas pengurangan pesanan tercecer saat jam sibuk pukul 12.00–15.00 baru dapat dibuktikan melalui evaluasi hari keempat (<code>U010</code>).</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -564,32 +1015,32 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Kesimpulan SWOT</td>
-<td>Menilai teknologi menambah beban kerja dan berisiko salah catat.</td>
-<td>Menilai otomasi melindungi akurasi pesanan dan dapur tetap aman.</td>
-<td>U003 vs U006, U008</td>
-<td>Transkrip simulasi aktual</td>
+<td><strong>Kesimpulan SWOT</strong></td>
+<td>Melihat peluang efisiensi, tetapi merasa belum mampu dan khawatir staf kewalahan/tidak sanggup (<code>AI003</code>, <code>AI004</code>).</td>
+<td>Memandang solusi ringan (Papan Klip &amp; label warna) sebagai peluang yang realistis dan aman karena tidak menghapus buku catatan manual serta selaras dengan kapasitas tim (<code>AI005</code>, <code>AI007</code>, <code>AI010</code>).</td>
+<td><code>AI003</code> → <code>AI007</code>, <code>AI010</code></td>
+<td>Ucapan simulasi tokoh; perubahan SWOT aktual di lapangan masih menunggu uji coba 4 hari.</td>
 </tr>
 <tr class="even">
-<td>Attitude</td>
-<td>Skeptis terhadap klaim statistik dan khawatir kehilangan kendali.</td>
-<td>Kooperatif dan terbuka pada uji coba bertahap berbasis batas aman.</td>
-<td>AI003, AI004 vs AI006, AI010</td>
-<td>Pengamatan verbal tokoh</td>
+<td><strong>Attitude</strong></td>
+<td>Ragu (<em>“belum yakin bisa melakukannya”</em>) dan protektif terhadap kenyamanan staf kasir (<code>AI003</code>, <code>AI004</code>).</td>
+<td>Terbuka, lega, proaktif menyiapkan draf empat jawaban pada malam hari, dan antusias melibatkan Rina serta Dimas (<code>AI006</code>, <code>AI009</code>, <code>AI010</code>).</td>
+<td><code>AI003</code>, <code>AI004</code> → <code>AI006</code>, <code>AI010</code></td>
+<td>Laporan sikap dalam simulasi; ketahanan sikap saat antrean ramai nyata belum teruji.</td>
 </tr>
 <tr class="odd">
-<td>Knowledge</td>
-<td>Mengira sistem otomatis langsung mengubah seluruh alur kasir dan dapur.</td>
-<td>Memahami fungsi sistem sebagai pre-entry filter dengan kontrol manusia.</td>
-<td>AI004 vs AI005, AI010</td>
-<td>Logika operasional teruji</td>
+<td><strong>Knowledge</strong></td>
+<td>Memahami masalah operasional (4 jenis pertanyaan berulang &amp; jam rawan 12.00–15.00), tetapi belum mengenal prosedur fitur bisnis (<code>AI004</code>, <code>AI005</code>).</td>
+<td>Memahami cara kerja <em>Quick Replies</em>, fitur semat Papan Klip (<em>Clipboard Pin</em>), dua label warna (Kuning/Hijau), dan aturan satu pintu untuk staf paruh waktu (<code>AI005</code>, <code>AI009</code>, <code>AI010</code>).</td>
+<td><code>AI004</code>, <code>AI005</code> → <code>AI009</code>, <code>AI010</code></td>
+<td>Teramati dari parafrasa dan persetujuan dalam dialog; penguasaan variasi kasus baru di lapangan tetap perlu dipantau.</td>
 </tr>
 <tr class="even">
-<td>Skill</td>
-<td>Menolak adopsi sistem karena keterbatasan waktu dan kapasitas tim.</td>
-<td>Menyetujui pendelegasian pengisian data dan jadwal uji coba lusa.</td>
-<td>AI006, AI010</td>
-<td>Komitmen tindakan bertahap</td>
+<td><strong>Skill</strong></td>
+<td>Mampu langkah dasar WhatsApp standar, tetapi belum pernah mengatur/menguji fitur produktivitas dan khawatir salah pencet saat sibuk (<code>AI005</code>, <code>AI008</code>).</td>
+<td>Mampu menyusun empat draf jawaban, mempraktikkan sentuhan satu jempol pada ikon Papan Klip bersama Rina di jam sepi, serta menyetujui panduan tertulis meja kasir (<code>AI006</code>, <code>AI009</code>, <code>AI010</code>).</td>
+<td><code>AI005</code>, <code>AI008</code> → <code>AI009</code>, <code>AI010</code></td>
+<td>Simulasi mikro pukul 09.00; <strong>bukan</strong> bukti keterampilan motorik di bawah tekanan antrean kasir pukul 12.00–15.00.</td>
 </tr>
 </tbody>
 </table>
@@ -617,40 +1068,40 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Pembuka (U003–AI004)</td>
-<td>Skeptis: “Apa bukti pendekatan ini lebih baik?” (AI003)</td>
-<td>Menawarkan klaim angka (70% waktu, nol pesanan) dan uji coba 3 hari (U003).</td>
-<td>Menolak klaim sebagai asumsi di atas kertas, menuntut akurasi pesanan khusus (AI004).</td>
-<td>A masih defensif; K menuntut rincian batas dan mekanisme kontrol.</td>
-<td>Berhenti menjual angka abstrak; beralih menjelaskan alur verifikasi ganda.</td>
+<td><strong>Ep. 1</strong> (<code>AI003</code>–<code>AI004</code>)</td>
+<td><strong>Attention &amp; Interest:</strong> Resisten halus karena lelah mengetik berulang dan khawatir membebani staf (<code>AI003</code>: <em>“belum yakin bisa melakukannya”</em>).</td>
+<td>Validasi empatik tanpa menggurui dan pertanyaan terbuka mengenai rutinitas pertanyaan berulang serta momen pesanan tercecer (<code>U003</code>).</td>
+<td>Ali terbuka menyebut 4 pertanyaan utama, jam sibuk siang-sore, dan kekhawatiran terhadap staf (<code>AI004</code>).</td>
+<td><strong>A</strong> melunak (defensivitas turun); <strong>K</strong> komunikator bertambah terkait akar masalah sosial-manajerial.</td>
+<td>Menggeser fokus dari perangkat AI rumit ke perlindungan kenyamanan staf dan pemertahanan buku manual.</td>
 </tr>
 <tr class="even">
-<td>Negosiasi Alur (U004–AI005)</td>
-<td>Menuntut kendali: bagaimana mencegah salah rekap alergi (AI004).</td>
-<td>Memaparkan kontrol 3 lapis: penanda merah, konfirmasi mandiri, persetujuan admin (U004).</td>
-<td>Mengakui logika alur masuk akal, tapi menolak jadwal besok siang (AI005).</td>
-<td>K membaik signifikan; A tetap protektif terhadap beban kerja tim.</td>
-<td>Membatalkan target terburu-buru, menyusun parameter evaluasi objektif.</td>
+<td><strong>Ep. 2</strong> (<code>U004</code>–<code>AI005</code>)</td>
+<td><strong>Interest → Desire:</strong> Ali ingin tahu cara membantu tanpa membuat staf kewalahan (<code>AI004</code>).</td>
+<td>Mengapresiasi kepedulian Ali pada staf; mengusulkan kombinasi buku manual + WA Business <em>Quick Replies</em> dan 2 label warna; menggali pembagian tugas (<code>U004</code>).</td>
+<td>Ali merasa lega karena buku manual tidak diganti, menjelaskan jam sibuk 12.00–15.00 dipegang 1 kasir, lalu menanyakan langkah aman (<code>AI005</code>).</td>
+<td><strong>SWOT:</strong> Ancaman perubahan drastis berkurang; <strong>K</strong> bertambah tentang alur label &amp; balas cepat.</td>
+<td>Merancang tahapan persiapan di jam sepi dan mekanisme pendampingan staf kasir.</td>
 </tr>
 <tr class="odd">
-<td>Kesepakatan Awal (U005–AI006)</td>
-<td>Meminta kejelasan indikator dan protokol gangguan (AI005).</td>
-<td>Menetapkan target akurasi 100%, kill-switch 1 detik, tanggung jawab teknis di luar staf (U005).</td>
-<td>Menyetujui alur bertahap, meminta format tabel menu untuk diisi admin (AI006).</td>
-<td>A sangat kooperatif; S meningkat ke tahap delegasi internal.</td>
-<td>Mengirim format tabel modular dan mengunci alur simulasi internal.</td>
+<td><strong>Ep. 3</strong> (<code>U005</code>–<code>AI007</code>)</td>
+<td><strong>Desire → Action:</strong> Khawatir salah mengatur fitur sendiri saat ramai (<code>AI005</code>).</td>
+<td>Membagi 3 tahap aman di jam sepi, melibatkan staf memilih kalimat, menempel contekan kasir, memberi <em>“izin aman”</em> kembali ke manual, dan menetapkan 3 indikator (<code>U005</code>, <code>U006</code>).</td>
+<td>Ali menyepakati uji coba 4 hari mulai pukul 09.00, menyiapkan draf malam hari, dan menyetujui indikator evaluasi (<code>AI006</code>, <code>AI007</code>).</td>
+<td><strong>A</strong> menjadi proaktif; kesiapan rencana <strong>Action</strong> terbentuk.</td>
+<td>Mencatat revisi diagnosis sebelum uji ulang (target <em>end-user</em> utama di jam sibuk adalah kasir).</td>
 </tr>
 <tr class="even">
-<td>Uji Ulang Dapur (AI009–AI010)</td>
-<td>Keberatan juru masak: takut bingung baca format baru pas jam sibuk (AI009).</td>
-<td>Menjamin zero kitchen disruption: tiket dapur 100% fisik identik dan tombol bahan habis (U008).</td>
-<td>Keberatan selesai; menyetujui uji sampel 2 menit ke juru masak (AI010).</td>
-<td>Kesiapan operasional penuh; risiko resistensi tim tertangani.</td>
-<td>Mengonfirmasi eksekusi bertahap lusa.</td>
+<td><strong>Ep. 4 — Uji Ulang</strong> (<code>AI008</code>–<code>AI010</code>)</td>
+<td><strong>Kendala S baru:</strong> Rina kaku menekan <code>/</code> sambil memegang nota; staf paruh waktu (Dimas, masuk 11.45) belum tahu sistem label (<code>AI008</code>).</td>
+<td>Mengganti <code>/</code> dengan <em>Clipboard Pin</em> satu jempol, menetapkan aturan satu pintu bagi Dimas (biarkan chat baru berlabel kuning), serta menulis panduan meja kasir dan skrip 30 detik (<code>U008</code>, <code>U009</code>).</td>
+<td>Rina mencoba ikon Papan Klip dengan satu jempol dan merasa jauh lebih mudah; Ali &amp; Rina menyetujui panduan dan skrip untuk Dimas (<code>AI009</code>, <code>AI010</code>).</td>
+<td>Hambatan <strong>S</strong> ergonomis dan koordinasi lintas shift terselesaikan pada tahap simulasi mikro.</td>
+<td>Mengunci rencana tindak lanjut 4 hari beserta batas bukti evaluasi lapangan.</td>
 </tr>
 </tbody>
 </table>
-<p>Berdasarkan profil internal tokoh K3-04 (INTJ, penilai teknis, otonomi tinggi), respons Dimas sangat konsisten dengan rancangan konfigurasi. Ia hanya melunakkan resistensi ketika batasan teknis dinyatakan transparan, klaim didukung mekanisme logika, dan otoritas kontrol timnya tidak dilangkahi.</p>
+<p><strong>Perbandingan dugaan awal dengan profil tokoh (<code>K3-01</code>):</strong> * <strong>Sesuai dengan profil:</strong> Dugaan awal (<code>U002</code>) tepat bahwa penolakan halus Ali (<em>“belum yakin bisa melakukannya”</em>) bukan penolakan terhadap manfaat efisiensi, melainkan ketakutan terhadap kerumitan belajar, gangguan ritme kerja, dan kebutuhan akan solusi sederhana dengan langkah kecil serta pendampingan. * <strong>Koreksi diagnosis selama percakapan (<code>U007</code>):</strong> Pada dugaan awal diasumsikan Ali bekerja sendirian (<em>one-man show</em>) sehingga fokus bimbingan diarahkan langsung kepadanya. Melalui penggalian (<code>AI004</code>, <code>AI005</code>, <code>AI008</code>), terungkap bahwa pengguna utama ponsel saat jam sibuk (12.00–15.00) adalah staf kasir utama (Rina) dan staf paruh waktu (Dimas), sementara hambatan utama Ali berakar pada nilai personal dan norma komunitas yang enggan mempermalukan atau membebani staf.</p>
 </section>
 <section id="pengaruh-pesan-personal-dan-kualitas-relasi" class="level2">
 <h2 class="anchored" data-anchor-id="pengaruh-pesan-personal-dan-kualitas-relasi">Pengaruh pesan personal dan kualitas relasi</h2>
@@ -673,36 +1124,41 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Pembatalan Target (U005)</td>
-<td>Mengakui beban persiapan stok tim Dimas dan membatalkan target uji coba besok siang.</td>
-<td>Menurunkan nada defensif, menyepakati alur bertahap (AI006).</td>
-<td>Rasa aman operasional meningkat dari Rendah ke Tinggi.</td>
-<td>Dimas merasa tidak dieksploitasi demi target sepihak komunikator.</td>
+<td><strong>Awal → Ep. 1</strong> (<code>AI003</code>–<code>AI004</code>)</td>
+<td>Validasi keraguan tanpa menyalahkan (<em>“Wajar sekali kok Pak Ali merasa ragu… saya ingin dengar dulu dari pengalaman Bapak”</em>, <code>U003</code>).</td>
+<td>Ali berterima kasih karena didengarkan dan menjelaskan jenis pertanyaan berulang serta kekhawatirannya terhadap staf (<code>AI004</code>).</td>
+<td><strong>Awal:</strong> Rendah–sedang (sopan namun menjaga jarak).<br><strong>Akhir Ep. 1:</strong> Sedang–tinggi (mulai membuka kendala internal).</td>
+<td>Membuka akses informasi kebutuhan operasional; belum menghasilkan persetujuan tindakan.</td>
 </tr>
 <tr class="even">
-<td>Jaminan Kill-Switch (U005)</td>
-<td>Mengambil alih 100% risiko teknis dan menyediakan tombol darurat 1 detik.</td>
-<td>Bersedia meminta admin mengisi tabel menu sore hari (AI006).</td>
-<td>Kepercayaan teknis meningkat dari Rendah ke Tinggi.</td>
-<td>Hambatan rasa takut sistem macet dinetralkan secara konkret.</td>
+<td><strong>Ep. 2–3</strong> (<code>U004</code>–<code>AI007</code>)</td>
+<td>Pengakuan nilai kepemimpinan Ali (<em>“pemimpin usaha yang memikirkan kenyamanan timnya”</em>, <code>U004</code>), mempertahankan buku manual, dan memberi <em>“izin aman”</em> kembali ke manual (<code>U005</code>).</td>
+<td>Ali menyatakan hatinya jauh lebih tenang, merasa timnya tidak sedang dites/dipermalukan, dan berinisiatif menyusun draf jawaban malam hari (<code>AI005</code>, <code>AI006</code>).</td>
+<td><strong>Tinggi:</strong> Keterbukaan penuh atas jam sibuk (12.00–15.00) dan kesiapan berkolaborasi (<code>AI007</code>).</td>
+<td>Mendorong perubahan <strong>Attitude</strong> dari ragu menjadi proaktif; tetap memerlukan dukungan <strong>Skill</strong> praktis.</td>
 </tr>
 <tr class="odd">
-<td>Proteksi Memori Otot Dapur (U008)</td>
-<td>Memvalidasi kekhawatiran juru masak dan menolak pemasangan layar baru di dapur.</td>
-<td>Menyatakan keberatan selesai dan mengunci jadwal uji coba lusa (AI010).</td>
-<td>Keterbukaan kolaborasi berada pada tingkat Tinggi.</td>
-<td>Kepedulian terhadap ritme kerja staf terbukti lewat desain solusi.</td>
+<td><strong>Uji Ulang</strong> (<code>U008</code>–<code>AI010</code>)</td>
+<td>Respons cepat tanpa defensif atas keluhan Rina, pencantuman catatan <em>“Santai saja!”</em> di panduan kasir, dan penyesuaian bahasa obrolan toko untuk Dimas (<code>U008</code>, <code>U009</code>).</td>
+<td>Ali menyebut bahasa panduan sangat ringan, selaras dengan cara mengobrolnya sehari-hari, dan membuat tim merasa dibantu (<code>AI010</code>).</td>
+<td><strong>Tinggi (terjaga konsisten):</strong> Kepercayaan bertahan lintas kendala baru tanpa reset.</td>
+<td>Memfasilitasi adaptasi <strong>Skill</strong> mikro; perlu dicatat bahwa kategori tinggi/sedang merupakan estimasi simulator berdasarkan bukti perilaku teks, bukan skor psikometri atau jaminan kepatuhan penuh di lapangan.</td>
 </tr>
 </tbody>
 </table>
-<p>Pesan yang Membantu vs Menghambat: * Membantu: Pengakuan terhadap beban kerja tim lapangan dan kesediaan menjaga kebiasaan fisik dapur (<em>zero kitchen disruption</em>). Buktinya, Dimas langsung menyatakan: <em>“Pendekatan mengisolasi area dapur dan mempertahankan format fisik tiket yang sudah biasa dibaca itu masuk akal… keberatan dari pihak dapur selesai.”</em> * Menghambat: Pernyataan klaim umum seperti “menghemat 70% waktu kerja” tanpa menjelaskan cara kerja varian khusus. Dimas langsung merespons dingin dengan menyebutnya sebagai <em>“asumsi di atas kertas”</em>.</p>
 </section>
 <section id="uji-ulang-dan-pembelajaran" class="level2">
 <h2 class="anchored" data-anchor-id="uji-ulang-dan-pembelajaran">Uji ulang dan pembelajaran</h2>
-<p>Pada tahap uji ulang, Dimas menghadirkan kendala baru terkait resistensi juru masak terhadap format tiket baru dan perubahan bahan mendadak. Mahasiswa tidak memaksakan modernisasi serba digital ke area dapur, melainkan mengisolasi sistem hanya di meja admin (hulu) dan mempertahankan format cetak manual yang identik bagi dapur (hilir). Respon adaptif ini membuktikan pemahaman mendalam bahwa keberhasilan teknologi di lapangan ditentukan oleh minimnya friksi pada kebiasaan operasional pengguna akhir.</p>
+<ul>
+<li><strong>Kendala baru sejenis (<code>AI008</code>):</strong> Pada pagi hari sebelum toko buka (pukul 09.00), muncul dua kendala operasional baru terkait aspek <strong>Skill</strong> dan koordinasi tim: (1) staf kasir utama (Rina) merasa kaku dan takut salah menekan tombol garis miring (<code>/</code>) saat tangan kirinya memegang nota pesanan, dan (2) staf paruh waktu (Dimas, masuk pukul 11.45) ikut memegang ponsel toko saat Rina istirahat pada jam sibuk 12.00–15.00 namun belum memahami sistem label warna.</li>
+<li><strong>Respons awal dibanding uji ulang:</strong> Pada simulasi awal (<code>U004</code>–<code>U005</code>), solusi mengandalkan pintasan <code>/</code> dan berfokus pada satu kasir. Pada uji ulang (<code>U008</code>–<code>U009</code>), komunikator tidak memaksakan pintasan <code>/</code>, melainkan mengadaptasi solusi menjadi fitur semat Papan Klip (<em>Clipboard Pin</em>) satu jempol, menetapkan aturan satu pintu bagi Dimas (hanya membalas via Papan Klip dan membiarkan chat baru tetap berlabel kuning), serta menyusun panduan kasir ringkas dan skrip penyampaian 30 detik.</li>
+<li><strong>Indikator perbaikan (<code>AI009</code>, <code>AI010</code>):</strong> Rina langsung mempraktikkan sentuhan satu jempol pada ikon Papan Klip dan merespons bahwa cara tersebut jauh lebih mudah dan tidak memicu panik; Ali dan Rina menyetujui pembagian peran lintas shift dengan Dimas.</li>
+<li><strong>Transfer dan keterbatasan:</strong> Simulasi menunjukkan kemampuan mahasiswa mengadaptasi rekomendasi TI berdasarkan ergonomi fisik dan struktur shift nyata. Keterbatasannya, keberhasilan lintas shift antara Rina dan Dimas selama jam ramai 12.00–15.00 baru diuji dalam bentuk persiapan dan simulasi mikro, belum pada operasi toko sebenarnya.</li>
+</ul>
 </section>
 <section id="penilaian-enam-dimensi" class="level2">
 <h2 class="anchored" data-anchor-id="penilaian-enam-dimensi">Penilaian enam dimensi</h2>
+<p><em>Catatan: Skor berikut merupakan usulan evaluasi berbasis bukti transkrip untuk moderasi dosen sesuai rubrik resmi UTS KIPP 2026.</em></p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -720,69 +1176,126 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Tujuan dan konteks</td>
+<td><strong>Tujuan dan konteks</strong></td>
 <td>4</td>
-<td>U002, U006, U008</td>
-<td>Menetapkan dan mencapai target uji coba bertahap dengan parameter terukur (akurasi 100%, handling time &lt;1 menit).</td>
+<td><code>U002</code> (<em>“Mencapai kesepakatan uji coba (pilot test) skala kecil selama 3–7 hari…”</em>), <code>U006</code> (<em>“kesepakatan kita sudah jelas ya, Pak: besok pagi pukul 09.00… di akhir hari keempat untuk melihat ketiga indikator”</em>)</td>
+<td>Tujuan kognitif, afektif, dan konatif dirumuskan spesifik, selaras dengan keterbatasan tenaga usaha kecil, serta dilengkapi batas pilihan dan indikator terukur.</td>
 </tr>
 <tr class="even">
-<td>Persepsi dan validasi profil/status</td>
+<td><strong>Persepsi dan validasi profil/status</strong></td>
 <td>4</td>
-<td>U004, U005, U008</td>
-<td>Membaca profil analitis-skeptis Dimas dengan tepat, mengoreksi fokus dari chat lambat ke akurasi catatan khusus/alergi.</td>
+<td><code>U003</code> (<em>“pertanyaan pelanggan seperti apa yang paling sering…”</em>), <code>U004</code> (<em>“pembagian tugas antara Bapak dan staf…”</em>), <code>U007</code> (<em>“Rencana awal lebih banyak berfokus pada membimbing Pak Ali… Kenyataannya, pengguna utama… adalah staf kasir”</em>)</td>
+<td>Menggali hambatan A/K/S lewat pertanyaan terbuka non-judgmental, memvalidasi status sebelum menyarankan solusi, dan merevisi dugaan awal berdasarkan bukti percakapan.</td>
 </tr>
 <tr class="odd">
-<td>Pemilihan dan urutan repertoar</td>
+<td><strong>Pemilihan dan urutan repertoar</strong></td>
 <td>4</td>
-<td>U003, U004, U005</td>
-<td>Repertoar tersusun logis: validasi masalah, dekonstruksi alur 3 lapis, penarikan target buru-buru, hingga protokol kill-switch.</td>
+<td><code>U003</code> (validasi &amp; <em>probing</em>) → <code>U004</code> (solusi ringan &amp; pemertahanan buku manual) → <code>U005</code> (langkah bertahap jam sepi &amp; <em>izin aman</em>) → <code>U006</code> (indikator evaluasi)</td>
+<td>Urutan mengikuti kesiapan TAIDA secara logis: menurunkan resistensi terlebih dahulu, memetakan kebutuhan, menawarkan solusi proporsional tanpa AI berlebihan, lalu mengunci kesepakatan bertahap.</td>
 </tr>
 <tr class="even">
-<td>Eksekusi jelas, peduli dan konsisten</td>
+<td><strong>Eksekusi jelas, peduli dan konsisten</strong></td>
 <td>4</td>
-<td>U005, U008</td>
-<td>Menunjukkan kepedulian nyata pada kelelahan fisik admin dan memori otot juru masak; konsisten menjaga kendali manusia.</td>
+<td><code>U004</code> (<em>“kita tidak perlu mengganti buku catatan manual Bapak”</em>), <code>U005</code> (<em>“Beri ‘izin aman’ kalau lupa”</em>), <code>U009</code> (<em>“Catatan: Kalau toko sedang sangat ramai, boleh ketik manual seperti biasa. Santai saja!”</em>)</td>
+<td>Bahasa konkret, bebas jargon teknis yang membingungkan, konsisten menghormati pilihan serta kondisi psikologis staf, dan memberikan bantuan tertulis yang siap pakai.</td>
 </tr>
 <tr class="odd">
-<td>Evaluasi dan adaptasi</td>
+<td><strong>Evaluasi dan adaptasi</strong></td>
 <td>4</td>
-<td>U005, U008, U009</td>
-<td>Beradaptasi cepat membatalkan jadwal tergesa-gesa dan menyelesaikan kekhawatiran juru masak lewat strategi zero kitchen disruption.</td>
+<td><code>AI008</code> (kendala tombol <code>/</code> &amp; staf paruh waktu) → <code>U008</code> (<em>“pakai fitur Papan Klip (Clipboard) yang disematkan (Pin)… aturan sederhana: selama memegang ponsel, dia hanya boleh membalas chat pakai empat jawaban yang sudah di-pin”</em>), <code>U009</code> (kertas panduan &amp; skrip Dimas)</td>
+<td>Mampu membaca friksi ergonomi satu tangan dan celah koordinasi shift pada uji ulang, lalu segera memodifikasi mekanisme teknis dan panduan tanpa membatalkan tujuan utama.</td>
 </tr>
 <tr class="even">
-<td>Refleksi dan lesson learned</td>
+<td><strong>Refleksi dan lesson learned</strong></td>
 <td>4</td>
-<td>U007, U009</td>
-<td>Refleksi tajam, sistematis, membedakan data empiris dari asumsi, serta merumuskan wawasan integrasi hulu-hilir yang realistis.</td>
+<td><code>U007</code> (koreksi asumsi <em>one-man show</em>), <code>U010</code> (<em>“Keamanan Psikologis Mendahului Adopsi Teknologi… Validasi Ergonomi Kerja di Lapangan… Identifikasi Pengguna Sekunder (Shadow Users)”</em>, serta pemisahan status simulasi vs.&nbsp;lapangan)</td>
+<td>Secara jujur mengidentifikasi kekurangan stimulus awal (pintasan <code>/</code> dan belum tergalinya staf lapis kedua), membedakan bukti simulasi dari bukti lapangan, dan merumuskan pembelajaran aplikatif.</td>
 </tr>
 </tbody>
 </table>
-<p>Usulan Skor AI: 24 / 24 × 100 = 100 (Usulan AI untuk bahan pertimbangan moderasi dosen).</p>
+<p><strong>Nilai usulan sesi 3b (untuk moderasi dosen):</strong> <span class="math inline">\(\frac{4 + 4 + 4 + 4 + 4 + 4}{24} \times 100 = 100\)</span> (skala 0–100; menunggu moderasi dosen).</p>
 </section>
 <section id="refleksi-dan-lesson-learned-mahasiswa" class="level2">
 <h2 class="anchored" data-anchor-id="refleksi-dan-lesson-learned-mahasiswa">Refleksi dan lesson learned mahasiswa</h2>
 <ul>
-<li>Wawasan Terbesar: Integrasi teknologi pada operasional bisnis kuliner tidak boleh memaksakan adopsi menyeluruh (<em>all-or-nothing</em>). Digitalisasi di hulu (penyaringan pesan dan pencatatan kasir) harus mampu hidup berdampingan dengan kebiasaan fisik di hilir (sobekan tiket dapur) agar tidak menciptakan penolakan internal.</li>
-<li>Dugaan yang Dikoreksi: Dugaan awal bahwa masalah utama adalah kecepatan balas pesan ternyata keliru; masalah paling kritis bagi pengelola usaha adalah akurasi pesanan khusus (alergi/varian) karena kesalahan pada aspek ini memicu kerugian reputasi dan waktu penyelesaian yang mahal.</li>
-<li>Penerapan Berikutnya: Menghindari klaim statistik abstrak di awal pertemuan dengan mitra bertipe penilai teknis, serta selalu menyertakan protokol pembatalan darurat (<em>kill-switch</em>) dalam setiap proposal adopsi sistem baru.</li>
+<li><strong>Dugaan yang dikoreksi (<code>U007</code>, <code>U010</code>):</strong> Semula diduga Ali menangani layanan pelanggan sendirian (<em>one-man show</em>) sehingga pendampingan difokuskan pada kemampuan teknis Ali pribadi. Percakapan membuktikan bahwa aktor utama di depan ponsel pada jam sibuk (12.00–15.00) adalah staf kasir (Rina) dan staf paruh waktu (Dimas), sedangkan hambatan utama Ali bersifat sosial-manajerial (melindungi staf agar tidak bingung atau dipermalukan). Selain itu, Ali memiliki inisiatif tinggi untuk menyusun draf jawaban sendiri alih-alih menerima draf jadi sepenuhnya dari luar.</li>
+<li><strong>Stimulus efektif dan kurang efektif (<code>U010</code>):</strong>
+<ul>
+<li><em>Efektif:</em> Validasi empatik dan penegasan mempertahankan buku manual (<code>U003</code>–<code>U004</code>), pelibatan staf menyusun kalimat serta pemberian <em>“izin aman”</em> kembali ke manual (<code>U005</code>), peralihan ke fitur <em>Clipboard Pin</em> satu jempol dan aturan satu pintu untuk Dimas (<code>U008</code>), serta penyusunan kertas panduan kasir dengan gaya bahasa toko (<code>U009</code>).</li>
+<li><em>Kurang efektif:</em> Pengenalan pintasan karakter garis miring (<code>/</code>) pada <code>U004</code> kurang memperhitungkan ergonomi kasir yang memegang nota dengan satu tangan (<code>AI008</code>), dan penggalian awal belum menanyakan keberadaan staf pengganti saat jam istirahat.</li>
+</ul></li>
+<li><strong>Pertumbuhan PASK/ASK diri:</strong> Kemampuan diagnosis dan empati komunikator terasah untuk tidak terpaku pada kecanggihan fitur AI, melainkan menyesuaikan solusi dengan hambatan psikologis, ergonomi fisik, dan struktur shift pengguna nyata di lapangan.</li>
+<li><strong>Kualitas relasi (<code>U010</code>):</strong> Rasa dipercaya dan dipedulikan tumbuh melalui pengakuan atas nilai kepemimpinan Ali (<code>U004</code>), penghormatan terhadap cara kerja manual yang sudah ada, tidak menyalahkan kelengahan pencatatan, serta pencantuman ruang toleransi (<em>“izin aman”</em> / <em>“Santai saja!”</em>). Sebaliknya, penggunaan istilah teknis di awal berpotensi memicu kecemasan jika tidak segera diuji coba dan disederhanakan.</li>
+<li><strong>Pengaruh preferensi, peran, dan budaya:</strong> Karakter pengelola usaha yang menjaga harmoni tim dan enggan mempermalukan staf menuntut pendekatan kolaboratif yang lembut, memberi waktu berpikir, dan melibatkan staf sebagai subjek aktif (memilih kalimat balasan), bukan objek evaluasi.</li>
+<li><strong>Pelajaran untuk situasi berikutnya:</strong> (1) Membangun keamanan psikologis tim harus mendahului pengenalan prosedur teknis; (2) validasi ergonomi kerja fisik di perangkat pengguna wajib dilakukan sebelum menetapkan pintasan teknis; dan (3) pemetaan pengguna sekunder (<em>shadow users</em>) lintas shift harus digali sejak tahap diagnosis awal.</li>
 </ul>
 </section>
 <section id="tindak-lanjut-dan-batas-bukti" class="level2">
 <h2 class="anchored" data-anchor-id="tindak-lanjut-dan-batas-bukti">Tindak lanjut dan batas bukti</h2>
-<ul>
-<li>Rencana Pelaksanaan:
-<ul>
-<li>Besok 10.00–14.00: Penerimaan tabel menu dari admin Dimas.</li>
-<li>Besok 14.00–16.30: Konfigurasi sistem dan pencetakan sampel tiket fisik identik.</li>
-<li>Besok 16.30–17.00: Simulasi internal 10 menit bersama admin dan validasi visual 2 menit bersama kepala juru masak.</li>
-<li>Lusa 11.30–13.30: Pelaksanaan uji coba perdana jam makan siang dengan pendampingan real-time.</li>
-</ul></li>
-<li>Batas Bukti: Percakapan ini merupakan simulasi berbasis teks dengan agen AI; keberhasilan komitmen lisan dalam simulasi belum menjamin ketiadaan kendala teknis jaringan atau dinamika psikologis staf di lapangan nyata.</li>
-</ul>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Langkah</th>
+<th>Penanggung jawab</th>
+<th>Waktu</th>
+<th>Dukungan</th>
+<th>Indikator/cara evaluasi</th>
+<th>Status rencana/pelaksanaan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Pemasangan 4 draf jawaban di Papan Klip, pengaturan 2 label warna, &amp; latihan mikro 5–7 menit</td>
+<td>Komunikator, Ali, &amp; Rina</td>
+<td>Hari ke-1, pukul 09.00 WIB (sebelum toko buka)</td>
+<td>Ponsel toko (WhatsApp Business &amp; fitur Pin Papan Klip)</td>
+<td>Rina mampu memilih 4 jawaban dengan satu jempol tanpa salah pencet</td>
+<td><strong>Terlaksana dalam simulasi</strong> (<code>AI008</code>–<code>AI010</code>)</td>
+</tr>
+<tr class="even">
+<td>Pembekalan singkat (±30 detik) bagi staf paruh waktu sebelum shift siang</td>
+<td>Ali &amp; Dimas</td>
+<td>Hari ke-1, pukul 11.45 WIB</td>
+<td>Kertas panduan singkat di meja kasir (<code>U009</code>)</td>
+<td>Dimas memahami aturan membalas via Papan Klip tanpa mengubah label kuning</td>
+<td><strong>Rencana disepakati</strong> (<code>AI009</code>–<code>AI010</code>)</td>
+</tr>
+<tr class="odd">
+<td>Pelaksanaan uji coba (<em>pilot test</em>) operasional harian dengan <em>“izin aman”</em></td>
+<td>Rina, Dimas, &amp; Ali</td>
+<td>Hari ke-1 s.d. Hari ke-4 (terutama pukul 12.00–15.00)</td>
+<td>Kertas panduan meja kasir &amp; buku catatan manual eksisting</td>
+<td>Konsistensi penggunaan Papan Klip &amp; disiplin pelabelan kuning ke hijau</td>
+<td><strong>Rencana disepakati</strong> (<code>AI006</code>, <code>AI010</code>)</td>
+</tr>
+<tr class="even">
+<td>Evaluasi hasil uji coba 10 menit &amp; keputusan iterasi</td>
+<td>Komunikator, Ali, Rina, &amp; Dimas</td>
+<td>Akhir Hari ke-4 (setelah toko tutup)</td>
+<td>Tampilan layar label WA &amp; umpan balik lisan tim</td>
+<td>(1) Nihil chat label kuning tertinggal saat tutup toko; (2) frekuensi refleks memakai Papan Klip; (3) pernyataan jujur Rina &amp; Dimas bahwa beban terasa lebih ringan</td>
+<td><strong>Rencana disepakati</strong> (<code>U006</code>, <code>AI007</code>)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Batas bukti:</strong> 1. Transkrip ini menggunakan modalitas teks sehingga tidak memuat bukti prosodi suara, ekspresi wajah, maupun bahasa tubuh. 2. Tokoh Ali, Rina, dan Dimas merupakan simulasi asesmen; persetujuan dan uji coba sentuhan satu jempol pada sesi ini merepresentasikan status kesiapan dalam simulasi, bukan bukti empiris penurunan angka pesanan tercecer selama 4 hari operasional nyata di lapangan. 3. Pengiriman berkas laporan (<code>hasil_3b_18225063.qmd</code>) melalui portal perkuliahan dilakukan secara mandiri oleh mahasiswa.</p>
 </section>
 <section id="bobot-dan-nilai-akhir-uts" class="level2">
 <h2 class="anchored" data-anchor-id="bobot-dan-nilai-akhir-uts">Bobot dan nilai akhir UTS</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Komponen</th>
@@ -799,27 +1312,27 @@ ul.task-list li input[type="checkbox"] {
 <tr class="even">
 <td>Sesi 1</td>
 <td style="text-align: right;">18%</td>
-<td>Nilai sesi 1</td>
+<td>Jumlah enam skor / 24 × 100</td>
 </tr>
 <tr class="odd">
 <td>Sesi 2a</td>
 <td style="text-align: right;">18%</td>
-<td>Nilai sesi 2a</td>
+<td>Jumlah enam skor / 24 × 100</td>
 </tr>
 <tr class="even">
 <td>Sesi 2b</td>
 <td style="text-align: right;">18%</td>
-<td>Nilai sesi 2b</td>
+<td>Jumlah enam skor / 24 × 100</td>
 </tr>
 <tr class="odd">
 <td>Sesi 3a</td>
 <td style="text-align: right;">18%</td>
-<td>100 (Usulan AI)</td>
+<td>Jumlah enam skor / 24 × 100</td>
 </tr>
 <tr class="even">
 <td>Sesi 3b</td>
 <td style="text-align: right;">18%</td>
-<td>Belum dilaksanakan</td>
+<td>Jumlah enam skor / 24 × 100 <em>(Usulan AI: 100 — menunggu moderasi dosen)</em></td>
 </tr>
 <tr class="odd">
 <td><strong>Total</strong></td>
@@ -828,8 +1341,9 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p><strong>Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)</strong></p>
-<p>Nilai akhir ditulis <strong>Belum dihitung</strong> sampai nilai makalah dan kelima sesi tersedia lengkap dan dimoderasi oleh dosen.</p>
+<p><strong>Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)</strong>, dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.</p>
+<p>Nilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir UTS ditulis <strong>Belum dihitung</strong> sampai nilai makalah dan kelima sesi tersedia serta dimoderasi dosen.</p>
+<p>Rata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan. Semua usulan skor AI memerlukan moderasi dosen.</p>
 
 
 </section>
