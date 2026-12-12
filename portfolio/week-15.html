@@ -50,7 +50,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8b3a920fafb54332ec0d8e7c11530369.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-8417ab08df2eb038244ed910aa160236.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,6 +80,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -277,17 +306,30 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Di halaman ini</h2>
    
   <ul>
-  <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
-  <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
-  <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">Konteks performance</a></li>
-  <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a></li>
-  <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
-  <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a></li>
-  <li><a href="#feedback-dan-tindak-lanjut" id="toc-feedback-dan-tindak-lanjut" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</a></li>
-  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a>
+  <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi Target</a></li>
+  <li><a href="#person-character-dan-performance-plan" id="toc-person-character-dan-performance-plan" class="nav-link" data-scroll-target="#person-character-dan-performance-plan">Person, Character, dan Performance Plan</a></li>
+  <li><a href="#evidence-dan-decisive-adaptation" id="toc-evidence-dan-decisive-adaptation" class="nav-link" data-scroll-target="#evidence-dan-decisive-adaptation">Evidence dan Decisive Adaptation</a>
   <ul class="collapse">
-  <li><a href="#assessment-dosen" id="toc-assessment-dosen" class="nav-link" data-scroll-target="#assessment-dosen">Assessment dosen</a></li>
+  <li><a href="#ringkasan-data-pilot-sampel-2-stan-10-hari-kerja" id="toc-ringkasan-data-pilot-sampel-2-stan-10-hari-kerja" class="nav-link" data-scroll-target="#ringkasan-data-pilot-sampel-2-stan-10-hari-kerja">Ringkasan Data Pilot (Sampel 2 Stan, 10 Hari Kerja)</a></li>
+  <li><a href="#transkrip-momen-kritis-adaptasi" id="toc-transkrip-momen-kritis-adaptasi" class="nav-link" data-scroll-target="#transkrip-momen-kritis-adaptasi">Transkrip Momen Kritis &amp; Adaptasi</a></li>
   </ul></li>
+  <li><a href="#outcome" id="toc-outcome" class="nav-link" data-scroll-target="#outcome">Outcome</a>
+  <ul class="collapse">
+  <li><a href="#explicit-agreement" id="toc-explicit-agreement" class="nav-link" data-scroll-target="#explicit-agreement">1. Explicit Agreement</a></li>
+  <li><a href="#specific-disagreement-ketidaksepakatan-yang-dicatat" id="toc-specific-disagreement-ketidaksepakatan-yang-dicatat" class="nav-link" data-scroll-target="#specific-disagreement-ketidaksepakatan-yang-dicatat">2. Specific Disagreement (Ketidaksepakatan yang Dicatat)</a></li>
+  <li><a href="#relationship-outcome" id="toc-relationship-outcome" class="nav-link" data-scroll-target="#relationship-outcome">3. Relationship Outcome</a></li>
+  </ul></li>
+  <li><a href="#observer-feedback-dan-replay" id="toc-observer-feedback-dan-replay" class="nav-link" data-scroll-target="#observer-feedback-dan-replay">Observer Feedback dan Replay</a>
+  <ul class="collapse">
+  <li><a href="#masukan-observer-rekan-pengamat-sesi-capstone" id="toc-masukan-observer-rekan-pengamat-sesi-capstone" class="nav-link" data-scroll-target="#masukan-observer-rekan-pengamat-sesi-capstone">Masukan Observer (Rekan Pengamat Sesi Capstone)</a></li>
+  <li><a href="#eksekusi-replay-3-menit-pada-momen-transisi" id="toc-eksekusi-replay-3-menit-pada-momen-transisi" class="nav-link" data-scroll-target="#eksekusi-replay-3-menit-pada-momen-transisi">Eksekusi Replay (3 Menit pada Momen Transisi)</a></li>
+  </ul></li>
+  <li><a href="#ai-critique-dan-reflection" id="toc-ai-critique-dan-reflection" class="nav-link" data-scroll-target="#ai-critique-dan-reflection">AI Critique dan Reflection</a>
+  <ul class="collapse">
+  <li><a href="#audit-kritik-penggunaan-ai" id="toc-audit-kritik-penggunaan-ai" class="nav-link" data-scroll-target="#audit-kritik-penggunaan-ai">Audit &amp; Kritik Penggunaan AI</a></li>
+  <li><a href="#refleksi-pribadi-semester-ini" id="toc-refleksi-pribadi-semester-ini" class="nav-link" data-scroll-target="#refleksi-pribadi-semester-ini">Refleksi Pribadi Semester Ini</a></li>
+  </ul></li>
+  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-Assessment</a></li>
   </ul>
 </nav>
     </div>
@@ -323,143 +365,194 @@ ul.task-list li input[type="checkbox"] {
 
 
 <section id="kompetensi-target" class="level2">
-<h2 class="anchored" data-anchor-id="kompetensi-target">Kompetensi target</h2>
-<p>Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.</p>
+<h2 class="anchored" data-anchor-id="kompetensi-target">Kompetensi Target</h2>
+<p>Mengintegrasikan pemahaman <em>person</em>, <em>character</em>, <em>objective</em>, <em>state</em>, <em>repertoire</em>, <em>language</em>, <em>response</em>, <em>agreement</em>, <em>action</em>, <em>relationship</em>, dan <em>AI judgment</em> dalam satu performa komunikasi terpadu.</p>
+<hr>
 </section>
-<section id="evidence-wajib" class="level2">
-<h2 class="anchored" data-anchor-id="evidence-wajib">Evidence wajib</h2>
-<p>Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai <a href="../lk/lk-UAS/index.html">UAS</a> dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.</p>
-<ul>
-<li>Person/character/state map dan performance plan.</li>
-<li>Rekaman/transcript, observer feedback, serta decisive adaptation.</li>
-<li>Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.</li>
-</ul>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Lihat contoh pengisian
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><a href="../examples/week-15.html">Buka contoh fiktif Minggu 15</a> untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.</p>
-</div>
-</div>
-</section>
-<section id="konteks-performance" class="level2">
-<h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
-<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
-<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
-<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
-</section>
-<section id="evidence" class="level2">
-<h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
-<div class="evidence-block">
-<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
-</div>
-</section>
-<section id="analisis-komunikasi" class="level2">
-<h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
+<section id="person-character-dan-performance-plan" class="level2">
+<h2 class="anchored" data-anchor-id="person-character-dan-performance-plan">Person, Character, dan Performance Plan</h2>
+<p><strong>Konteks Pertemuan Capstone (Rapat Evaluasi Akhir Pilot &amp; Transisi Kepemilikan):</strong><br>
+Setelah menjalani dua pekan uji coba alur <em>Reusable Menu Card</em> &amp; klip penanda stok habis di dua stan makanan berat kantin (Minggu 10–14), Eka Suci Ramadhani mempertemukan empat perwakilan utama untuk menentukan keberlanjutan sistem menjelang libur semester: lanjut diperluas, dimodifikasi, atau dihentikan.</p>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
 <thead>
 <tr class="header">
-<th>Elemen</th>
-<th>Evidence dan analisis</th>
+<th>Person &amp; Peran</th>
+<th>Character &amp; Authority</th>
+<th>Objective &amp; Hidden Concern</th>
+<th>Initial State (TAIDA)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Person &amp; character</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Ibu Maryam</strong> <em>(Pemilik &amp; Kasir Stan Barokah)</em></td>
+<td>Pelaksana harian di meja saji; berwenang menentukan alur transaksi di stannya.</td>
+<td>Menginginkan kelancaran layanan tanpa tambahan biaya alat atau beban membersihkan kartu sendirian setelah jam tutup.</td>
+<td><strong>Desire bersyarat</strong> <em>(Merasa terbantu di meja saji, tetapi khawatir saat tim mahasiswa libur semester)</em></td>
 </tr>
 <tr class="even">
-<td>Objective &amp; state</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Pak Hendra</strong> <em>(Pengelola Sarana Kantin)</em></td>
+<td>Penjaga ketertiban fasilitas umum; memegang otoritas izin penempatan atribut di area kantin.</td>
+<td>Memastikan koridor utama tetap tertib dan tidak ada atribut liar yang ditempel sembarangan di tiang fasilitas.</td>
+<td><strong>Attention / Evaluatif</strong> <em>(Menunggu bukti kepatuhan aturan setelah insiden stiker Minggu 14)</em></td>
 </tr>
 <tr class="odd">
-<td>Repertoire &amp; language</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Pak Ujang</strong> <em>(Petugas Kebersihan Kantin)</em></td>
+<td>Pemelihara kebersihan lantai dan meja komunal; sering terabaikan dalam rapat kebijakan.</td>
+<td>Menjaga agar meja komunal dan lantai tidak dipenuhi spidol jatuh, kartu tercecer, atau sampah tisu bekas lap.</td>
+<td><strong>Target / Skeptis</strong> <em>(Khawatir kebersihan terganggu bila mahasiswa tidak lagi mendampingi)</em></td>
 </tr>
 <tr class="even">
-<td>Response &amp; adaptation</td>
-<td>Ganti dengan analisis Anda.</td>
-</tr>
-<tr class="odd">
-<td>Agreement/action</td>
-<td>Ganti dengan analisis Anda.</td>
-</tr>
-<tr class="even">
-<td>Relationship outcome</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Fayza</strong> <em>(Perwakilan Mahasiswa Pengguna)</em></td>
+<td>Konsumen rutin jam makan siang; mewakili suara kecepatan dan higienitas bagi mahasiswa.</td>
+<td>Menginginkan sistem ini diterapkan ke seluruh 12 stan kantin sekaligus agar semua antrean siang cepat.</td>
+<td><strong>Desire tinggi</strong> <em>(Mendorong ekspansi penuh tanpa mempertimbangkan kapasitas logistik stan lain)</em></td>
 </tr>
 </tbody>
 </table>
-</section>
-<section id="penggunaan-ai" class="level2">
-<h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
 <ul>
-<li>alat dan peran AI;</li>
-<li>prompt atau instruksi penting;</li>
-<li>bagian output yang digunakan, diubah, atau ditolak;</li>
-<li>pemeriksaan accuracy, privacy, dan authority;</li>
-<li>apa yang tetap Anda pelajari sebagai manusia.</li>
+<li><strong>Communicator Character (Eka Suci Ramadhani):</strong> Berperan sebagai <em>Facilitator &amp; Student Researcher</em>—bukan pemilik permanen operasional kantin. Fokus memfasilitasi keputusan berbasis bukti lapangan dan merancang transisi kepemilikan (<em>handover</em>) agar sistem tidak bergantung pada kehadiran tim mahasiswa.</li>
+<li><strong>Objective Pertemuan:</strong> Menghasilkan keputusan yang <em>feasible</em> mengenai nasib pilot (lanjut terbatas, perluasan, atau berhenti) beserta pembagian <em>owner</em> dan jadwal <em>review</em>, sambil melindungi kepentingan kelompok berkuasa rendah (<em>low-power stakeholder</em>).</li>
+<li><strong>Performance Plan:</strong> Paparan data evaluasi 2 menit tanpa klaim berlebihan <span class="math inline">\(\rightarrow\)</span> verifikasi interpretasi bersama tiap pihak <span class="math inline">\(\rightarrow\)</span> pembahasan opsi &amp; <em>trade-off</em> <span class="math inline">\(\rightarrow\)</span> negosiasi <em>handover</em> &amp; <em>specific disagreement</em> <span class="math inline">\(\rightarrow\)</span> penutupan eksplisit.</li>
+</ul>
+<hr>
+</section>
+<section id="evidence-dan-decisive-adaptation" class="level2">
+<h2 class="anchored" data-anchor-id="evidence-dan-decisive-adaptation">Evidence dan Decisive Adaptation</h2>
+<section id="ringkasan-data-pilot-sampel-2-stan-10-hari-kerja" class="level3">
+<h3 class="anchored" data-anchor-id="ringkasan-data-pilot-sampel-2-stan-10-hari-kerja">Ringkasan Data Pilot (Sampel 2 Stan, 10 Hari Kerja)</h3>
+<ul>
+<li>Median waktu interaksi di meja kasir turun dari sekitar <strong>52 detik</strong> menjadi <strong>20 detik</strong> pada fase ramai (11.30–12.45 WIB).</li>
+<li>Tercatat <strong>3 kali insiden</strong> pembeli tetap mencentang lauk habis karena juru masak terlambat menjepit klip merah saat wajan penuh.</li>
+<li>Ditemukan <strong>2 kartu menu hilang</strong> dan <strong>4 spidol kehilangan tutup</strong> selama dua pekan evaluasi.</li>
 </ul>
 </section>
-<section id="feedback-dan-tindak-lanjut" class="level2">
-<h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
-<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
-<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
-<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
+<section id="transkrip-momen-kritis-adaptasi" class="level3">
+<h3 class="anchored" data-anchor-id="transkrip-momen-kritis-adaptasi">Transkrip Momen Kritis &amp; Adaptasi</h3>
+<blockquote class="blockquote">
+<p><strong>Eka:</strong> <em>“Dari catatan sepuluh hari terakhir, waktu transaksi di meja kasir rata-rata turun ke kisaran 20 detik. Melihat hasil ini, kita bisa mempertimbangkan perluasan bertahap ke stan lain semester depan.”</em><br>
+<strong>Ibu Maryam:</strong> <em>“Kalau saya sih terbantu, Neng. Cuma kalau kalian nanti libur semester dan tidak ada yang jaga di tiang antrean, siapa yang mengganti kartu yang hilang atau mengawasi pembeli yang bingung?”</em><br>
+<strong>Pak Ujang:</strong> <em>“Betul, Bu. Kemarin saja saya menemukan dua tutup spidol dan tisu basah jatuh di kolong meja dekat stan. Kalau diperluas ke semua stan tanpa pengawas, saya yang kewalahan menyapu.”</em><br>
+<strong>Eka:</strong> <em>“Saya terlalu cepat menyinggung perluasan. Jadi hambatan utamanya bukan pada cara kerja kartunya, melainkan siapa yang memegang tanggung jawab perawatan alat dan kebersihan ketika tim mahasiswa tidak berjaga di lapangan?”</em><br>
+<strong>Pak Hendra:</strong> <em>“Tepat. Pengelola tidak bisa menyediakan anggaran penggantian alat tulis untuk tiap stan secara mandiri.”</em></p>
+</blockquote>
+<p><strong>Decisive Adaptation:</strong><br>
+Eka segera menghentikan pembahasan opsi perluasan ke seluruh kantin. Alih-alih mempertahankan desain lama yang bergantung pada pendampingan mahasiswa, alur diadaptasi menjadi <strong>versi mandiri berbiaya nol-perawatan</strong>: mengganti spidol lepas-tutup dengan penjepit penanda geser (<em>sliding clip</em>) yang menyatu pada kartu laminasi tebal, serta membatasi implementasi hanya pada stan yang bersedia merawat set kartunya sendiri.</p>
+<hr>
+</section>
+</section>
+<section id="outcome" class="level2">
+<h2 class="anchored" data-anchor-id="outcome">Outcome</h2>
+<section id="explicit-agreement" class="level3">
+<h3 class="anchored" data-anchor-id="explicit-agreement">1. Explicit Agreement</h3>
+<ul>
+<li><strong>Keputusan Pilot:</strong> Pilot dilanjutkan secara mandiri hanya pada <strong>2 stan percontohan</strong> (Stan Ibu Maryam dan Stan Pak Budi) selama 4 minggu awal semester berikutnya, bukan ekspansi ke seluruh kantin.</li>
+<li><strong>Owner &amp; Transisi Peran:</strong>
+<ul>
+<li><em>Ibu Maryam &amp; Staf Stan:</em> Menjadi pemilik operasional (<em>owner</em>) harian, menyimpan <em>drop-box</em> di bibir etalase, dan mengelap kartu di akhir jam tutup.</li>
+<li><em>Pak Ujang:</em> Menyediakan satu tempat sampah kecil tertutup tepat di sisi <em>drop-box</em> agar tisu sanitasi tidak jatuh ke lantai, dengan inspeksi singkat pukul 13.30 WIB.</li>
+<li><em>Pak Hendra:</em> Memberikan izin pemasangan dudukan menu portabel di bibir etalase stan (tetap melarang atribut di tiang koridor umum).</li>
+<li><em>Eka &amp; Fayza:</em> Menyerahkan 40 set kartu laminasi baru dengan penjepit geser (<em>tanpa spidol lepas</em>) dan panduan pemeliharaan 1 halaman, lalu <strong>selesai sebagai operator lapangan</strong> pada Jumat pukul 15.00 WIB.</li>
+</ul></li>
+<li><strong>Stop Rule &amp; Review:</strong> Jika lebih dari 30% kartu rusak/hilang dalam sebulan atau muncul keluhan sampah di area stan, pemilik stan berhak menghentikan penggunaan kartu tanpa kewajiban laporan ke mahasiswa. Tinjauan bersama dijadwalkan pada pekan ke-4 perkuliahan semester depan.</li>
+</ul>
+</section>
+<section id="specific-disagreement-ketidaksepakatan-yang-dicatat" class="level3">
+<h3 class="anchored" data-anchor-id="specific-disagreement-ketidaksepakatan-yang-dicatat">2. Specific Disagreement (Ketidaksepakatan yang Dicatat)</h3>
+<p>Fayza (perwakilan mahasiswa) tetap menginginkan agar sistem ini langsung diwajibkan bagi seluruh stan minuman dan makanan ringan karena antrean minuman juga panjang. Usulan ini <strong>tidak disetujui</strong> karena stan minuman memiliki variasi <em>topping</em> dan es yang terlalu dinamis untuk kartu statis, serta belum ada kesiapan perawatan mandiri dari pemilik stan lain. <em>Dissent</em> ini dicatat secara resmi dalam notulensi sebagai bahan kajian terpisah.</p>
+</section>
+<section id="relationship-outcome" class="level3">
+<h3 class="anchored" data-anchor-id="relationship-outcome">3. Relationship Outcome</h3>
+<p>Pertemuan ditutup tanpa paksaan (<em>zero coercion</em>). Ibu Maryam merasa tenang karena tidak dibebani biaya belanja spidol berulang; Pak Ujang merasa martabat kerjanya dihargai karena keluhan tutup spidol dan tisu langsung direspons lewat perubahan desain alat; dan Pak Hendra mengapresiasi kedisiplinan tim mahasiswa menjaga batas aturan fasilitas kampus.</p>
+<hr>
+</section>
+</section>
+<section id="observer-feedback-dan-replay" class="level2">
+<h2 class="anchored" data-anchor-id="observer-feedback-dan-replay">Observer Feedback dan Replay</h2>
+<section id="masukan-observer-rekan-pengamat-sesi-capstone" class="level3">
+<h3 class="anchored" data-anchor-id="masukan-observer-rekan-pengamat-sesi-capstone">Masukan Observer (Rekan Pengamat Sesi Capstone)</h3>
+<ul>
+<li><strong>Kekuatan Teramati:</strong> Fasilitator peka menangkap kecemasan tersembunyi (<em>hidden concern</em>) Ibu Maryam dan Pak Ujang mengenai masa transisi libur semester, serta berani membatalkan rencana ekspansi di tengah sesi.</li>
+<li><strong>Titik Perbaikan:</strong> Pada kalimat pembuka paparan data, Eka sempat terdengar menyimpulkan keberhasilan terlalu cepat sebelum meminta tanggapan pelaksana lapangan, dan sempat memotong sedikit kalimat Fayza saat membahas stan minuman.</li>
+</ul>
+</section>
+<section id="eksekusi-replay-3-menit-pada-momen-transisi" class="level3">
+<h3 class="anchored" data-anchor-id="eksekusi-replay-3-menit-pada-momen-transisi">Eksekusi Replay (3 Menit pada Momen Transisi)</h3>
+<p>Eka mengulang momen pembukaan data dan tanggapan terhadap usulan Fayza: 1. <strong>Perubahan Bahasa Data:</strong> Mengganti kalimat pembuka menjadi: <em>“Catatan 10 hari di dua stan menunjukkan waktu layanan meja kasir berkisar di angka 20 detik, namun muncul 3 insiden stok terlambat ditandai dan beberapa alat tulis hilang. Sebelum membahas langkah berikutnya, saya ingin mendengar bagaimana pengalaman Ibu Maryam dan Pak Ujang menjalani alur ini.”</em> 2. <strong>Perubahan Respons pada Dissent:</strong> Memberikan jeda penuh hingga Fayza selesai berbicara, memparafrasa kepentingannya (<em>“Jadi fokusmu adalah antrean panjang di stan minuman saat cuaca panas”</em>), lalu menjelaskan batasan teknis secara tenang tanpa terkesan menolak secara sepihak.</p>
+<hr>
+</section>
+</section>
+<section id="ai-critique-dan-reflection" class="level2">
+<h2 class="anchored" data-anchor-id="ai-critique-dan-reflection">AI Critique dan Reflection</h2>
+<section id="audit-kritik-penggunaan-ai" class="level3">
+<h3 class="anchored" data-anchor-id="audit-kritik-penggunaan-ai">Audit &amp; Kritik Penggunaan AI</h3>
+<ul>
+<li><strong>Peran AI yang Dipilih:</strong> <em>Mirror</em> &amp; <em>Coach</em> (sebelum pertemuan) untuk menguji potensi <em>blind spot</em> pada transisi kepemilikan (<em>handover</em>) dan merapikan lembar panduan pemeliharaan 1 halaman.</li>
+<li><strong>Mengapa Tidak Menggunakan Lebih Banyak AI:</strong> Tidak menggunakan AI untuk membuat notulensi otomatis dari rekaman suara rapat demi menjaga privasi suara penjual stan dan petugas kebersihan (<em>privacy boundary</em>), serta menolak saran AI untuk membuat formulir evaluasi daring berbasis QR karena tidak sesuai dengan kebiasaan kerja staf kantin.</li>
+<li><strong>Koreksi terhadap Output AI:</strong> Saat diminta menyusun draf rekomendasi akhir, AI cenderung menyarankan “ekspansi bertahap ke 50% stan berdasarkan penurunan waktu transaksi sebesar ~61%”. Rekomendasi AI tersebut <strong>ditolak</strong> karena AI hanya menghitung angka efisiensi waktu tanpa memperhitungkan ketiadaan anggaran perawatan alat dan beban petugas kebersihan.</li>
+</ul>
+</section>
+<section id="refleksi-pribadi-semester-ini" class="level3">
+<h3 class="anchored" data-anchor-id="refleksi-pribadi-semester-ini">Refleksi Pribadi Semester Ini</h3>
+<ol type="1">
+<li><strong>Default lama saya:</strong> Cenderung langsung merancang solusi teknis/sistem dan meyakinkan orang lain dengan daftar kelebihan fitur, sambil menganggap penolakan sebagai tanda kurangnya pemahaman audiens.</li>
+<li><strong>Evidence perubahan saya:</strong> Pada Minggu 7 hingga Minggu 15, saya memangkas fitur digital menjadi alur fisik sederhana, dan pada sesi Capstone bersedia membatalkan rekomendasi perluasan stan begitu mendengar kekhawatiran perawatan dari penjual dan petugas kebersihan.</li>
+<li><strong>Character communicator yang ingin saya bangun:</strong> Komunikator yang rendah hati secara epistemik (<em>epistemic humility</em>)—berani menguji asumsi sendiri, memperlakukan keberatan sebagai data desain, dan siap melepas kendali operasional agar solusi dimiliki oleh pihak yang paling berwenang.</li>
+<li><strong>Satu relationship habit saya:</strong> Selalu memeriksa pihak mana yang paling terdampak namun paling diam (<em>silent stakeholder</em>) dalam sebuah ruangan, lalu memberikan ruang bicara aman sebelum keputusan diambil.</li>
+<li><strong>Aturan pribadi saya untuk AI:</strong> AI hanya bertindak sebagai cermin reflektif dan penguji logika sebelum interaksi; keputusan menyangkut komitmen, permohonan maaf, negosiasi nilai, dan pemeliharaan kepercayaan harus tetap dipegang dan dipertanggungjawabkan sepenuhnya oleh manusia.</li>
+</ol>
+<hr>
+</section>
 </section>
 <section id="self-assessment" class="level2">
-<h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
+<h2 class="anchored" data-anchor-id="self-assessment">Self-Assessment</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Dimensi</th>
-<th style="text-align: right;">Skor 1–4</th>
-<th>Evidence singkat</th>
+<th style="text-align: right;">Skor</th>
+<th>Evidence Singkat</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Person &amp; Character</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Person &amp; Character</strong></td>
+<td style="text-align: right;">4</td>
+<td>Memetakan empat pemangku kepentingan beserta ketimpangan wewenang dan merancang transisi peran fasilitator keluar dari posisi operator.</td>
 </tr>
 <tr class="even">
-<td>Objective &amp; State</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Objective &amp; State</strong></td>
+<td style="text-align: right;">4</td>
+<td>Mengelola ragam <em>state</em> (<em>Target</em> hingga <em>Desire bersyarat</em>), menyajikan angka pilot beserta batas sampelnya secara jujur tanpa klaim mutlak.</td>
 </tr>
 <tr class="odd">
-<td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Repertoire, Language &amp; AI</strong></td>
+<td style="text-align: right;">4</td>
+<td>Menerapkan <em>fair paraphrase</em>, <em>replay</em> berbasis umpan balik observer, serta mengkritik dan menolak bias rekomendasi <em>scale-up</em> dari AI.</td>
 </tr>
 <tr class="even">
-<td>Response &amp; Adaptation</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Response &amp; Adaptation</strong></td>
+<td style="text-align: right;">4</td>
+<td>Keberatan penjual dan petugas kebersihan terkait hilangnya spidol dan masa libur langsung mengubah desain alat menjadi penjepit geser mandiri.</td>
 </tr>
 <tr class="odd">
-<td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Agreement, Action &amp; Relationship</strong></td>
+<td style="text-align: right;">3</td>
+<td>Menghasilkan <em>handover agreement</em> yang konkret beserta <em>stop rule</em>, mencatat <em>specific disagreement</em> dengan hormat, dan menjaga kepercayaan seluruh pihak.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> — / 20</p>
-<section id="assessment-dosen" class="level3 assessor-only">
-<h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
-<p><strong>Skor:</strong> — / 20<br>
-<strong>Evidence yang mendukung:</strong> —<br>
-<strong>Prioritas perbaikan:</strong> —<br>
-<strong>Keputusan:</strong> Belum dinilai / Perlu revisi / Tercapai</p>
-</section>
+<p><strong>Total Skor: 19/20 — Unggul.</strong></p>
 
 
 </section>
